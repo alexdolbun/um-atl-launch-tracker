@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-02 — Uneed: ArcticTradeLanes listing complete; launch blocked by one-at-a-time free line
+
+Finished the ArcticTradeLanes Uneed listing (logo, tags, and X link). Status stays `queued`. The launch is not scheduled because the free waiting line allows only one launch per account at a time, and UnicornsMap already holds the August 13, 2027 slot. Waiting on a decision: keep ATL unscheduled until that UnicornsMap slot, or use paid Fast-track ($19.99). No payment was made.
+
 ## 2026-12-02 — Uneed: ArcticTradeLanes created on the free waiting line
 
 Created an ArcticTradeLanes listing on Uneed in the free waiting line (editor id 84560). Status stays `queued`. Uneed rejects `$` in names, so the listing is titled "ArcticTradeLanes ATL". Uneed's automatic logo generation failed with HTTP 502, so a logo must be uploaded before the launch can be scheduled. The launch date has not been chosen yet. UnicornsMap remains scheduled for August 13, 2027.
