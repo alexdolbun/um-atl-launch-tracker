@@ -32,11 +32,12 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 | --- | ---: |
 | queued | 2 |
 | in review | 1 |
+| account-pending | 1 |
 | pending-user | 8 |
 | badge-required | 8 |
 | paid-only | 6 |
 | dead | 1 |
-| not started | 98 |
+| not started | 97 |
 | **Total** | **124** |
 <!-- STATUS_COUNTS:END -->
 
@@ -59,6 +60,7 @@ High-traffic general launch sites therefore sit near the top, followed by other 
 | `queued` | Submitted and waiting in a free review or launch queue. |
 | `in review` | Submitted and under manual review. |
 | `submitted` | Filed successfully, with no separate queue or review state. |
+| `account-pending` | Site reviewed; an account must be created before a listing can be filed. |
 | `pending-user` | Blocked on a decision, account preference, captcha, or a required form field. |
 | `badge-required` | A free listing is available only if a badge or footer link is placed; waiting on approval to do that. |
 | `paid-only` | No usable free path right now. Do not pay without approval. |

@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-02 — Uneed
+
+Reviewed [Uneed](https://www.uneed.best) (submit path: https://www.uneed.best/submit-a-tool). UnicornsMap $UM Radar is not yet listed. An account is required (Google or email+password). Status set to `account-pending`.
+
+Free path is Join the line, with a launch date at least 50 days out. A published listing needs an upvote score of 10 to stay up and 20 for the do-follow backlink (Uneed claims DR 77). Paid options were not purchased: Fast-track $19.99 (about 14 days) and Skip the line $39.99 (guaranteed do-follow). No badge requirement was seen on the pricing or submit pages.
+
+Next step: create an account, then submit the free option for UnicornsMap, with ArcticTradeLanes in a later slot.
+
 ## 2026-12-02 — jivoi/awesome-osint
 
 Reviewed [CONTRIBUTING.md](https://github.com/jivoi/awesome-osint/blob/master/CONTRIBUTING.md) and the live README. UnicornsMap $UM Radar is not already listed. A pull request was not opened, because that project's contributing guide forbids submissions by LLMs or agents and says such PRs will be closed. Status set to `pending-user` so a human can file one resource (UM only).
