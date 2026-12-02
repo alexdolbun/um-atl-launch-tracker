@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-02 — AlternativeTo: free path confirmed; listing blocked on an existing account
+
+Reviewed [AlternativeTo](https://alternativeto.net) from the official FAQ and a sign-up attempt. Status set to `pending-user`. Dofollow set to `no`: the FAQ says links to apps' websites are usually nofollow unless editors decide otherwise, and a followed link cannot be bought.
+
+A free listing needs an account and email verification before a new app can be submitted; voting, commenting, and editing work right after sign-up. New apps are suggested from the top-right menu after sign-in (required fields include Platforms, License, Descriptions, and Tags). Alternatives are attached from an existing app page via Contribute → Suggest Alternatives. Coming Soon, closed or private beta, invite-only, and Early Access are not accepted; open or public beta is probably accepted. Descriptions must not contain links, addresses, or emails. No badge or payment is required for the free path. An optional free "Listed on AlternativeTo" badge was not placed. Paid priority review (price shown before payment; one 2026 guide cited $5) was not used; it is usually reviewed in 1-2 business days and does not buy approval, rank, or likes. The FAQ says the free queue holds several thousand apps, is growing faster than they can review, and most will not be looked at for a very long time; no date or queue position is given.
+
+Sign-up with the founder email was refused because an AlternativeTo account already exists for that address (error code AT-SU-22). No listing was filed. Waiting on a decision: reset the existing password by email, sign in directly, or skip. Candidate alternative pages that resolved: crunchbase, pitchbook, felt, maltego, quantum-gis (QGIS), mapbox, and google-earth. The dealroom and arcgis about pages were 404.
+
 ## 2026-12-02 — Uneed: ArcticTradeLanes listing complete; launch blocked by one-at-a-time free line
 
 Finished the ArcticTradeLanes Uneed listing (logo, tags, and X link). Status stays `queued`. The launch is not scheduled because the free waiting line allows only one launch per account at a time, and UnicornsMap already holds the August 13, 2027 slot. Waiting on a decision: keep ATL unscheduled until that UnicornsMap slot, or use paid Fast-track ($19.99). No payment was made.
