@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-02 — Uneed: UnicornsMap free launch scheduled for Aug 13, 2027
+
+Confirmed the free launch date for UnicornsMap on Uneed: August 13, 2027. Status stays `queued`. The product page is [uneed.best/tool/unicornsmap-um-radar](https://www.uneed.best/tool/unicornsmap-um-radar) and is expected to go live at launch. On launch day the listing needs an upvote score of 10 to stay published and 20 for the do-follow backlink; below 10 it returns to the dashboard and cannot rejoin the free line. An optional badge prompt was declined. The X link on the listing was verified. ArcticTradeLanes will be submitted in a later slot.
+
 ## 2026-12-02 — Uneed: UnicornsMap submitted to the free waiting line
 
 Created a Uneed account (username `alexdolbun`) and submitted UnicornsMap on the free waiting line. Status set to `queued`. Uneed rejects `$` in names, so the listing is titled "UnicornsMap UM Radar". Tags used: Analytics, AI, and Investing (there is no GIS or OSINT tag); category: Business. The open-source repo was linked. No badge or payment was required for the free path.
