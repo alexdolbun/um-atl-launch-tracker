@@ -70,3 +70,6 @@ Submission status at publication:
 - Bootstrappers — submit page still reads "Coming Soon". Futurepedia `/submit-tool` is a 404. Startups FYI `/submit` is a 404.
 
 Ranking, Domain Rating, and traffic notes were compiled from Launchscaler (Ahrefs) and AgentLaunch 2026 tables, with live checks of submit paths on 2026-12-01 and 2026-12-02. Figures that could not be confirmed are marked unknown.
+
+## 2026-12-02 22:40 UTC
+- GisForWeb: free form reviewed (no account, badge or fee; dofollow website links). UnicornsMap submit attempted twice; the site's server returned "Server configuration error" (HTTP 500). Not submitted; will retry later.
