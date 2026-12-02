@@ -73,8 +73,11 @@ def cell_link(url: str) -> str:
     url = (url or "").strip()
     if not url:
         return ""
-    safe_url = url.replace("(", "%28").replace(")", "%29")
-    return f"[link]({safe_url})"
+    # Only linkify real URLs; confirmation notes stay as plain text.
+    if url.lower().startswith(("http://", "https://")):
+        safe_url = url.replace("(", "%28").replace(")", "%29")
+        return f"[link]({safe_url})"
+    return md_escape(url)
 
 
 def fits_cell(row: dict) -> str:

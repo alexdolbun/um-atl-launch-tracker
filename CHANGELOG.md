@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-02 — Uneed: ArcticTradeLanes created on the free waiting line
+
+Created an ArcticTradeLanes listing on Uneed in the free waiting line (editor id 84560). Status stays `queued`. Uneed rejects `$` in names, so the listing is titled "ArcticTradeLanes ATL". Uneed's automatic logo generation failed with HTTP 502, so a logo must be uploaded before the launch can be scheduled. The launch date has not been chosen yet. UnicornsMap remains scheduled for August 13, 2027.
+
 ## 2026-12-02 — Uneed: UnicornsMap free launch scheduled for Aug 13, 2027
 
 Confirmed the free launch date for UnicornsMap on Uneed: August 13, 2027. Status stays `queued`. The product page is [uneed.best/tool/unicornsmap-um-radar](https://www.uneed.best/tool/unicornsmap-um-radar) and is expected to go live at launch. On launch day the listing needs an upvote score of 10 to stay published and 20 for the do-follow backlink; below 10 it returns to the dashboard and cannot rejoin the free line. An optional badge prompt was declined. The X link on the listing was verified. ArcticTradeLanes will be submitted in a later slot.
