@@ -30,9 +30,8 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 
 | Status | Count |
 | --- | ---: |
-| queued | 2 |
+| queued | 3 |
 | in review | 1 |
-| account-pending | 1 |
 | pending-user | 8 |
 | badge-required | 8 |
 | paid-only | 6 |
