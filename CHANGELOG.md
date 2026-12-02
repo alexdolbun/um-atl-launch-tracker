@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-02 — FoundrList: UnicornsMap draft saved; free Dec 28 week awaits founder consent
+
+Created a FoundrList account (username `alexdolbun`, profile https://foundrlist.com/@alexdolbun) and verified the email. A UnicornsMap $UM Radar draft was saved through FoundrList's launch agent ("Ghosty") using the approved tagline and long description; invented currency-list and audience text from the agent were replaced. Categories (limit 3; no Maps or Investing category): Data Visualization, Business Intelligence, and Analytics & Monitoring. The logo and one screenshot were auto-grabbed from the site. Status set to `pending-user`. Dofollow set to `conditional` (free launches are nofollow; paid launches get a permanent dofollow link).
+
+The free week offered is Monday, December 28, 2026. A free launch leaves out the home-page feature, the dofollow link, and the verified badge. The draft is not queued yet: qualifying requires the founder's consent to follow @foundrceo on X and either place a badge or add 5 upvotes plus 5 comments, which are public actions. No hidden AI-agent instructions were seen. ArcticTradeLanes has not been started on FoundrList. Paid options (Standard $39; Featured 14-day $49 / 30-day $99) were not purchased.
+
 ## 2026-12-02 — AlternativeTo: free path confirmed; listing blocked on an existing account
 
 Reviewed [AlternativeTo](https://alternativeto.net) from the official FAQ and a sign-up attempt. Status set to `pending-user`. Dofollow set to `no`: the FAQ says links to apps' websites are usually nofollow unless editors decide otherwise, and a followed link cannot be bought.
