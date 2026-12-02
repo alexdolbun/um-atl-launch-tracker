@@ -12,11 +12,11 @@ Regenerate this file with `python3 render_tracker.py`.
 | --- | ---: |
 | queued | 2 |
 | in review | 1 |
-| pending-user | 7 |
+| pending-user | 8 |
 | badge-required | 8 |
 | paid-only | 6 |
 | dead | 1 |
-| not started | 99 |
+| not started | 98 |
 | **Total** | **124** |
 
 ## Legend
@@ -131,7 +131,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 91 | [Magic Box](https://magicbox.tools) | Startup directory | Unknown (signin) | unknown | yes | yes / yes | not started |  |  | Ahrefs DR4 69 (Launchscaler, 2026-12-01). Submit loaded 200. |
 | 92 | [SaaSGrow](https://saasgrow.app) | Startup directory | Free with badge (signin) | yes | yes | yes / yes | not started |  |  | Ahrefs DR4 57, badge-gated (Launchscaler, 2026-12-01). Submitium: dofollow, badge until live, 2-3 day wait. Submit loaded 200. |
 | 93 | [backlinks.fyi Startup Showcase](https://backlinks.fyi) | Startup directory | Free form (confirm on page) | unknown | no | yes / yes | not started |  |  | Form loaded 200. Low third-party DR in one index (about 12). Treat as a low-priority extra, not a first-wave target. |
-| 94 | [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) | OSINT | Free (GitHub pull request) | yes | yes | yes / yes | not started |  |  | Widely cited OSINT resource list. Official contributing rules: one resource per PR, place alphabetically (Geospatial Research and Mapping Tools is the natural section for both products), follow their link format. GitHub account required. Strong topical backlink if accepted. |
+| 94 | [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) | OSINT | Free (GitHub pull request) | yes | yes | yes / yes | pending-user |  |  | Widely cited OSINT resource list. Official contributing rules: one resource per PR, place alphabetically (Geospatial Research and Mapping Tools is the natural section for both products), follow their link format. GitHub account required. Strong topical backlink if accepted. Reviewed live README and CONTRIBUTING.md on 2026-12-02. UnicornsMap is not already listed (no hits for UnicornsMap, unicornsmap, UM-Radar, UM Radar, or unicorns map). Proposed line, alphabetically after Tableau and before USGS (EarthExplorer) in Geospatial Research and Mapping Tools: `* [UnicornsMap $UM Radar](https://unicornsmap.com) - Agentic GIS radar that turns OSINT into GIS for real-time, multi-currency mapping of unicorn startups, people, events, tokens and investment.` A pull request was not opened: CONTRIBUTING.md states that LLMs and agents cannot submit PRs and that such PRs will be closed. A human founder should open the PR and disclose the affiliation up front. ArcticTradeLanes $ATL is deferred because of the one-resource-per-PR rule. |
 | 95 | [sshuair/awesome-gis](https://github.com/sshuair/awesome-gis) | GIS/maps | Free (GitHub pull request) | yes | yes | yes / yes | not started |  |  | Contributing guidelines loaded 200: one link per PR, concise description ending with a period, A-Z order, search for duplicates first. Excellent topical fit for both GIS products. |
 | 96 | [Awesome-Geospatial](https://github.com/sacridini/Awesome-Geospatial) | GIS/maps | Free (GitHub pull request) | yes | yes | yes / yes | not started |  |  | Repo loaded 200. Read the README/contributing notes before opening a PR. Another high-relevance geospatial list. |
 | 97 | [OSINT Framework](https://osintframework.com) | OSINT | Free (GitHub PR to public/arf.json) | yes | yes | yes / yes | not started |  |  | Site and GitHub repo loaded 200. Typical contribution is adding a public/free resource in the right category in public/arf.json (name, type, url; description and other metadata encouraged). Both products fit geospatial/OSINT nodes. |

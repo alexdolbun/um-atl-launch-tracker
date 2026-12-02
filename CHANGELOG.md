@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-02 — jivoi/awesome-osint
+
+Reviewed [CONTRIBUTING.md](https://github.com/jivoi/awesome-osint/blob/master/CONTRIBUTING.md) and the live README. UnicornsMap $UM Radar is not already listed. A pull request was not opened, because that project's contributing guide forbids submissions by LLMs or agents and says such PRs will be closed. Status set to `pending-user` so a human can file one resource (UM only).
+
+Proposed placement: Geospatial Research and Mapping Tools, alphabetically after Tableau and before USGS (EarthExplorer). Proposed line:
+
+```
+* [UnicornsMap $UM Radar](https://unicornsmap.com) - Agentic GIS radar that turns OSINT into GIS for real-time, multi-currency mapping of unicorn startups, people, events, tokens and investment.
+```
+
+ArcticTradeLanes $ATL is deferred because of the one-resource-per-PR rule. The founder should disclose the affiliation in the PR body.
+
 ## 2026-12-02 — Initial publication
 
 Published the first public tracker: 124 ranked startup launch and backlink directories for UnicornsMap $UM Radar and ArcticTradeLanes $ATL.
