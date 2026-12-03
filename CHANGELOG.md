@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-03 — sacridini/Awesome-Geospatial: UnicornsMap line drafted; no PR opened
+
+Reviewed [sacridini/Awesome-Geospatial](https://github.com/sacridini/Awesome-Geospatial) from the official README, LICENSE (CC0 1.0), and `_config.yml` on branch `master`. The repo has no CONTRIBUTING file, CODE_OF_CONDUCT, pull-request or issue template, or `.github` directory (the git tree contains only those three files). The contributing rules are silent on AI, LLM, or agent PRs; neither the [README](https://github.com/sacridini/Awesome-Geospatial/blob/master/README.md) nor the LICENSE mentions them as a contribution policy, and the README intro has no contribution guide. No hidden AI-agent instructions were found. UnicornsMap and ArcticTradeLanes are not already listed.
+
+Proposed placement for UnicornsMap $UM Radar only: SaaS - Software as a Service (a cloud GIS/OSINT product; the Radar section is exclusively SAR/InSAR tools, and Geographic Information System is mostly desktop GIS), alphabetically after TomTom and before USGS earthquake data. The repo does not state a one-link-per-PR rule; ArcticTradeLanes is still deferred in this slot.
+
+Proposed line (this list uses asterisks, not dashes):
+
+```
+* [UnicornsMap $UM Radar](https://unicornsmap.com) - Agentic GIS Radar for unicorns, OSINT to GIS, multi-currency, real-time mapping of unicorns and events.
+```
+
+No pull request was opened in this slot. Status set to `pending-user` so a human or a later approved slot can open the drafted PR (proposed title: "Add UnicornsMap $UM Radar to SaaS - Software as a Service"; the body should disclose the founder affiliation).
+
 ## 2026-12-03 — sshuair/awesome-gis: UnicornsMap line drafted; no PR opened
 
 Reviewed [sshuair/awesome-gis](https://github.com/sshuair/awesome-gis) from the official [ContributingGuidelines.md](https://github.com/sshuair/awesome-gis/blob/master/ContributingGuidelines.md), README, and Geospatial-Start-ups-And-Companies.md. There is no CODE_OF_CONDUCT, pull-request template, or `.github` directory. The contributing guide is silent on AI, LLM, or agent PRs; it opens with "Everyone's contributions are always welcome!" No hidden AI-agent instructions were found. UnicornsMap and ArcticTradeLanes are not already listed.
