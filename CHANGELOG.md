@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-03 — StackShare: List a Tool blocked on OAuth account choice
+
+Checked StackShare's List a Tool path. Sign-in is required, and the only options are GitHub or Google OAuth (no email signup). Status set to `pending-user` while waiting on a choice of account. The submit form was not yet seen. Nothing was listed or paid for.
+
 ## 2026-12-03 — Launch Llama: UnicornsMap draft, badge decision pending
 
 Created and verified a Launch Llama account and saved a UnicornsMap draft (about 70% complete), then stopped at the plan step. Status set to `pending-user`. The free path ($0, about 4 weeks review) requires the Launch Llama badge on the site; that is waiting on an owner decision. Instant Launch is $39 and Featured is $99/mo; neither was purchased. Dofollow is available with the badge or a paid plan. The draft preview shows the account email as "Built by", so public email exposure should be checked before launch. The site had hidden text aimed at AI agents; it was not followed. ArcticTradeLanes was not started (free accounts allow 1 tool).
