@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-12-03 — Nick Launches: free path requires a badge; not submitted
+
+Reviewed [Nick Launches](https://nicklaunches.com/) from the official homepage, [/submit/](https://nicklaunches.com/submit/), [/badge/](https://nicklaunches.com/badge/), [Terms of Service](https://nicklaunches.com/terms/) (effective 24 July 2026), [/signin/](https://nicklaunches.com/signin/), docs (including [Submissions](https://nicklaunches.com/docs/api/submissions/)), the public sitemap, live product pages, and the public OpenAPI at `/api/v1/openapi.json`. Nothing was submitted, no account was created, and nothing was paid. The MCP/API draft flow was not used.
+
+The official badge page states: "Free launches require the badge to stay listed; for premium launches it's optional but recommended." The terms say free launches may require a visible backlink badge. Status set to `badge-required`. Do not promise or place a badge until approved.
+
+Premium is a one-time Stripe placement. A successful charge moves a product to pending review, not directly live; the visibility window starts when an admin approves it, and payment does not guarantee publication. Plan prices are not listed on public pages; [/submit/plan/](https://nicklaunches.com/submit/plan/) redirects to sign-in. Official plan names in the public API schema are `free`, `premium_7`, `premium_14`, `premium_14_pro`, and `premium_30`. Never pay without approval.
+
+An account is required to finish a submission. The public sign-in page offers email and password, plus Google. Creating an account auto-subscribes to the newsletter, per the terms. The browser form asks you to paste a URL, review the prefill, upload a logo and screenshots, pick a plan and a launch week, and save a draft. Public form limits: up to three categories, description max 3,000 characters, up to five screenshots. Official docs say an agent can only open a draft; a human finishes at `/submit/plan/`, and an admin reviews the listing before it goes live.
+
+Live product website buttons on Sessionly, Orinyx, Prompt Generator, and OpenSEO use `rel="noreferrer noopener"` only, with no `nofollow`. The product backlink is treated as dofollow. UnicornsMap and ArcticTradeLanes are not listed: the sitemap has 2,479 product URLs with no match, and the official product search returned zero items for `unicornsmap` and `arctictradelanes`. No hidden AI-agent instructions were found.
+
+Third-party context kept in the tracker notes: AgentLaunch traffic and DR figures, the site's own launch-week calculator citing DR 77 as of 2 November 2026, and Submitium's October 2026 report of a 23–29 day free wait (unconfirmed on the official form).
+
+
 ## 2026-12-03 — Indie Hacker Stacks: official plans require an account ($9/$40); not submitted
 
 Reviewed [Indie Hacker Stacks](https://indiehackerstacks.com/) from the official homepage, [/pricing](https://indiehackerstacks.com/pricing), [/faq](https://indiehackerstacks.com/faq), and live product listings. Nothing was submitted, no account was created, and nothing was paid. Status left as `not started`.
