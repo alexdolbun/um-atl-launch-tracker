@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-03 — Launch Llama: UnicornsMap draft, badge decision pending
+
+Created and verified a Launch Llama account and saved a UnicornsMap draft (about 70% complete), then stopped at the plan step. Status set to `pending-user`. The free path ($0, about 4 weeks review) requires the Launch Llama badge on the site; that is waiting on an owner decision. Instant Launch is $39 and Featured is $99/mo; neither was purchased. Dofollow is available with the badge or a paid plan. The draft preview shows the account email as "Built by", so public email exposure should be checked before launch. The site had hidden text aimed at AI agents; it was not followed. ArcticTradeLanes was not started (free accounts allow 1 tool).
+
 ## 2026-12-03 — GisForWeb retry: server still returns 500
 
 Retried the UnicornsMap GisForWeb form at 00:31 UTC. The form was unchanged (free, no account, no badge). Turnstile passed, but `POST /api/submit-tool` returned HTTP 500 "Server configuration error" on 2 more tries. Status stays `not started`. The backend appears broken on their side; retry in a few days or contact the site. Not submitted. ArcticTradeLanes was not attempted.
