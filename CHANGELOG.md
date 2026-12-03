@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-03 — GisForWeb retry: server still returns 500
+
+Retried the UnicornsMap GisForWeb form at 00:31 UTC. The form was unchanged (free, no account, no badge). Turnstile passed, but `POST /api/submit-tool` returned HTTP 500 "Server configuration error" on 2 more tries. Status stays `not started`. The backend appears broken on their side; retry in a few days or contact the site. Not submitted. ArcticTradeLanes was not attempted.
+
 ## 2026-12-02 — FoundrList: UnicornsMap draft saved; free Dec 28 week awaits founder consent
 
 Created a FoundrList account (username `alexdolbun`, profile https://foundrlist.com/@alexdolbun) and verified the email. A UnicornsMap $UM Radar draft was saved through FoundrList's launch agent ("Ghosty") using the approved tagline and long description; invented currency-list and audience text from the agent were replaced. Categories (limit 3; no Maps or Investing category): Data Visualization, Business Intelligence, and Analytics & Monitoring. The logo and one screenshot were auto-grabbed from the site. Status set to `pending-user`. Dofollow set to `conditional` (free launches are nofollow; paid launches get a permanent dofollow link).
