@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-12-03 — sshuair/awesome-gis: UnicornsMap line drafted; no PR opened
+
+Reviewed [sshuair/awesome-gis](https://github.com/sshuair/awesome-gis) from the official [ContributingGuidelines.md](https://github.com/sshuair/awesome-gis/blob/master/ContributingGuidelines.md), README, and Geospatial-Start-ups-And-Companies.md. There is no CODE_OF_CONDUCT, pull-request template, or `.github` directory. The contributing guide is silent on AI, LLM, or agent PRs; it opens with "Everyone's contributions are always welcome!" No hidden AI-agent instructions were found. UnicornsMap and ArcticTradeLanes are not already listed.
+
+Proposed placement for UnicornsMap $UM Radar only (one link per PR): Cloud Service > SaaS, alphabetically after Unearth and before worldmap:
+
+```
+- [UnicornsMap $UM Radar](https://unicornsmap.com) - Agentic GIS Radar for unicorns, OSINT to GIS, multi-currency, real-time mapping of unicorns and events.
+```
+
+No pull request was opened in this slot. Status set to `pending-user` so a human or a later approved slot can open the drafted PR (proposed title: "Add UnicornsMap $UM Radar to Cloud Service SaaS"; the body should disclose the founder affiliation). ArcticTradeLanes is deferred because of the one-link-per-PR rule.
+
+## 2026-12-03 — G2: sign-up started; password step failed; status corrected to pending-user
+
+Corrected G2 from `queued` to `pending-user`. Nothing was submitted. Email sign-up was started at 10:31 UTC: G2 accepted the Gmail address and did not demand LinkedIn or a business email at that step. The password page required at least 12 characters, one uppercase letter, and one number. The saved password met those rules, but the page checklist stayed unsatisfied and Create password stayed disabled, so the fill likely did not register. No account was created, and no plan or payment was seen. The flow's return_to was the add-product form for product_name=unicornsmap. Holding G2 until the user answers the email card; if they choose Gmail, the next attempt is G2's emailed sign-up link.
+
 ## 2026-12-03 — G2: UnicornsMap not listed; account required before the product form
 
 Reviewed G2. A search found 0 results, so UnicornsMap is not listed yet. Adding a product goes through [g2.com/seller_login](https://www.g2.com/seller_login). An account is required (LinkedIn, Google, or email sign-up with a password or magic link). The vendor page says validation via LinkedIn or a business email is required, so a free-mail address may be rejected. The product form, free vs paid path, and dofollow status have not been seen yet. Status set to `queued`. Next step: try email sign-up and stop at any plan or payment screen. Nothing was listed or paid for.
