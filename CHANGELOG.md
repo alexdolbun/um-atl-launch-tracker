@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-03 — OSINT Tools Library: UnicornsMap form answers drafted; form not submitted
+
+Reviewed the [OSINT Tools Library](https://tools.osintnewsletter.com) from the official [submission guide](https://tools.osintnewsletter.com/submission-guide), [tool template](https://tools.osintnewsletter.com/osint-tools/tool-template), [ShadeMap](https://tools.osintnewsletter.com/osint-tools/shademap) example, [Geolocation and Maps OSINT](https://tools.osintnewsletter.com/tool-categories/geolocation-and-maps-osint) category, llms.txt, sitemap.md, and llms-full.txt. The official submit path is the Google Form at [forms.gle/kFE3Ddj4rbzsnxyUA](https://forms.gle/kFE3Ddj4rbzsnxyUA). The form intro still links to /submissions, which is 404. No fee or badge was seen on the form. The form was not submitted.
+
+UnicornsMap and ArcticTradeLanes are not already listed (search method documented in the draft). The form does not ask for a category; Geolocation and Maps OSINT is the recommended fit if editors need one.
+
+The optional GitHub path ([The-OSINT-Newsletter/OSINT-Tools-Library](https://github.com/The-OSINT-Newsletter/OSINT-Tools-Library), default branch GitBook) is silent on AI, LLM, or agent PRs: there is no CONTRIBUTING file, CODE_OF_CONDUCT, PR template, or `.github` directory. This slot did not open a PR.
+
+A full UnicornsMap answer draft, including UNCONFIRMED cookie and legal-location fields, is in [drafts/osint-tools-library-um.md](drafts/osint-tools-library-um.md). Recommended radios: Cost = Partially Free; Account Required? = No. Status left as `not started` for a later browser submission. ArcticTradeLanes waits.
+
+
 ## 2026-12-03 — lockfale/OSINT-Framework: UnicornsMap entry drafted; no PR opened
 
 Reviewed [lockfale/OSINT-Framework](https://github.com/lockfale/OSINT-Framework) from the official README (including the "Contribute with a GitHub Pull Request" section), LICENSE (MIT), [.github/workflows/ci.yml](https://github.com/lockfale/OSINT-Framework/blob/master/.github/workflows/ci.yml), [public/arf.json](https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json), public/index.html, and public/js/arf.js on branch `master`. The live site [osintframework.com](https://osintframework.com) also loaded 200 and matches the repo's index.html. There is no CONTRIBUTING file, CODE_OF_CONDUCT, or pull-request/issue template (raw GitHub returned 404; a recursive git tree shows `.github` contains only `workflows/ci.yml`). The contributing rules are silent on AI, LLM, or agent PRs; neither the [README](https://github.com/lockfale/OSINT-Framework/blob/master/README.md) nor the CI workflow mentions them as a contribution policy. No hidden AI-agent instructions were found. UnicornsMap and ArcticTradeLanes are not already listed in `public/arf.json`.
