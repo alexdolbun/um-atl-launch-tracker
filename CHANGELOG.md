@@ -1,5 +1,53 @@
 # Changelog
 
+## 2026-12-03 — lockfale/OSINT-Framework: UnicornsMap entry drafted; no PR opened
+
+Reviewed [lockfale/OSINT-Framework](https://github.com/lockfale/OSINT-Framework) from the official README (including the "Contribute with a GitHub Pull Request" section), LICENSE (MIT), [.github/workflows/ci.yml](https://github.com/lockfale/OSINT-Framework/blob/master/.github/workflows/ci.yml), [public/arf.json](https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json), public/index.html, and public/js/arf.js on branch `master`. The live site [osintframework.com](https://osintframework.com) also loaded 200 and matches the repo's index.html. There is no CONTRIBUTING file, CODE_OF_CONDUCT, or pull-request/issue template (raw GitHub returned 404; a recursive git tree shows `.github` contains only `workflows/ci.yml`). The contributing rules are silent on AI, LLM, or agent PRs; neither the [README](https://github.com/lockfale/OSINT-Framework/blob/master/README.md) nor the CI workflow mentions them as a contribution policy. No hidden AI-agent instructions were found. UnicornsMap and ArcticTradeLanes are not already listed in `public/arf.json`.
+
+Fitness: the README requires new resources to be "available for public and free use," and notes that some listed sites may offer more data for pay so long as a portion is available at no cost. UnicornsMap qualifies: https://unicornsmap.com returned HTTP 200, is free to browse, and optional x402/token requests make pricing `freemium`.
+
+Proposed placement for UnicornsMap $UM Radar only: Geolocation Tools / Maps, appended as the last URL child after SkyFi.com - Satellite Open Data (R). That folder is the geospatial/maps node and already holds specialized thematic maps (OpenRailwayMap, OpenInfrastructureMap). Existing URL children are not alphabetical. Alternatives considered and set aside: Map Reporting Tools (Beholder and LiveUaMap are event maps, but the subfolder is mostly annotation, playback, and incident-reporting tools); Business Records / Company Profiles (company registries such as Crunchbase, not a GIS map); AI Tools / LLM Enabled Tools ("Agentic" is secondary to the GIS radar); Documentation / Evidence Capture / Map Locations (evidence-capture tools only). The README describes "your new tool entry" in the singular; ArcticTradeLanes is deferred in this slot.
+
+Proposed `public/arf.json` snippet (README enriched format):
+
+```json
+{
+  "name": "UnicornsMap $UM Radar",
+  "type": "url",
+  "url": "https://unicornsmap.com",
+  "description": "Agentic GIS Radar for unicorns, OSINT to GIS, multi-currency, real-time mapping of unicorns and events.",
+  "status": "live",
+  "pricing": "freemium",
+  "bestFor": "Real-time mapping of unicorns and events",
+  "input": "Location, company, or event search on the public map",
+  "output": "Map of unicorns and events",
+  "opsec": "passive",
+  "opsecNote": "Public web map; does not query a third-party target directly.",
+  "localInstall": false,
+  "googleDork": false,
+  "registration": false,
+  "editUrl": false,
+  "api": false,
+  "invitationOnly": false,
+  "deprecated": false
+}
+```
+
+No pull request was opened in this slot. Status set to `pending-user` so a human or a later approved slot can open the drafted PR.
+
+Proposed title: `Add UnicornsMap $UM Radar to Geolocation Tools / Maps`
+
+Proposed body:
+
+```
+Add UnicornsMap $UM Radar to the Geolocation Tools / Maps category in public/arf.json.
+
+UnicornsMap is a public GIS radar for real-time, multi-currency mapping of unicorns and events (OSINT to GIS). The site is publicly available and free to browse.
+
+I am the founder: Aleksei Dolgikh / Alex Dolbun (@alexdolbun).
+```
+
+
 ## 2026-12-03 — sacridini/Awesome-Geospatial: UnicornsMap line drafted; no PR opened
 
 Reviewed [sacridini/Awesome-Geospatial](https://github.com/sacridini/Awesome-Geospatial) from the official README, LICENSE (CC0 1.0), and `_config.yml` on branch `master`. The repo has no CONTRIBUTING file, CODE_OF_CONDUCT, pull-request or issue template, or `.github` directory (the git tree contains only those three files). The contributing rules are silent on AI, LLM, or agent PRs; neither the [README](https://github.com/sacridini/Awesome-Geospatial/blob/master/README.md) nor the LICENSE mentions them as a contribution policy, and the README intro has no contribution guide. No hidden AI-agent instructions were found. UnicornsMap and ArcticTradeLanes are not already listed.
