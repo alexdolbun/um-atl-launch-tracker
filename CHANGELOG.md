@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-03 — Indie Hacker Stacks: official plans require an account ($9/$40); not submitted
+
+Reviewed [Indie Hacker Stacks](https://indiehackerstacks.com/) from the official homepage, [/pricing](https://indiehackerstacks.com/pricing), [/faq](https://indiehackerstacks.com/faq), and live product listings. Nothing was submitted, no account was created, and nothing was paid. Status left as `not started`.
+
+https://indiehackerstacks.com/launch is a Clerk username profile (author username `launch`, product ScopeSnap at /products/scopesnap), not a submit form. The FAQ says to create an account, then add a product from the dashboard. Navigation uses JS buttons "Add your product" / "Add your product stack". Auth is Clerk; sign-in methods were not opened, so they remain unconfirmed.
+
+Official pricing lists no free plan. Pro is $9 USD (was $25) for 1 product, with a backlink, traffic, and life-time placement. Premium is $40 USD early-bird (was $85; "42 left") for unlimited products, plus a featured label for 1 product for 1 month. Signed-in pricing CTAs open Stripe; signed-out CTAs call Clerk `openSignIn` toward `/afterSignup`. Never pay without approval.
+
+Live product website buttons (ScopeSnap and ten other listings) use `rel="noreferrer"` only, with no `nofollow`, and append `?ref=indiehackerstacks`. X/social links use `rel="nofollow noreferrer"`. The product backlink is treated as dofollow; AgentLaunch's nofollow claim does not match these live pages. No badge requirement was seen. UnicornsMap and ArcticTradeLanes are not in the sitemap (only unrelated unicorn-verse and unicorn-screener). No hidden AI-agent instructions were found on the official pages or related JS chunks.
+
+Form fields were not seen (they are behind an account). Whether a leftover free listing still exists after sign-in, and which Clerk sign-in methods are offered, remains unconfirmed. Next step should stop before any payment or OAuth the user has not approved.
+
+
 ## 2026-12-03 — OSINT Tools Library: UnicornsMap form answers drafted; form not submitted
 
 Reviewed the [OSINT Tools Library](https://tools.osintnewsletter.com) from the official [submission guide](https://tools.osintnewsletter.com/submission-guide), [tool template](https://tools.osintnewsletter.com/osint-tools/tool-template), [ShadeMap](https://tools.osintnewsletter.com/osint-tools/shademap) example, [Geolocation and Maps OSINT](https://tools.osintnewsletter.com/tool-categories/geolocation-and-maps-osint) category, llms.txt, sitemap.md, and llms-full.txt. The official submit path is the Google Form at [forms.gle/kFE3Ddj4rbzsnxyUA](https://forms.gle/kFE3Ddj4rbzsnxyUA). The form intro still links to /submissions, which is 404. No fee or badge was seen on the form. The form was not submitted.
