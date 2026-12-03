@@ -10,13 +10,13 @@ Regenerate this file with `python3 render_tracker.py`.
 
 | Status | Count |
 | --- | ---: |
-| queued | 3 |
+| queued | 4 |
 | in review | 1 |
 | pending-user | 12 |
 | badge-required | 8 |
 | paid-only | 6 |
 | dead | 1 |
-| not started | 93 |
+| not started | 92 |
 | **Total** | **124** |
 
 ## Legend
@@ -113,7 +113,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 72 | [AI Agent Store](https://aiagentstore.ai) | AI/agent directory | Unknown (confirm on site) | unknown | unknown | yes / no | not started |  |  | Homepage loaded 200. Relevant if $UM Radar is presented as an agentic product. Confirm the current submit path in a browser (do not use a mismatched setup-files form). |
 | 73 | [ToolPilot](https://www.toolpilot.ai) | AI/agent directory | Unknown (captcha; badge may be required) | unknown | unknown | yes / no | not started |  |  | Ahrefs DR4 78 (Launchscaler, 2026-12-01). Submit path loaded 200. Relatively high DR for an AI directory — confirm cost and link type on the form or a live listing. |
 | 74 | [SaaS AI Tools](https://saasaitools.com) | AI/agent directory | Unknown (account; listing-type page) | unknown | yes | yes / no | not started |  |  | Ahrefs DR4 53 (Launchscaler, 2026-12-01). Listing-type page loaded 200. |
-| 75 | [G2](https://www.g2.com) | SaaS/software directory | Free to create a product profile; paid packages for promotion | unknown | yes | yes / yes | not started |  |  | Ahrefs DR4 92 (Launchscaler, 2026-12-01). Review/comparison marketplace, not a launch day. High-authority profile if you can collect genuine reviews later. sell.g2.com loaded 200; www.g2.com returned 403 to the bot. |
+| 75 | [G2](https://www.g2.com) | SaaS/software directory | Free to create a product profile; paid packages for promotion | unknown | yes | yes / yes | queued |  |  | Ahrefs DR4 92 (Launchscaler, 2026-12-01). Review/comparison marketplace, not a launch day. High-authority profile if you can collect genuine reviews later. sell.g2.com loaded 200; www.g2.com returned 403 to the bot. 2026-12-03 review: not listed yet (search 0 results). Add a Product -> g2.com/seller_login; account required (LinkedIn, Google, or email sign-up with password/magic link). Vendor page says validation via LinkedIn or business email required, so free-mail may be rejected. Product form, free vs paid, and dofollow not yet seen. Next: try email sign-up, stop at any plan/payment. |
 | 76 | [Capterra](https://www.capterra.com) | SaaS/software directory | Free vendor profile typical; paid options exist (confirm after sign-up) | unknown | yes | yes / yes | not started |  |  | Software review marketplace (Gartner Digital Markets). Vendor sign-up and homepage returned 403 to the bot; treat as live and open in a browser. |
 | 77 | [GetApp](https://www.getapp.com) | SaaS/software directory | Free vendor profile typical; paid options exist | unknown | yes | yes / yes | not started |  |  | Also Gartner Digital Markets, alongside Capterra. /vendors returned 403 to the bot; treat as live. |
 | 78 | [SourceForge](https://sourceforge.net) | SaaS/software directory | Free software listing path (confirm any paid featured upgrades) | yes | yes | yes / yes | not started |  |  | Third-party lists often give SourceForge very high DR (r88z cited 93, dofollow). Vendor submit path loaded 200. Better if you also have a public repo or downloadable software presence. |

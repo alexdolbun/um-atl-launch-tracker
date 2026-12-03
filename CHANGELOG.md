@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-03 — G2: UnicornsMap not listed; account required before the product form
+
+Reviewed G2. A search found 0 results, so UnicornsMap is not listed yet. Adding a product goes through [g2.com/seller_login](https://www.g2.com/seller_login). An account is required (LinkedIn, Google, or email sign-up with a password or magic link). The vendor page says validation via LinkedIn or a business email is required, so a free-mail address may be rejected. The product form, free vs paid path, and dofollow status have not been seen yet. Status set to `queued`. Next step: try email sign-up and stop at any plan or payment screen. Nothing was listed or paid for.
+
 ## 2026-12-03 — StackShare: List a Tool blocked on OAuth account choice
 
 Checked StackShare's List a Tool path. Sign-in is required, and the only options are GitHub or Google OAuth (no email signup). Status set to `pending-user` while waiting on a choice of account. The submit form was not yet seen. Nothing was listed or paid for.
