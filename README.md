@@ -34,9 +34,9 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 | in review | 1 |
 | pending-user | 17 |
 | badge-required | 9 |
-| paid-only | 6 |
+| paid-only | 7 |
 | dead | 1 |
-| not started | 86 |
+| not started | 85 |
 | blocked-site | 1 |
 | **Total** | **124** |
 <!-- STATUS_COUNTS:END -->

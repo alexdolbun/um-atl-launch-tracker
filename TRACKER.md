@@ -14,9 +14,9 @@ Regenerate this file with `python3 render_tracker.py`.
 | in review | 1 |
 | pending-user | 17 |
 | badge-required | 9 |
-| paid-only | 6 |
+| paid-only | 7 |
 | dead | 1 |
-| not started | 86 |
+| not started | 85 |
 | blocked-site | 1 |
 | **Total** | **124** |
 
@@ -83,7 +83,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 41 | [EarlyHunt](https://earlyhunt.com) | Launch directory | Free; paid extras reported from $19 | no | no | yes / yes | not started |  |  | Ahrefs DR4 61, marked nofollow (Launchscaler, 2026-12-01). Form loaded 200. |
 | 42 | [Dang.ai](https://dang.ai) | AI/agent directory | Free (up to ~4 weeks, link back required) or $49 for faster listing, per 2026 guides; submit URL redirected to /pricing | unknown | unknown | yes / no | not started |  |  | Ahrefs DR4 81 (Launchscaler, 2026-12-01). /submit redirected to https://dang.ai/pricing when checked. Confirm the live free-vs-paid offer before paying. AI-tool directory. |
 | 43 | [ScrollLaunch](https://www.scrolllaunch.com) | Launch directory | Free with badge; confirm paid options on site | conditional | yes | yes / yes | not started |  |  | AgentLaunch: ~51K visits/mo, DR 70, mixed link type, badge and account. Homepage loaded 200. Find the current submit path after sign-in. |
-| 44 | [SimilarLabs](https://similarlabs.com) | Startup directory | Free; paid extras reported from $9.99 | unknown | no | yes / yes | not started |  |  | AgentLaunch: ~63K visits/mo, DR 69. Homepage loaded 200. Locate the current submit control on the site. |
+| 44 | [SimilarLabs](https://similarlabs.com) | Startup directory | No free listing. Listing only $30 (instant publishing, dofollow); +30-day promotion $50; +60-day $80; +90-day $110; Featured add-on +$20 one-time or $40 lifetime; claim existing product also paid. | yes (paid listings) | unknown (Sign In exists; not required before payment screen) | yes / yes | paid-only |  |  | AgentLaunch: ~63K visits/mo, DR 69. Homepage loaded 200. Locate the current submit control on the site. Reviewed 2026-12-04: submit form only asks Product URL then 'Pay $30 and continue'; no free path, no badge requirement stated, no captcha, no hidden AI-agent text. Site advertises DR 70, ~181k visitors/30 days. Needs owner approval to pay; not submitted. |
 | 45 | [SideProjectors](https://www.sideprojectors.com) | Community | Free / freemium (marketplace + showcase) | unknown | yes | yes / yes | not started |  |  | More a side-project marketplace than a launch board. Homepage loaded 200. DR/traffic unknown in Launchscaler DR columns. |
 | 46 | [Website Launches](https://websitelaunches.com) | Launch directory | Free | no | no | yes / yes | not started |  |  | AgentLaunch: ~33K visits/mo, DR 68, nofollow, no badge, no account. Homepage loaded 200. Confirm the current submit path on the site. |
 | 47 | [Firsto](https://firsto.co) | Launch directory | Free with badge (signin) | yes | yes | yes / yes | not started |  |  | Ahrefs DR4 55, badge-gated (Launchscaler, 2026-12-01); ~37K visits/mo (AgentLaunch). Submit loaded 200. |
