@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-04 — PitchWall: free plan exists; OAuth required; dofollow only confirmed on featured listings; not submitted
+
+Reviewed [PitchWall](https://pitchwall.co/) from the official homepage, [/submit/](https://pitchwall.co/submit), [FAQs](https://pitchwall.co/pages/faqs), [Terms](https://pitchwall.co/pages/terms), [Privacy Policy](https://pitchwall.co/pages/privacy-policy), [Advertise](https://pitchwall.co/pages/advertise), [/auth/login](https://pitchwall.co/auth/login), live product pages, and the public [products sitemap](https://pitchwall.co/sitemaps/products_sitemap.xml). [betapage.co](https://betapage.co/) 301-redirects here. Nothing was submitted, no account was created, and nothing was paid. No OAuth sign-in was started.
+
+Official plans on /submit/: Free Launch (free) with 1-day homepage visibility and a minimum 30-day wait; Pro Launch at $49 with 2-day homepage visibility and a 2-week wait; Premium Launch at $99 with 2-day homepage visibility and a featured slot on a chosen date, or as early as tomorrow. The FAQ describes a free listing in a 30+ day review queue and a featured listing on a preferred date. Every submission is manually reviewed. No badge requirement was seen. Never pay without approval.
+
+An account is required. All plan buttons redirect to `/auth/login?redirect=/product/submit?plan=...`. The login page offers only Google, GitHub, Microsoft, or Discord. There is no email-and-password form. Continuing agrees to the terms and privacy policy and subscribes the user to newsletters. Status set to `pending-user` until an OAuth sign-in is approved.
+
+The site claims a do-follow backlink (DR 70) on every plan card, and the FAQ lists a do-follow backlink among Featured Listing benefits. Live pages do not match a blanket dofollow: regular product pages (Zocri, Novastart, Overa, Marlow) use `/out/` website buttons with `rel="noopener nofollow"`; featured product pages (Remove BG Video, FaceSwapVideo) use a direct website URL with `rel="noopener"` only. Homepage cards, including featured products, also use nofollow `/out/` links. Dofollow is recorded as conditional.
+
+UnicornsMap and ArcticTradeLanes were not found in the 500-URL products sitemap, and guessed product slugs returned 404. That sitemap appears to be a recent subset (the site claims 65,000+ products since 2015). No hidden AI-agent instructions were found. Form fields were not seen, because they are behind login.
+
+
 ## 2026-12-03 — Nick Launches: free path requires a badge; not submitted
 
 Reviewed [Nick Launches](https://nicklaunches.com/) from the official homepage, [/submit/](https://nicklaunches.com/submit/), [/badge/](https://nicklaunches.com/badge/), [Terms of Service](https://nicklaunches.com/terms/) (effective 24 July 2026), [/signin/](https://nicklaunches.com/signin/), docs (including [Submissions](https://nicklaunches.com/docs/api/submissions/)), the public sitemap, live product pages, and the public OpenAPI at `/api/v1/openapi.json`. Nothing was submitted, no account was created, and nothing was paid. The MCP/API draft flow was not used.
