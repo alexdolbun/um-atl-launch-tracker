@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-04 — What Launched Today: UnicornsMap submitted (free launch, in review, launch 2027-06-02)
+
+Created an email-and-password account with the connected email and submitted UnicornsMap $UM Radar on the official [Free Launch](https://whatlaunched.today/dashboard/submit) path. Category was Maps & Location, with tags GIS, OSINT, maps, startups, and AI agents. The site confirmed "Launch submitted!" and showed 5,355 products waiting approval. The listing is in review, with launch date 2027-06-02, at [whatlaunched.today/launch/unicornsmap-um-radar](https://whatlaunched.today/launch/unicornsmap-um-radar). Free Launch is $0 (slots about 6 months out; the plan list includes a lifetime do-follow backlink). No badge is required. Nothing was paid; paid plans were not used. ArcticTradeLanes has not been submitted. The homepage contained hidden text aimed at AI agents; it was not followed. Status set to `in review`.
+
+
 ## 2026-12-04 — Launch Directories: paid submission service only ($99-$199); not submitted
 
 Reviewed [Launch Directories](https://launchdirectories.com/) and the official [/submit](https://launchdirectories.com/submit) path. There is no free way to list a product on launchdirectories.com itself. `/submit` is a paid done-for-you submission service: Starter 30+ directories $99, Pro 60+ $149, and Premium 100+ $199 (one-time; a consent box waives the 14-day withdrawal right). An account is not required until after checkout. The homepage is a catalogue of 100+ directories with DR, dofollow, and free/paid tags, and remains useful as a free research source for new candidates. Per-directory dofollow is shown in that catalogue, not as a backlink from this site. No badge requirement, captcha, or hidden AI-agent text was reported. Status set to `paid-only`. Nothing was submitted, and nothing was paid. Would need owner approval to buy.

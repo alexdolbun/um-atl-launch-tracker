@@ -11,12 +11,12 @@ Regenerate this file with `python3 render_tracker.py`.
 | Status | Count |
 | --- | ---: |
 | queued | 3 |
-| in review | 1 |
+| in review | 2 |
 | pending-user | 18 |
 | badge-required | 9 |
 | paid-only | 9 |
 | dead | 1 |
-| not started | 82 |
+| not started | 81 |
 | blocked-site | 1 |
 | **Total** | **124** |
 
@@ -92,7 +92,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 50 | [ProductFame](https://productfame.com) | Launch directory | Free (confirm paid extras on form) | no | unknown | yes / yes | not started |  |  | AgentLaunch: ~3K visits/mo, DR 37, nofollow. Submit loaded 200. |
 | 51 | [Launch Vault](https://www.launchvault.dev) | Launch directory | Free with badge (signin) | unknown | yes | yes / yes | not started |  |  | Ahrefs DR4 56, badge-gated (Launchscaler, 2026-12-01). Submit loaded 200. |
 | 52 | [All Top Startups](https://alltopstartups.com) | Startup directory | Free listings suspended | unknown | no | yes / yes | paid-only |  |  | DR/traffic unknown. Submit form loaded 200. Free listings were suspended as of 2026-12-02. Treat as paid-only until a free path is restored. |
-| 53 | [What Launched Today](https://whatlaunched.today) | Launch directory | Free; paid extras reported from $29 | unknown | yes | yes / yes | not started |  |  | AgentLaunch: ~40K visits/mo, DR 71. Submitium listed it as free dofollow without a badge, wait not announced. Homepage loaded 200. Find the current submit path after sign-in. |
+| 53 | [What Launched Today](https://whatlaunched.today) | Launch directory | Free Launch $0 (slots ~6 months out; lifetime do-follow per plan list). Paid: Quick Launch ~$19, Premium Launch EUR27, Featured Spot EUR36 (2 weeks EUR73), Product Review ~$63, directory packages ~$64+. | yes (free plan lists lifetime do-follow backlink) | yes (email+password; created 2026-12-04 with connected email) | yes / yes | in review | submitted 2026-12-04 free launch; in review; launch date 2027-06-02; page whatlaunched.today/launch/unicornsmap-um-radar |  | AgentLaunch: ~40K visits/mo, DR 71. Submitium listed it as free dofollow without a badge, wait not announced. Homepage loaded 200. Find the current submit path after sign-in. Submitted 2026-12-04: category Maps & Location, tags GIS, OSINT, maps, startups, AI agents; confirmation 'Launch submitted!'; 5,355 products waiting approval. No badge required. Homepage contains hidden text aimed at AI agents (not followed). ATL not yet submitted. |
 | 54 | [Startup Fast](https://www.startupfa.st) | Launch directory | Free with badge | no | no | yes / yes | not started |  |  | AgentLaunch: ~18K visits/mo, DR 73, nofollow, badge required. Form loaded 200. Not the same site as Startup Fame (startupfa.me). |
 | 55 | [Tiny Startups](https://www.tinystartups.com) | Startup directory | Free (founder country required) | yes | no | yes / yes | pending-user |  |  | Ahrefs DR4 67 (Launchscaler, 2026-12-01). Form loaded 200. Free dofollow listing. Submission paused 2026-12-02 pending the founder's country, which the form requires. |
 | 56 | [Huzzler](https://huzzler.so) | Launch directory | Free (signin) | yes | yes | yes / yes | not started |  |  | Ahrefs DR4 64, followed (Launchscaler, 2026-12-01). Submit loaded 200. |
