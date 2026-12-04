@@ -14,9 +14,9 @@ Regenerate this file with `python3 render_tracker.py`.
 | in review | 1 |
 | pending-user | 17 |
 | badge-required | 9 |
-| paid-only | 7 |
+| paid-only | 8 |
 | dead | 1 |
-| not started | 85 |
+| not started | 84 |
 | blocked-site | 1 |
 | **Total** | **124** |
 
@@ -119,7 +119,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 77 | [GetApp](https://www.getapp.com) | SaaS/software directory | Free vendor profile typical; paid options exist | unknown | yes | yes / yes | not started |  |  | Also Gartner Digital Markets, alongside Capterra. /vendors returned 403 to the bot; treat as live. |
 | 78 | [SourceForge](https://sourceforge.net) | SaaS/software directory | Free software listing path (confirm any paid featured upgrades) | yes | yes | yes / yes | not started |  |  | Third-party lists often give SourceForge very high DR (r88z cited 93, dofollow). Vendor submit path loaded 200. Better if you also have a public repo or downloadable software presence. |
 | 79 | [SoftwareSuggest](https://www.softwaresuggest.com) | SaaS/software directory | Vendor listing (often involves a sales call; Launchscaler marked how_to_list=phone) | unknown | yes | yes / yes | not started |  |  | Ahrefs DR4 79 (Launchscaler, 2026-12-01). Vendors page loaded 200. Expect a sales follow-up. |
-| 80 | [SpotSaaS](https://www.spotsaas.com) | SaaS/software directory | Free form (confirm paid featured options) | unknown | unknown | yes / yes | not started |  |  | Ahrefs DR4 70 (Launchscaler, 2026-12-01). Get-listed form loaded 200. |
+| 80 | [SpotSaaS](https://www.spotsaas.com) | SaaS/software directory | No free listing. One-time paid listing; price shown only after entering product details; refunded in full if not approved; no subscription. | unknown | yes (Vendor Portal work email + password at partners.spotsaas.com) | yes / yes | paid-only |  |  | Ahrefs DR4 70 (Launchscaler, 2026-12-01). Get-listed form loaded 200. Reviewed 2026-12-04: get-listed buttons lead to Vendor Portal login; editor review within 2 days; eligibility limited to verified B2B SaaS companies (consumer apps/internal tools excluded), so UM/ATL fit is uncertain. No badge requirement mentioned, no captcha seen, no hidden AI-agent text reported. Not submitted; needs owner approval to pay. |
 | 81 | [Tekpon](https://tekpon.com) | SaaS/software directory | Unknown (signin) | unknown | yes | yes / yes | not started |  |  | Ahrefs DR4 65 (Launchscaler, 2026-12-01). Get-listed path loaded 200. |
 | 82 | [Slashdot Software](https://slashdot.org/software) | SaaS/software directory | Unknown (often a vendor/claim flow; confirm on site) | unknown | yes | yes / yes | not started |  |  | Software comparison area on a high-authority domain. Landing page loaded 200. Find the current vendor/claim path in a browser. |
 | 83 | [Postmake](https://postmake.io) | Startup directory | Free with badge | unknown | no | yes / yes | badge-required |  |  | Ahrefs DR4 53, badge-gated (Launchscaler, 2026-12-01). Form loaded 200. Badge-gated. Waiting on a decision to place the site's badge or footer link before submitting. Do not promise a badge until approved. |

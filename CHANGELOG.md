@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-04 — SpotSaaS: paid one-time listing, B2B SaaS only, account required; not submitted
+
+Reviewed [SpotSaaS](https://www.spotsaas.com/) from the official get-listed path. Get-listed buttons lead to the Vendor Portal login, and new listings go to [partners.spotsaas.com/listing/new](https://partners.spotsaas.com/listing/new). There is no free listing. The listing is a one-time paid submission; the price is shown only after product details are entered, is refunded in full if not approved, and is not a subscription. Editor review is within 2 days. Eligibility is limited to verified B2B SaaS companies (consumer apps and internal tools are excluded), so UnicornsMap and ArcticTradeLanes fit is uncertain. A Vendor Portal account is required (work email and password). No badge requirement was mentioned, no captcha was seen, and no hidden AI-agent text was reported. Dofollow status remains unknown. Status set to `paid-only`. Nothing was submitted, and nothing was paid. Needs owner approval to pay.
+
+
 ## 2026-12-04 — SimilarLabs: paid-only ($30 dofollow listing, no free path); not submitted
 
 Reviewed [SimilarLabs](https://similarlabs.com/) from the official [submit form](https://similarlabs.com/submit). The form only asks for a Product URL, then "Pay $30 and continue." There is no free listing path. No badge requirement was stated, and no captcha or hidden AI-agent text was found. The site advertises DR 70 and about 181k visitors per 30 days. Official paid options: listing only $30 (instant publishing, dofollow); +30-day promotion $50; +60-day $80; +90-day $110; Featured add-on +$20 one-time or $40 lifetime; claiming an existing product is also paid. A Sign In control exists, but it is not required before the payment screen. Status set to `paid-only`. Nothing was submitted, and nothing was paid. Needs owner approval to pay.
