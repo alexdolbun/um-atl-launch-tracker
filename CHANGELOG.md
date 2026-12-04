@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-12-04 — SideProjects: free launch queue confirmed; email+password account; dofollow yes on live listings; not submitted
+
+Reviewed [SideProjects](https://sideprojects.net/) from the official homepage, [/pricing](https://sideprojects.net/pricing), [/login](https://sideprojects.net/login), [/register](https://sideprojects.net/register), [/projects/submit](https://sideprojects.net/projects/submit) (redirects to `/login?next=/projects/submit`), live product pages, official search, and the public [sitemap](https://sideprojects.net/sitemap.xml). Nothing was submitted, no account was created, and nothing was paid.
+
+Official plans on /pricing: Free launch is $0 — join the queue and launch when a slot opens, usually within a few weeks, with a homepage listing on launch day, a do-follow backlink, and a permanent project page. Skip the line is $29 one-time and adds a chosen launch date plus the weekly newsletter. Relaunch is $15 one-time. SideProjects Pro is $8/month or $79/year (founding-member price). Featured spot is $99/week, newsletter sponsor is $150/issue, and a project review is $120. Payments go through Stripe. Never pay without approval. The homepage hero also says launching is free, but it lists newsletter placement as a general benefit, while official pricing includes the newsletter only on Skip the line.
+
+No required site badge for a free listing. The daily leaderboard awards a badge to the top 3 by unique reactions; Pro and "Updated" badges are paid or prize items, not a listing requirement.
+
+An account is required. [/register](https://sideprojects.net/register) and [/login](https://sideprojects.net/login) use email and password only (username, email, password with a 6-character minimum). There are no OAuth buttons on those pages. Submit form fields were not seen, because they are behind login. This routine slot cannot type an email for a new account, so status is set to `pending-user` until an email is approved.
+
+Live product pages (Peptide Dosage Calculator, Jev AI, Game Thumb, Dough Calculator, Louderkit) use a direct Visit site URL with `rel="noopener"` only, which matches the official do-follow claim. Dofollow is recorded as yes.
+
+UnicornsMap and ArcticTradeLanes were not found: official search returned no matches, the sitemap lists 6954 project URLs with no match, and guessed slugs returned 404. Footer Privacy policy and Terms of use links are `href="#"` placeholders, and common legal paths returned 404, so no legal text was available to review. No hidden AI-agent instructions were found.
+
+
 ## 2026-12-04 — PitchWall: free plan exists; OAuth required; dofollow only confirmed on featured listings; not submitted
 
 Reviewed [PitchWall](https://pitchwall.co/) from the official homepage, [/submit/](https://pitchwall.co/submit), [FAQs](https://pitchwall.co/pages/faqs), [Terms](https://pitchwall.co/pages/terms), [Privacy Policy](https://pitchwall.co/pages/privacy-policy), [Advertise](https://pitchwall.co/pages/advertise), [/auth/login](https://pitchwall.co/auth/login), live product pages, and the public [products sitemap](https://pitchwall.co/sitemaps/products_sitemap.xml). [betapage.co](https://betapage.co/) 301-redirects here. Nothing was submitted, no account was created, and nothing was paid. No OAuth sign-in was started.
