@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-04 — Launch Directories: paid submission service only ($99-$199); not submitted
+
+Reviewed [Launch Directories](https://launchdirectories.com/) and the official [/submit](https://launchdirectories.com/submit) path. There is no free way to list a product on launchdirectories.com itself. `/submit` is a paid done-for-you submission service: Starter 30+ directories $99, Pro 60+ $149, and Premium 100+ $199 (one-time; a consent box waives the 14-day withdrawal right). An account is not required until after checkout. The homepage is a catalogue of 100+ directories with DR, dofollow, and free/paid tags, and remains useful as a free research source for new candidates. Per-directory dofollow is shown in that catalogue, not as a backlink from this site. No badge requirement, captcha, or hidden AI-agent text was reported. Status set to `paid-only`. Nothing was submitted, and nothing was paid. Would need owner approval to buy.
+
+
 ## 2026-12-04 — SourceForge: free vendor request form, no account; waiting on company/title/audience; not submitted
 
 Reviewed the official [SourceForge vendor request form](https://sourceforge.net/software/vendors/new). It is a complimentary listing (also syndicated to Slashdot and Top Business Software), with optional paid PLUS/PREMIUM promotion plans. No account is required to send the request; a SourceForge account is needed later to manage the page. Review is manual. No badge requirement was seen, and no captcha appeared (a Cloudflare check passed). Required fields include name, email, Company, Your Title, website, software title (52 characters), logo, description (1000 characters), Audience, and category (for example AI Data Analytics). Dofollow is not stated on the form (a prior third-party note still cites high-DR dofollow). The page contained hidden text aimed at AI agents; it was not followed. Status set to `pending-user` while waiting on the owner for Company, Title, and Audience values. Nothing was submitted, and nothing was paid.
