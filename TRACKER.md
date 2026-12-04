@@ -12,11 +12,11 @@ Regenerate this file with `python3 render_tracker.py`.
 | --- | ---: |
 | queued | 3 |
 | in review | 2 |
-| pending-user | 18 |
+| pending-user | 19 |
 | badge-required | 9 |
 | paid-only | 9 |
 | dead | 1 |
-| not started | 81 |
+| not started | 80 |
 | blocked-site | 1 |
 | **Total** | **124** |
 
@@ -70,7 +70,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 28 | [Foundr.ai](https://foundr.ai) | Startup directory | Unknown (signin required) | unknown | yes | yes / yes | not started |  |  | Separate from foundr.com and FoundrList. /submit redirects to /auth/login?next=/submit (loaded 200). DR/traffic unknown. |
 | 29 | [Bootstrappers](https://bootstrappers.io) | Community | Unknown (site has historically charged membership; current form not live) | unknown | unknown | yes / yes | not started |  |  | https://bootstrappers.io/submit loaded 200 but the page body is only 'Coming Soon (probably)'. Do not treat that URL as a working form. Older write-ups described a paid membership (~$19) that included a listing. Recheck the homepage before spending time or money. |
 | 30 | [Imgur](https://imgur.com) | Community | Free | no | yes | yes / yes | not started |  |  | Not a startup directory. Useful only to host or share screenshots/galleries that other submissions can link to. Upload page loaded 200. Links are typically nofollow. Weak SEO value; optional visibility/asset hosting. |
-| 31 | [TinyLaunch](https://www.tinylaunch.com) | Launch directory | Free queue; Premium / skip-the-queue $39 (confirm on pricing) | conditional | yes | yes / yes | not started |  |  | Ahrefs DR4 72 (Launchscaler, 2026-12-01); ~77K visits/mo (AgentLaunch). Submit redirects to login. Third parties: free dofollow often limited to the day's top 3; badge may be required. Confirm on a live listing. |
+| 31 | [TinyLaunch](https://www.tinylaunch.com) | Launch directory | Free Standard Launch (queue; badge and high-authority backlink only for daily top 3). Premium Launch $39 (guaranteed backlink, skip queue). Private Feedback $249, Public Review $399, combo $550. Top Spot $30/week, Mid-Feed Spot $15/week. | conditional (top 3 or Premium; featured listing sample had no nofollow) | yes (email+password, but Gmail addresses are forced to Google sign-in; Google/GitHub/X OAuth offered) | yes / yes | pending-user |  |  | Ahrefs DR4 72 (Launchscaler, 2026-12-01); ~77K visits/mo (AgentLaunch). Submit redirects to login. Third parties: free dofollow often limited to the day's top 3; badge may be required. Confirm on a live listing. Reviewed 2026-12-04: free plan has no badge requirement. Email sign-up with the connected Gmail was rejected: 'Gmail users must sign up with Google.' No account created, nothing submitted or paid. Waiting on owner: approve Google sign-in or provide a non-Gmail address. No hidden AI-agent text seen. |
 | 32 | [Open Launch](https://open-launch.com) | Launch directory | Free queue (reported booked far out); paid next-day slots reported around $12 | conditional | yes | yes / yes | not started |  |  | AgentLaunch: ~5K visits/mo, DR 72, free with badge, dofollow. Submit redirects to sign-in. One Oct 2026 guide said free launches were booked into 2027 and $12 bought a next-day slot with a backlink. Confirm current queue and price. |
 | 33 | [PeerPush](https://peerpush.com) | Launch directory | Free; paid extras reported from $45 | yes | yes | yes / yes | queued | [link](https://peerpush.com/p/unicornsmap-dollarum-radar-dakx) | [link](https://peerpush.com/p/arctictradelanes-dollaratl) | Ahrefs DR4 76 (Launchscaler, 2026-12-01); ~200K visits/mo (AgentLaunch). Form loaded 200. Confirm badge rules and link type on a published listing. Both products submitted 2026-12-02 on the free queue (~4.5 months; listings hidden until launch). $45 skip-the-queue was not purchased. UM: https://peerpush.com/p/unicornsmap-dollarum-radar-dakx (queue #16169). ATL: https://peerpush.com/p/arctictradelanes-dollaratl (queue #16170). |
 | 34 | [FounderMapp](https://foundermapp.com) | Startup directory | Free | unknown | yes | yes / yes | not started |  |  | DR/traffic unknown. Official: join with an X account and add a product page (no launch day; the page stays up). Optional revenue verification. Badge optional. |

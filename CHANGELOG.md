@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-04 — TinyLaunch: free launch without badge; Gmail sign-up forced to Google OAuth; waiting on owner
+
+Reviewed [TinyLaunch](https://www.tinylaunch.com/) and the official [submit path](https://www.tinylaunch.com/submit). Free Standard Launch has no badge requirement; the badge and high-authority backlink go to the day's top 3 as a prize. Premium Launch is $39 and guarantees a backlink while skipping the queue. Other paid options are Private Feedback $249, Public Review $399, a $550 combo, Top Spot $30/week, and Mid-Feed Spot $15/week. Dofollow is conditional (top 3 or Premium; a featured listing sample had no nofollow). Email-and-password sign-up is offered, but Gmail addresses are forced to Google sign-in, and Google, GitHub, and X OAuth are also offered. An email sign-up attempt with the connected Gmail was rejected: "Gmail users must sign up with Google." No account was created, nothing was submitted, and nothing was paid. No hidden AI-agent text was seen. Status set to `pending-user` until the owner approves Google sign-in or provides a non-Gmail address.
+
+
 ## 2026-12-04 — What Launched Today: UnicornsMap submitted (free launch, in review, launch 2027-06-02)
 
 Created an email-and-password account with the connected email and submitted UnicornsMap $UM Radar on the official [Free Launch](https://whatlaunched.today/dashboard/submit) path. Category was Maps & Location, with tags GIS, OSINT, maps, startups, and AI agents. The site confirmed "Launch submitted!" and showed 5,355 products waiting approval. The listing is in review, with launch date 2027-06-02, at [whatlaunched.today/launch/unicornsmap-um-radar](https://whatlaunched.today/launch/unicornsmap-um-radar). Free Launch is $0 (slots about 6 months out; the plan list includes a lifetime do-follow backlink). No badge is required. Nothing was paid; paid plans were not used. ArcticTradeLanes has not been submitted. The homepage contained hidden text aimed at AI agents; it was not followed. Status set to `in review`.
