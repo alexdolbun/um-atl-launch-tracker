@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-04 — SourceForge: free vendor request form, no account; waiting on company/title/audience; not submitted
+
+Reviewed the official [SourceForge vendor request form](https://sourceforge.net/software/vendors/new). It is a complimentary listing (also syndicated to Slashdot and Top Business Software), with optional paid PLUS/PREMIUM promotion plans. No account is required to send the request; a SourceForge account is needed later to manage the page. Review is manual. No badge requirement was seen, and no captcha appeared (a Cloudflare check passed). Required fields include name, email, Company, Your Title, website, software title (52 characters), logo, description (1000 characters), Audience, and category (for example AI Data Analytics). Dofollow is not stated on the form (a prior third-party note still cites high-DR dofollow). The page contained hidden text aimed at AI agents; it was not followed. Status set to `pending-user` while waiting on the owner for Company, Title, and Audience values. Nothing was submitted, and nothing was paid.
+
+
 ## 2026-12-04 — SpotSaaS: paid one-time listing, B2B SaaS only, account required; not submitted
 
 Reviewed [SpotSaaS](https://www.spotsaas.com/) from the official get-listed path. Get-listed buttons lead to the Vendor Portal login, and new listings go to [partners.spotsaas.com/listing/new](https://partners.spotsaas.com/listing/new). There is no free listing. The listing is a one-time paid submission; the price is shown only after product details are entered, is refunded in full if not approved, and is not a subscription. Editor review is within 2 days. Eligibility is limited to verified B2B SaaS companies (consumer apps and internal tools are excluded), so UnicornsMap and ArcticTradeLanes fit is uncertain. A Vendor Portal account is required (work email and password). No badge requirement was mentioned, no captcha was seen, and no hidden AI-agent text was reported. Dofollow status remains unknown. Status set to `paid-only`. Nothing was submitted, and nothing was paid. Needs owner approval to pay.
