@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-04 — SideProjects: account created; UnicornsMap submit rejected because free launch dates are full
+
+Created a SideProjects account with email and password (username `alexdolbun`; no verification step). The submit form asks for Project URL, Name, Tagline, About, optional gallery and demo video, a required Launch date (10 slots per day), and up to 3 categories. UnicornsMap $UM Radar was filled from the submission kit with category AI, but the Launch date dropdown had no options and the single submit returned "That launch date is full — pick another." Nothing was queued and nothing was paid; Skip the line ($29) was not used. Status set to `blocked-site`; retry in a later slot.
+
+
 ## 2026-12-04 — SideProjects: free launch queue confirmed; email+password account; dofollow yes on live listings; not submitted
 
 Reviewed [SideProjects](https://sideprojects.net/) from the official homepage, [/pricing](https://sideprojects.net/pricing), [/login](https://sideprojects.net/login), [/register](https://sideprojects.net/register), [/projects/submit](https://sideprojects.net/projects/submit) (redirects to `/login?next=/projects/submit`), live product pages, official search, and the public [sitemap](https://sideprojects.net/sitemap.xml). Nothing was submitted, no account was created, and nothing was paid.
