@@ -104,7 +104,19 @@ INTERNAL_PHRASES = [
     "short descriptions were lengthened",
     "no alternatives field on the form",
     "account email verification was still pending",
+    "no verification email had arrived",
+    "entered:",
+    "names dropped",
+    "no collaborations line",
+    "will email the feature date",
+    "the free queue is very long",
+    "optional paid skip the line",
+    "no logo, tags, long description",
+    "newsletter preference",
+    "hidden ai-agent instructions",
 ]
+
+
 
 
 

@@ -77,3 +77,12 @@ The Alternative.me form requires a short description of at least 100 characters.
 - **UnicornsMap (106 characters):** Agentic GIS radar for unicorns and events: OSINT to GIS for multi-currency, real-time mapping of unicorns.
 - **ArcticTradeLanes (110 characters):** Arctic GIS OSINT atlas for trade and lanes: Northern Sea Route and Polar Silk Road ports, lanes and companies.
 
+---
+
+## 5. 10words 10-word pitches (used 2026-12-06)
+
+The 10words form allows a project name and a description of 10 words or less. Extra words in the name were rejected, so $UM Radar and $ATL were dropped. There is no long-description or collaborations field.
+
+- **UnicornsMap (10 words):** Agentic GIS radar mapping unicorns and events in multiple currencies
+- **ArcticTradeLanes (10 words):** Arctic GIS OSINT atlas for Northern Sea Route trade lanes
+
