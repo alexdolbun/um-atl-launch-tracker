@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-05 — Feedough: not submitted (eligibility)
+
+Reviewed the official [Feedough submit-your-startup form](https://www.feedough.com/submit-your-startup/) on 2026-12-05. Submitting is free, and no account, badge, or payment is required. The monthly AI-startup list requires all five published rules, including a public pre-seed, seed, Series A, or Series B announcement from the last 18 months that Feedough can link to. No such announcement was found for UnicornsMap or ArcticTradeLanes, so nothing was submitted and no account was created. ArcticTradeLanes is also a weaker fit for an AI-startup list. The form is founders-only and says every field is required unless marked optional. Status set to `pending-user` in case a public funding link is provided; otherwise this site should stay skipped.
+
+
 ## 2026-12-05 — Geospatial Directory: UnicornsMap and ArcticTradeLanes submitted (in review)
 
 Submitted UnicornsMap $UM Radar and ArcticTradeLanes $ATL to [Geospatial Directory](https://geospatial.directory/submit/) on 2026-12-05, each as a separate message on the free /submit/ contact form (Name, Email, Message only; no categories, uploads, captcha, account, badge or payment). Each message included the product URL, description, a suggested category, tags, GitHub and a founder line. The site confirmed: "Thanks! Your message was sent." There is no ticket or status page; inclusion is editorial and checked against the product site. Status set to `in review`.
