@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-05 — GisForWeb: UnicornsMap submitted (in review)
+
+Submitted UnicornsMap $UM Radar to [GisForWeb](https://gisforweb.com/submit/) at about 05:34 Europe/Moscow on 2026-12-05, after earlier HTTP 500 "Server configuration error" attempts on 2026-12-03. The site confirmed: "Thank You! Your tool submission has been received. We'll review it and add it to the directory if it meets our criteria." The listing is free, with no account, no badge, and no logo field. Turnstile passed. The site gave no reference number or listing URL. ArcticTradeLanes was not submitted. Status set to `in review`.
+
+
 ## 2026-12-05 — EarlyHunt: free launch requires a site badge; not submitted
 
 Reviewed [EarlyHunt](https://earlyhunt.com/) from the official homepage, [/submit](https://earlyhunt.com/submit), [/pricing](https://earlyhunt.com/pricing), [/faq](https://earlyhunt.com/faq), [/what-you-get](https://earlyhunt.com/what-you-get), the public sitemap, live project pages, and the site's public llms.txt, AGENTS.md, and ai.txt pages. Nothing was submitted, no account was created, and nothing was paid. Official Free Launch is $0 and requires an EarlyHunt badge or link on the website for verification. Free listing links are nofollow by default; a free launch can earn dofollow only if the project finishes in the weekly top 3 (launches Monday 08:00 UTC, 7 days on the homepage, 15 free slots per week) and the badge is on the maker's site. Premium Launch is $29 one-time (official pages say to ignore third-party prices such as $10): no badge required, guaranteed dofollow (the site cites Ahrefs DR 67 from producthunt-alternatives.com, 12 October 2026), skip the queue, a launch blog with dofollow links, Launch Kit graphics, and social posts. An account is required (email magic link, Google OAuth, or GitHub OAuth). UnicornsMap and ArcticTradeLanes were not found in the public sitemap (2,717 project URLs). A sampled live project page used rel="nofollow noopener noreferrer" on the visit link. The site's public agent/crawler docs were not treated as instructions. Status set to `badge-required`.
