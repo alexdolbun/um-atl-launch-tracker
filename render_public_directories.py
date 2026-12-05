@@ -67,7 +67,15 @@ INTERNAL_PHRASES = [
     "has been received",
     "we'll review it",
     "we will review it",
+    "pre-check search",
+    "application submitted",
+    "submission id",
+    "we received your submission",
+    "hidden agent instructions",
+    "once approved it will appear",
 ]
+
+
 
 EMAIL_RE = re.compile(r"[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}", re.I)
 VAULT_RE = re.compile(r"vault[ _-]?\d+", re.I)
@@ -93,6 +101,8 @@ def public_notes(raw: str) -> str:
             continue
         kept.append(part.strip())
     text = " ".join(kept).strip()
+    text = re.sub(r"(?:^|(?<=[.!?]\s))Thank you\.(?:\s|$)", " ", text, flags=re.I)
+    text = re.sub(r"\s+", " ", text).strip()
     text = re.sub(r"^(?:And |Also |Then )", "", text).strip()
     if len(text) > 420:
         cut = text[:417].rsplit(" ", 1)[0]
