@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-06 — 10words: UnicornsMap and ArcticTradeLanes submitted (in review)
+
+Submitted UnicornsMap and ArcticTradeLanes to [10words](https://10words.io) at about 01:30 Europe/Moscow on 2026-12-06. An account was required (email and password; no email verification and no captcha). The submit form asks for Project Name (name only; extra words were rejected), Description (10 words or less), Project URL, an optional Twitter handle, Project type (Website was chosen) and a newsletter preference (No thanks). There is no logo, tags, long description, GitHub field, badge, backlink, OAuth, upvote or follow requirement. Names used: UnicornsMap and ArcticTradeLanes ($UM Radar / $ATL were dropped because the form rejects extra words). Pitches used are in `submission-kit.md`. Optional paid Skip the line upsell and $150/week sponsorship (https://10words.io/sponsor.html) were declined. 10words will email the feature date after review. The free queue is very long (about 10 years estimated; UnicornsMap about 3,616 days out, ArcticTradeLanes about 3,618 days out). No hidden AI-agent instructions were seen in visible text. Status set to `in review`.
+
+## 2026-12-06 — Alternative.me: verification email still not received
+
+As of 01:28 Europe/Moscow on 2026-12-06, no Alternative.me account verification email had arrived yet. Both product listings remain pending approval. Status stays `in review`.
+
+
 ## 2026-12-05 — Alternative.me: UnicornsMap and ArcticTradeLanes submitted (pending approval)
 
 Submitted UnicornsMap and ArcticTradeLanes to [Alternative.me](https://alternative.me/how-to/submit-software/) on 2026-12-05. A free account was required (display name, email and password; no captcha, no newsletter checkbox). The submit form asks for name, square icon, single category, short description (minimum 100 characters), full description, homepage, optional pricing URL, type, monetization, status, platforms, optional screenshots/videos, a fixed feature list, social links, optional pricing plans and synonyms. No fees, paid upsells, or badge requirement were seen. Both products were filed under Web > Tools, Online/SaaS, Freemium, Released, Browser, with features Map and API. Short descriptions were lengthened from the kit taglines to meet the 100-character minimum (the wording is in `submission-kit.md`). There is no alternatives field on the form. Account email verification was still pending after submit. No hidden AI-agent text was seen. No public listing URL yet. Status set to `in review`.
