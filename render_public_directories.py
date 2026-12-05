@@ -1,0 +1,174 @@
+#!/usr/bin/env python3
+"""Generate PUBLIC-DIRECTORIES.md from data/directories.csv.
+
+The public list is meant for anyone listing a startup. It leaves out
+submission statuses, confirmation links, emails, vault identifiers, and
+other internal tracker notes.
+
+Run from the repository root:
+
+    python3 render_public_directories.py
+
+Or:
+
+    python3 render_public_directories.py --root /path/to/um-atl-launch-tracker
+    python3 render_public_directories.py --output /path/to/startup-directories.md
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import re
+import sys
+from pathlib import Path
+
+INTERNAL_PHRASES = [
+    "submitted 20",
+    "submitted um",
+    "submitted atl",
+    "reviewed 20",
+    "waiting on",
+    "nothing was submitted",
+    "nothing was paid",
+    "no account was created",
+    "account created",
+    "status set to",
+    "status stays",
+    "status corrected",
+    "connected gmail",
+    "connected email",
+    "founder email",
+    "http 500",
+    "turnstile passed",
+    "hidden text aimed at ai agents",
+    "public agent/crawler",
+    "do not promise or place a badge",
+    "not submitted",
+    "arctictradelanes was not",
+    "unicornsmap form",
+    "unicornsmap went",
+    "unicornsmap was",
+    "values used",
+    "on hold",
+    "pending a decision",
+    "pending review",
+    "bot fetch",
+    "existing personal",
+    "draft saved",
+    "widget t",
+    "for the founder",
+    "owner approval",
+    "ask the owner",
+    "ask the user",
+    "retry in a",
+    "form filled",
+    "not attempted",
+    "has been received",
+    "we'll review it",
+    "we will review it",
+]
+
+EMAIL_RE = re.compile(r"[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}", re.I)
+VAULT_RE = re.compile(r"vault[ _-]?\d+", re.I)
+
+
+def md_escape(value: str) -> str:
+    text = (value or "").replace("\r\n", "\n").replace("\r", "\n")
+    text = " ".join(text.split())
+    return text.replace("|", "\\|")
+
+
+def public_notes(raw: str) -> str:
+    text = EMAIL_RE.sub("[email removed]", raw or "")
+    text = VAULT_RE.sub("[id removed]", text)
+    text = " ".join(text.split())
+    parts = re.split(r"(?<=[.!?])\s+", text)
+    kept = []
+    for part in parts:
+        if not part.strip():
+            continue
+        low = part.lower()
+        if any(p in low for p in INTERNAL_PHRASES):
+            continue
+        kept.append(part.strip())
+    text = " ".join(kept).strip()
+    text = re.sub(r"^(?:And |Also |Then )", "", text).strip()
+    if len(text) > 420:
+        cut = text[:417].rsplit(" ", 1)[0]
+        text = cut + "…"
+    return text
+
+
+def intro(count: int) -> str:
+    return f"""# Startup and product directories
+
+This is a reusable list of launch, review, GIS, OSINT, Web3 and related directories where a startup or product can be listed. It is free for anyone to use when listing their own company.
+
+Maintained by [@alexdolbun](https://x.com/alexdolbun); open to collaborations and listings on [UnicornsMap.com](https://unicornsmap.com) and [ArcticTradeLanes.com](https://arctictradelanes.com).
+
+The full submission tracker is at [github.com/alexdolbun/um-atl-launch-tracker](https://github.com/alexdolbun/um-atl-launch-tracker).
+
+This file is generated from that tracker's `data/directories.csv`. Costs, account rules and link attributes change, so check the official site before you submit. The list does not authorize payment or badge placement.
+
+**{count} directories** are in the table below.
+"""
+
+
+def render(rows: list[dict]) -> str:
+    lines = [
+        intro(len(rows)),
+        "| Name | URL | Category | Cost | Dofollow | Account | Notes |",
+        "| --- | --- | --- | --- | --- | --- | --- |",
+    ]
+    for row in rows:
+        name = md_escape(row.get("name", ""))
+        url = (row.get("url") or "").strip()
+        name_cell = f"[{name}]({url})" if url else name
+        lines.append(
+            "| "
+            + " | ".join(
+                [
+                    name_cell,
+                    md_escape(url),
+                    md_escape(row.get("category", "")),
+                    md_escape(row.get("cost", "")),
+                    md_escape(row.get("dofollow", "")),
+                    md_escape(row.get("account_needed", "")),
+                    md_escape(public_notes(row.get("notes", ""))),
+                ]
+            )
+            + " |"
+        )
+    lines.append("")
+    return "\n".join(lines)
+
+
+def find_root(explicit: Path | None) -> Path:
+    if explicit:
+        return explicit
+    here = Path(__file__).resolve().parent
+    for cand in (here, Path.cwd(), Path("/workspace/directory-tracker"), Path("/workspace/um-atl-launch-tracker")):
+        if (cand / "data" / "directories.csv").is_file():
+            return cand
+    raise SystemExit("Could not find data/directories.csv")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--root", type=Path, default=None)
+    parser.add_argument("--output", type=Path, default=None)
+    args = parser.parse_args()
+    root = find_root(args.root)
+    csv_path = root / "data" / "directories.csv"
+    with csv_path.open(newline="", encoding="utf-8") as fh:
+        rows = list(csv.DictReader(fh))
+    text = render(rows)
+    out = args.output or (root / "PUBLIC-DIRECTORIES.md")
+    out.write_text(text, encoding="utf-8", newline="\n")
+    print(f"Wrote {out} ({len(rows)} directories)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

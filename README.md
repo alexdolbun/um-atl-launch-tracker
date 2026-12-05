@@ -7,7 +7,7 @@ A ranked list of startup launch and backlink directories, plus a running record 
 
 This repository is the public tracker. It records where each product stands, what each site requires (badges, queues, payments, approvals, accounts), and the confirmation or listing links once a filing exists. It does not authorize payment or badge placement; those wait for an explicit go-ahead.
 
-The full table lives in [TRACKER.md](TRACKER.md). The machine-readable source is [data/directories.csv](data/directories.csv). Submission copy is in [submission-kit.md](submission-kit.md). Regenerate the markdown table and the counts below with `python3 render_tracker.py`.
+The full table lives in [TRACKER.md](TRACKER.md). The machine-readable source is [data/directories.csv](data/directories.csv). A reusable public list, without our private submission statuses, is in [PUBLIC-DIRECTORIES.md](PUBLIC-DIRECTORIES.md). Submission copy is in [submission-kit.md](submission-kit.md). Regenerate the markdown table and the counts below with `python3 render_tracker.py`, and the public list with `python3 render_public_directories.py`.
 
 ## The products
 
@@ -26,7 +26,7 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 ## Status today
 
 <!-- STATUS_COUNTS:START -->
-**124 directories** in the current ranked list.
+**171 directories** in the current ranked list.
 
 | Status | Count |
 | --- | ---: |
@@ -36,9 +36,9 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 | badge-required | 10 |
 | paid-only | 10 |
 | dead | 1 |
-| not started | 77 |
+| not started | 124 |
 | blocked-site | 1 |
-| **Total** | **124** |
+| **Total** | **171** |
 <!-- STATUS_COUNTS:END -->
 
 ## How the list is ranked
@@ -84,3 +84,5 @@ Do not pay for a listing, a skip-the-queue upgrade, or a featured placement with
 | [submission-kit.md](submission-kit.md) | Product names, taglines, descriptions, tags, and asset checklist. |
 | [CHANGELOG.md](CHANGELOG.md) | Dated record of publications and status changes. |
 | [render_tracker.py](render_tracker.py) | Regenerates `TRACKER.md` and the status counts in this README from the CSV. |
+| [PUBLIC-DIRECTORIES.md](PUBLIC-DIRECTORIES.md) | Public, reusable directory list (no private submission statuses). |
+| [render_public_directories.py](render_public_directories.py) | Regenerates `PUBLIC-DIRECTORIES.md` from the CSV. |
