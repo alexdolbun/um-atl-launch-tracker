@@ -84,7 +84,22 @@ INTERNAL_PHRASES = [
     "no hidden ai-agent text was seen",
     "no payment or badge was required",
     "after submit the site offered",
+    "a duplicate search",
+    "names used:",
+    "um tags:",
+    "atl tags:",
+    "kit tagline",
+    "required screenshot upload",
+    "emailed private edit link",
+    "the link itself is not recorded",
+    "after each submit",
+    "your submission is in",
+    "listings are public after review",
+    "all were declined",
+    "primary category data",
 ]
+
+
 
 
 
