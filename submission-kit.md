@@ -67,3 +67,13 @@ Prepare these once, then reuse. Several forms will reject a submission or delay 
 - A decision on which badges you will actually place on unicornsmap.com and arctictradelanes.com
 - Confirmation that $UM / $ATL meet CoinMarketCap and CoinGecko exchange-trading rules before those forms are filed
 - Final logo and screenshot files, not just the live pages
+
+---
+
+## 4. Alternative.me short descriptions (100+ characters, used 2026-12-05)
+
+The Alternative.me form requires a short description of at least 100 characters. The kit taglines were lengthened for that field:
+
+- **UnicornsMap (106 characters):** Agentic GIS radar for unicorns and events: OSINT to GIS for multi-currency, real-time mapping of unicorns.
+- **ArcticTradeLanes (110 characters):** Arctic GIS OSINT atlas for trade and lanes: Northern Sea Route and Polar Silk Road ports, lanes and companies.
+

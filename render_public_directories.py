@@ -97,7 +97,15 @@ INTERNAL_PHRASES = [
     "listings are public after review",
     "all were declined",
     "primary category data",
+    "a free account was created",
+    "submit form fields:",
+    "no fees, paid upsells",
+    "both products were filed under",
+    "short descriptions were lengthened",
+    "no alternatives field on the form",
+    "account email verification was still pending",
 ]
+
 
 
 
