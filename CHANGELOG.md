@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-05 — dApp Catalog: UnicornsMap submitted (in review)
+
+Submitted UnicornsMap $UM Radar to [dApp Catalog](https://dappcatalog.com/submit) at about 17:32 Europe/Moscow on 2026-12-05, on the free public form (no account, no payment, no badge, no captcha, no logo upload field). A pre-check search found 0 results for UnicornsMap. Values used: developer Alex Dolbun; tagline from the kit (41 characters); website and launch URL https://unicornsmap.com; categories AI & ML, Data, Analytics, Payments, Tools; blockchain Base; full description from the kit (526 characters); X and GitHub (UnicornsMap-com/UM-Radar) links; moderator-only contact provided. The site confirmed: "Application Submitted! Thank you. We received your submission and it will be reviewed." Submission ID: unicornsmap-um-radar. Once approved it will appear at https://dappcatalog.com/app/unicornsmap-um-radar. No hidden agent instructions were seen. ArcticTradeLanes was not submitted (not a fit for a dApp catalog). Status set to `in review`.
+
+
 ## 2026-12-05 — Feedough: not submitted (eligibility)
 
 Reviewed the official [Feedough submit-your-startup form](https://www.feedough.com/submit-your-startup/) on 2026-12-05. Submitting is free, and no account, badge, or payment is required. The monthly AI-startup list requires all five published rules, including a public pre-seed, seed, Series A, or Series B announcement from the last 18 months that Feedough can link to. No such announcement was found for UnicornsMap or ArcticTradeLanes, so nothing was submitted and no account was created. ArcticTradeLanes is also a weaker fit for an AI-startup list. The form is founders-only and says every field is required unless marked optional. Status set to `pending-user` in case a public funding link is provided; otherwise this site should stay skipped.
