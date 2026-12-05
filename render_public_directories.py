@@ -73,7 +73,19 @@ INTERNAL_PHRASES = [
     "we received your submission",
     "hidden agent instructions",
     "once approved it will appear",
+    "account was created",
+    "login is saved",
+    "fields used:",
+    "auto-filled launch date",
+    "left empty or untouched",
+    "the coin has been added",
+    "awaiting validation",
+    "no public listing url",
+    "no hidden ai-agent text was seen",
+    "no payment or badge was required",
+    "after submit the site offered",
 ]
+
 
 
 
