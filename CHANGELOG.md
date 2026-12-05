@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-05 — GisForWeb: ArcticTradeLanes submitted (in review)
+
+Submitted ArcticTradeLanes $ATL to [GisForWeb](https://gisforweb.com/submit/) at about 07:36 Europe/Moscow on 2026-12-05. It went through on the first try. The site confirmed: "Thank You! Your tool submission has been received. We'll review it and add it to the directory if it meets our criteria." The listing is free, with no account, no badge, and no logo field. Turnstile passed. The site gave no reference number or listing URL. Values used: Tool Name "ArcticTradeLanes $ATL", URL https://arctictradelanes.com, and the short description from the kit (123 characters). Status stays `in review` (both products now pending review).
+
+
 ## 2026-12-05 — GisForWeb: UnicornsMap submitted (in review)
 
 Submitted UnicornsMap $UM Radar to [GisForWeb](https://gisforweb.com/submit/) at about 05:34 Europe/Moscow on 2026-12-05, after earlier HTTP 500 "Server configuration error" attempts on 2026-12-03. The site confirmed: "Thank You! Your tool submission has been received. We'll review it and add it to the directory if it meets our criteria." The listing is free, with no account, no badge, and no logo field. Turnstile passed. The site gave no reference number or listing URL. ArcticTradeLanes was not submitted. Status set to `in review`.
