@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-05 — Geospatial Directory: UnicornsMap and ArcticTradeLanes submitted (in review)
+
+Submitted UnicornsMap $UM Radar and ArcticTradeLanes $ATL to [Geospatial Directory](https://geospatial.directory/submit/) on 2026-12-05, each as a separate message on the free /submit/ contact form (Name, Email, Message only; no categories, uploads, captcha, account, badge or payment). Each message included the product URL, description, a suggested category, tags, GitHub and a founder line. The site confirmed: "Thanks! Your message was sent." There is no ticket or status page; inclusion is editorial and checked against the product site. Status set to `in review`.
+
+
 ## 2026-12-05 — Expanded the directory list from the Miracle_NNnn post and 2026 research
 
 Added 47 directories to [data/directories.csv](data/directories.csv) (124 → 171). The source list is the @Miracle_NNnn post of 50 platforms ([x.com/Miracle_NNnn/status/2125099943882871126](https://x.com/Miracle_NNnn/status/2125099943882871126), 24 Nov 2026, 08:31 Europe/Moscow). Every name from that post that was not already in the tracker was added, except none were skipped as dead (Neil Patel AI Tools was considered as an extra candidate and was not added after the official page returned HTTP 500). Additional 2026 directories with a GIS, SaaS, startup or Web3 fit were added after official-page checks: Geospatial Directory, GeoAtlas, Enterprise League, GoodFirms, Clutch, TrustRadius, Software Advice, StartupBlink, YourStory, Coinvote, dApp Catalog, Coinranking, Blockspot and GeckoTerminal.
