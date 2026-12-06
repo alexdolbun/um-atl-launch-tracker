@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-06 — SmartBoats.org: submit ATL (in review)
+
+Submitted ArcticTradeLanes $ATL to [SmartBoats.org](https://smartboats.org/submit) at about 23:31 Europe/Moscow on 2026-12-06 through the free guest form. No fee, badge, account, captcha or newsletter box was required. Type was Commercial company; category was Open source (the project has a public GitHub repo); other categories are boat hardware or gear and were left unchecked; role was Founder / Owner. The one-line summary was the kit's 123-character ATL short description. HQ country and the optional "What makes it different" field (600-character limit, shorter than the kit long description) were left blank, so "Collaborations: @alexdolbun" could not be added. Only the required non-commercial consent box was checked. The site confirmed: "Thanks — your submission is in. We'll review your listing within about two weeks and reach out if we need anything else." No hidden agent instructions were seen. UnicornsMap was not submitted (not a fit). No public listing URL yet. Status set to `in review`.
+
+
 ## 2026-12-06 — Vessel API Hub: ArcticTradeLanes retry failed (blocked-site)
 
 Retried ArcticTradeLanes once on [Vessel API Hub](https://www.vessel-api-hub.com/apply) at about 21:30 Europe/Moscow on 2026-12-06, in a fresh session, using the same values as the 19:36 attempt. The site again showed "Failed to submit application". Nothing was sent. UnicornsMap was not submitted (not a fit). Status set to `blocked-site` because the form is broken on the site's side. Contacting the site by email needs owner consent.
