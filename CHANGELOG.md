@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-06 — SideProjects: retried, free launch dates still full
+
+Retried [SideProjects](https://sideprojects.net/projects/submit) at 09:27 Europe/Moscow on 2026-12-06 after signing in. The Launch date dropdown still had zero selectable free dates. Nothing was submitted, Skip the line was not clicked, and nothing was paid. Status stays `blocked-site`. Retry again in a few days.
+
+
 ## 2026-12-06 — StartupBlink: reviewed, on hold for city, company email and marketing consent
 
 Reviewed the official [StartupBlink add page](https://www.startupblink.com/startups/add) at about 07:33 Europe/Moscow on 2026-12-06. Adding a company requires a free account (Login/Register). The registration modal asks for first name, last name, email (helper text asks for a company email when adding a startup), password, confirm password, an optional "What best describes you" dropdown, and a required Location city autocomplete. No password rules, OAuth or captcha were seen. There is no terms checkbox; clicking Register agrees to the Terms, Data Use Policy, Cookie use and to receiving electronic communications (email and ads) from StartupBlink and partners, with unsubscribe available. The add page describes the listing as free. Pro account and Request Data upsells were seen, with no prices shown. No badge requirement was seen. Name searches on /startups for UnicornsMap, Unicorns Map, UM Radar, unicornsmap.com, ArcticTradeLanes, Arctic Trade Lanes, arctictradelanes.com and Arctic Trade returned nothing. No account was created, nothing was submitted, and nothing was paid. On hold for a Location city, a company-email preference, and acceptance of the marketing-communications consent. Status set to `pending-user`.
