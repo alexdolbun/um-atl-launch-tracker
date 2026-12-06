@@ -10,14 +10,14 @@ Regenerate this file with `python3 render_tracker.py`.
 
 | Status | Count |
 | --- | ---: |
-| queued | 3 |
+| queued | 4 |
 | in review | 13 |
 | pending-user | 23 |
 | badge-required | 10 |
 | paid-only | 10 |
 | dead | 1 |
 | not started | 114 |
-| candidate | 6 |
+| candidate | 5 |
 | blocked-site | 1 |
 | **Total** | **181** |
 
@@ -222,4 +222,4 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 178 | [Devpost](https://devpost.com) | Project portfolio | Free. Needs an account (GitHub, Google, Facebook, LinkedIn or email). | unknown (live listing links not checked) | yes (GitHub, Google, Facebook, LinkedIn or email) | yes / yes | candidate |  |  | Medium fit for both as project portfolio pages. A public X post lists its domain rating as 88 (third-party figure, not independently verified here). Added 2026-12-06 from daily directory discovery. Nothing submitted. Do not use OAuth without owner consent. |
 | 179 | [LaunchNests](https://www.launchnests.com) | Launch platform and dev-tool directory | Free launch with weekly free slots. The founder posted on X that all 25 week-50 slots are booked. Account method unclear. | unknown (its own social links are nofollow; live listing links not checked) | unknown | yes / no | candidate |  |  | Medium fit for UM, low for ATL. Added 2026-12-06 from daily directory discovery. Nothing submitted. |
 | 180 | [SmartBoats.org](https://smartboats.org) | Marine tech vendor directory | Free, no affiliate deal needed, human review within about 2 weeks, form with name and email, no account. | yes (rel=noopener) | no | no / yes | candidate |  |  | Low to medium fit for ATL (mostly smart-boat gear), low for UM. Added 2026-12-06 from daily directory discovery after a live-page check. Nothing submitted. |
-| 181 | [Vessel API Hub](https://www.vessel-api-hub.com) | Maritime data API directory | Reviewed by the site. Price, account and link details could not be read from the page. | unknown | unknown | no / yes | candidate |  |  | Medium fit for ATL only if ATL offers an API; low for UM. Added 2026-12-06 from daily directory discovery. Nothing submitted. |
+| 181 | [Vessel API Hub](https://www.vessel-api-hub.com) | Maritime data API directory | Free to apply; no fee, badge or account seen; site review includes API testing | unknown | no (guest form) | no / yes | queued |  | attempted 2026-12-06; the site's form failed to send, retry pending | Medium fit for ATL only if ATL offers an API; low for UM. Added 2026-12-06 from daily directory discovery. Nothing submitted. Submission pending. Reviewed 2026-12-06 around 19:36 Europe/Moscow for ATL only. The guest form asks for: Company Name, Website URL, Contact Name, Contact Email; API Service Name, Service Description, API Type (Vessel Tracking, AIS Data, Port Data, Weather Data, Maritime Analytics, Comprehensive Maritime Platform) and Geographic Coverage; Starting Price, which is required and free text; Optional Free Tier choice; Key Features, one per line; Optional API docs URL, demo URL and logo; a required review-consent checkbox; and an optional updates checkbox, which was left unchecked. The form was filled with Port Data and Regional; Starting Price "Free to browse; JSON payable per request via x402" (no invented dollar figure); the kit long description plus Collaborations: @alexdolbun; 8 key features taken only from kit facts; Free Tier left unset; and no logo, because no file input was reachable. Submit failed twice with the site's own error "Failed to submit application"; the backend connection closed with no response. Nothing was sent. No captcha or hidden AI-agent text. Next: retry in a fresh browser session on a later paced fire. Emailing the site instead needs owner consent. |
