@@ -142,7 +142,14 @@ INTERNAL_PHRASES = [
     "no captcha or hidden ai-agent text",
     "submission pending",
     "left as blocked-site",
+    "type: commercial company",
+    "role: founder",
+    "one-line summary:",
+    "non-commercial consent box was checked",
+    "reach out to the contact email",
+    "we'll review your listing",
 ]
+
 
 
 
