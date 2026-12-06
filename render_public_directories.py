@@ -129,7 +129,13 @@ INTERNAL_PHRASES = [
     "both filed under",
     "cookie/ad-consent dialog left unanswered",
     "catalog had no prior listing",
+    "name kept as",
+    "could not be added",
+    "turnstile check passed",
+    "confirmation: \"thank you",
+    "first screen of the homepage listing",
 ]
+
 
 
 
