@@ -26,7 +26,7 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 ## Status today
 
 <!-- STATUS_COUNTS:START -->
-**171 directories** in the current ranked list.
+**181 directories** in the current ranked list.
 
 | Status | Count |
 | --- | ---: |
@@ -37,8 +37,9 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 | paid-only | 10 |
 | dead | 1 |
 | not started | 114 |
+| candidate | 10 |
 | blocked-site | 1 |
-| **Total** | **171** |
+| **Total** | **181** |
 <!-- STATUS_COUNTS:END -->
 
 ## How the list is ranked
@@ -66,6 +67,7 @@ High-traffic general launch sites therefore sit near the top, followed by other 
 | `paid-only` | No usable free path right now. Do not pay without approval. |
 | `dead` | The site or submit path is gone (for example a parked domain). |
 | `not started` | Relevant or still being assessed; no submission yet. |
+| `candidate` | Newly found, not yet in the submission queue. |
 
 A confirmation or thanks URL in the UM / ATL link columns is proof of a filing, not always a live public listing. Some queues hide the page until launch day.
 

@@ -123,7 +123,11 @@ INTERNAL_PHRASES = [
     "unicornsmap and https://unicornsmap.com were entered",
     "website-save request returned a server error",
     "pricing page: free eur",
+    "without owner consent",
+    "do not use google oauth",
+    "do not use oauth without",
 ]
+
 
 
 
