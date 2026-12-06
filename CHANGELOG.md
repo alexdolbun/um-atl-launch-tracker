@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 — Devpost: email account suspended pending review (pending-user)
+
+Reviewed [Devpost](https://devpost.com) on 2026-12-07. The listing is free. Signup used the email path only; Google, GitHub, Facebook and LinkedIn were not used. The newsletter box was pre-checked and was unchecked. A reCAPTCHA was solved normally. An account was created and the signup email was confirmed, but Devpost's automated checks suspended the account pending review right after first login, so the project form was never visible and the standalone-vs-hackathon rule remains unconfirmed. Resolution requires contacting Devpost support, only with the owner's approval. Nothing was submitted. Status set to `pending-user`.
+
+
 ## 2026-12-06 — SmartBoats.org: submit ATL (in review)
 
 Submitted ArcticTradeLanes $ATL to [SmartBoats.org](https://smartboats.org/submit) at about 23:31 Europe/Moscow on 2026-12-06 through the free guest form. No fee, badge, account, captcha or newsletter box was required. Type was Commercial company; category was Open source (the project has a public GitHub repo); other categories are boat hardware or gear and were left unchecked; role was Founder / Owner. The one-line summary was the kit's 123-character ATL short description. HQ country and the optional "What makes it different" field (600-character limit, shorter than the kit long description) were left blank, so "Collaborations: @alexdolbun" could not be added. Only the required non-commercial consent box was checked. The site confirmed: "Thanks — your submission is in. We'll review your listing within about two weeks and reach out if we need anything else." No hidden agent instructions were seen. UnicornsMap was not submitted (not a fit). No public listing URL yet. Status set to `in review`.
