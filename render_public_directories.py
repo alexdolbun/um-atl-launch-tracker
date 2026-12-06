@@ -134,7 +134,14 @@ INTERNAL_PHRASES = [
     "turnstile check passed",
     "confirmation: \"thank you",
     "first screen of the homepage listing",
+    "form was filled",
+    "failed to submit application",
+    "backend connection closed",
+    "nothing was sent",
+    "needs owner consent",
+    "no captcha or hidden ai-agent text",
 ]
+
 
 
 
