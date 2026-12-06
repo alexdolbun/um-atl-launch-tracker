@@ -114,7 +114,13 @@ INTERNAL_PHRASES = [
     "no logo, tags, long description",
     "newsletter preference",
     "hidden ai-agent instructions",
+    "pro $49/month ($588/year) was declined",
+    "faq and terms were not fully checked",
+    "nothing was created",
+    "existing-listing search was inconclusive",
+    "cloudflare returned 429",
 ]
+
 
 
 
