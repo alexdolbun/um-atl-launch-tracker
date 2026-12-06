@@ -148,7 +148,10 @@ INTERNAL_PHRASES = [
     "non-commercial consent box was checked",
     "reach out to the contact email",
     "we'll review your listing",
+    "contacting devpost support",
+    "owner's approval",
 ]
+
 
 
 
