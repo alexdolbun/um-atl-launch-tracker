@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-06 — Vessel API Hub: ArcticTradeLanes retry failed (blocked-site)
+
+Retried ArcticTradeLanes once on [Vessel API Hub](https://www.vessel-api-hub.com/apply) at about 21:30 Europe/Moscow on 2026-12-06, in a fresh session, using the same values as the 19:36 attempt. The site again showed "Failed to submit application". Nothing was sent. UnicornsMap was not submitted (not a fit). Status set to `blocked-site` because the form is broken on the site's side. Contacting the site by email needs owner consent.
+
+
 ## 2026-12-06 — Vessel API Hub: ArcticTradeLanes attempt failed (queued)
 
 Reviewed [Vessel API Hub](https://www.vessel-api-hub.com/apply) at about 19:36 Europe/Moscow on 2026-12-06 for ArcticTradeLanes only. The guest form is free to apply, with no fee, badge or account seen; the site review includes API testing. Fields include Company Name, Website URL, Contact Name, Contact Email, API Service Name, Service Description, API Type, Geographic Coverage, a required free-text Starting Price, an optional Free Tier choice, Key Features, optional API docs URL, demo URL and logo, a required review-consent checkbox, and an optional updates checkbox (left unchecked). The form was filled with API Type Port Data, Geographic Coverage Regional, Starting Price "Free to browse; JSON payable per request via x402" (no invented dollar figure), the kit long description plus "Collaborations: @alexdolbun", and 8 key features taken only from kit facts. Free Tier was left unset, and no logo was uploaded because no file input was reachable. Submit failed twice with the site's own error "Failed to submit application"; the backend connection closed with no response. Nothing was sent. No captcha or hidden AI-agent text was seen. UnicornsMap was not submitted (not a fit). Status set to `queued` for a later retry in a fresh browser session. Emailing the site instead needs owner consent.
