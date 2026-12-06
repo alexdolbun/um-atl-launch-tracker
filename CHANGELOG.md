@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-06 — EpicTools: UnicornsMap and ArcticTradeLanes submitted (in review)
+
+Submitted UnicornsMap and ArcticTradeLanes to [EpicTools](https://epictools.tech/submit/) on 2026-12-06 through the no-account form (name, email, tool name, and one textarea for URL and description, with category GEOINT & Mobility, tags, and "Collaborations: @alexdolbun"). A required privacy-consent box covers review only. Listing is never paid; no badge or captcha was required; the newsletter field was left unused. No reference id was given, and no public listing URL yet. Status set to `in review`.
+
+
 ## 2026-12-06 — OSINT4ALL: UnicornsMap and ArcticTradeLanes submitted (in review)
 
 Submitted UnicornsMap and ArcticTradeLanes to [OSINT4ALL](https://osint4all.com/submit-a-tool/) on 2026-12-06 through the no-account form (tool name, official URL, why it matters, and use cases with "Collaborations: @alexdolbun"). No badge, fee, or captcha was required. Submissions go to human review; publication is not guaranteed, and no reference id was given. No public listing URL yet. Status set to `in review`.
