@@ -31,6 +31,7 @@ STATUS_ORDER = [
     "paid-only",
     "dead",
     "not started",
+    "candidate",
 ]
 
 STATUS_START = "<!-- STATUS_COUNTS:START -->"
@@ -140,6 +141,7 @@ def render_tracker(rows: list[dict]) -> str:
         "- **paid-only** — no usable free path right now; do not pay without approval.",
         "- **dead** — site or submit path is gone (for example a parked domain).",
         "- **not started** — relevant or still being assessed; no submission yet.",
+        "- **candidate** — newly found, not yet in the submission queue.",
         "",
         "Dofollow values are `yes`, `no`, `conditional`, or `unknown`.",
         "Domain Rating and traffic figures in the notes come from Launchscaler (Ahrefs) and AgentLaunch 2026 tables, or are marked unknown.",

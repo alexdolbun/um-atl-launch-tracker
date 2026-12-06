@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-06 — Daily discovery: 10 new directory candidates added
+
+Added 10 directories from the 10:05 Europe/Moscow daily discovery on 2026-12-06, after checking that none were already in the tracker. OSINT Tools (https://osinttools.me) is a different site from the existing OSINT Tools Library (https://tools.osintnewsletter.com). Status for all 10 is `candidate` (newly found, not yet in the submission queue). Nothing was submitted. The new rows are: Make with MapLibre (GIS/MapLibre showcase; high fit for both if they render with MapLibre or Protomaps); OSINT Tools; OSINT4ALL; EpicTools; MaritimeSoftware.co (ATL-focused); Startup Stash (UM-focused; paid plans exist, do not pay without approval); Devpost (OAuth is offered and needs owner consent); LaunchNests (the founder posted that week-50 free slots are booked); SmartBoats.org (ATL-focused); and Vessel API Hub (ATL-focused if an API is offered). Costs, account rules and dofollow notes are taken only from the discovery check; no Domain Rating, traffic or prices were invented.
+
+
 ## 2026-12-06 — SideProjects: retried, free launch dates still full
 
 Retried [SideProjects](https://sideprojects.net/projects/submit) at 09:27 Europe/Moscow on 2026-12-06 after signing in. The Launch date dropdown still had zero selectable free dates. Nothing was submitted, Skip the line was not clicked, and nothing was paid. Status stays `blocked-site`. Retry again in a few days.
