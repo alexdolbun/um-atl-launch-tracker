@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-06 — OSINT Tools: UnicornsMap and ArcticTradeLanes submitted (in review)
+
+Submitted UnicornsMap and ArcticTradeLanes to [OSINT Tools](https://osinttools.me/submit) at about 15:33 Europe/Moscow on 2026-12-06 through the guest form (no account; Google sign-in is optional and was not used). Fields used: Website name, URL, primary category, optional secondary category, description up to 5000 characters, and a CLI checkbox. Both were filed under Geolocation Tools / Maps > Geolocation Tools, with kit long descriptions plus "Collaborations: @alexdolbun", and names kept as UnicornsMap $UM Radar and ArcticTradeLanes $ATL. The site confirmed: "Your website was submitted and is now pending review." No captcha, newsletter, badge or fee was required. A cookie/ad-consent dialog was left unanswered. The catalog had no prior listing for either product. No public listing URL yet. Status set to `in review`.
+
+
 ## 2026-12-06 — EpicTools: UnicornsMap and ArcticTradeLanes submitted (in review)
 
 Submitted UnicornsMap and ArcticTradeLanes to [EpicTools](https://epictools.tech/submit/) on 2026-12-06 through the no-account form (name, email, tool name, and one textarea for URL and description, with category GEOINT & Mobility, tags, and "Collaborations: @alexdolbun"). A required privacy-consent box covers review only. Listing is never paid; no badge or captcha was required; the newsletter field was left unused. No reference id was given, and no public listing URL yet. Status set to `in review`.
