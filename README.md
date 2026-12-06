@@ -32,11 +32,11 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 | --- | ---: |
 | queued | 3 |
 | in review | 9 |
-| pending-user | 21 |
+| pending-user | 22 |
 | badge-required | 10 |
 | paid-only | 10 |
 | dead | 1 |
-| not started | 116 |
+| not started | 115 |
 | blocked-site | 1 |
 | **Total** | **171** |
 <!-- STATUS_COUNTS:END -->
