@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-06 — MaritimeSoftware.co: ArcticTradeLanes submitted (in review)
+
+Submitted ArcticTradeLanes $ATL to [MaritimeSoftware.co](https://maritimesoftware.co/submit/) at about 17:30 Europe/Moscow on 2026-12-06 through the guest form. The About page describes the directory as 100% free to use. Fields: Tool Name, Website URL, Short Description (max 200 characters), Your Name and Your Email. The name was kept as ArcticTradeLanes $ATL, and the short description was the kit's 123-character ATL short description. There is no long-description, category, tag, pricing or logo field, so "Collaborations: @alexdolbun" could not be added. A Cloudflare Turnstile check passed on its own. No account, fee, badge, newsletter or consent checkbox was required. The site confirmed: "Thank You! Your tool submission has been received. We'll review it and add it to the directory if it meets our criteria." Only the first screen of the homepage listing was checked for an existing ATL entry, and none was seen. UnicornsMap was not submitted (not a fit). No public listing URL yet. Status set to `in review`.
+
+
 ## 2026-12-06 — OSINT Tools: UnicornsMap and ArcticTradeLanes submitted (in review)
 
 Submitted UnicornsMap and ArcticTradeLanes to [OSINT Tools](https://osinttools.me/submit) at about 15:33 Europe/Moscow on 2026-12-06 through the guest form (no account; Google sign-in is optional and was not used). Fields used: Website name, URL, primary category, optional secondary category, description up to 5000 characters, and a CLI checkbox. Both were filed under Geolocation Tools / Maps > Geolocation Tools, with kit long descriptions plus "Collaborations: @alexdolbun", and names kept as UnicornsMap $UM Radar and ArcticTradeLanes $ATL. The site confirmed: "Your website was submitted and is now pending review." No captcha, newsletter, badge or fee was required. A cookie/ad-consent dialog was left unanswered. The catalog had no prior listing for either product. No public listing URL yet. Status set to `in review`.
