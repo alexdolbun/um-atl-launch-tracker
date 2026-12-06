@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-06 — OSINT4ALL: UnicornsMap and ArcticTradeLanes submitted (in review)
+
+Submitted UnicornsMap and ArcticTradeLanes to [OSINT4ALL](https://osint4all.com/submit-a-tool/) on 2026-12-06 through the no-account form (tool name, official URL, why it matters, and use cases with "Collaborations: @alexdolbun"). No badge, fee, or captcha was required. Submissions go to human review; publication is not guaranteed, and no reference id was given. No public listing URL yet. Status set to `in review`.
+
+
 ## 2026-12-06 — Daily discovery: 10 new directory candidates added
 
 Added 10 directories from the 10:05 Europe/Moscow daily discovery on 2026-12-06, after checking that none were already in the tracker. OSINT Tools (https://osinttools.me) is a different site from the existing OSINT Tools Library (https://tools.osintnewsletter.com). Status for all 10 is `candidate` (newly found, not yet in the submission queue). Nothing was submitted. The new rows are: Make with MapLibre (GIS/MapLibre showcase; high fit for both if they render with MapLibre or Protomaps); OSINT Tools; OSINT4ALL; EpicTools; MaritimeSoftware.co (ATL-focused); Startup Stash (UM-focused; paid plans exist, do not pay without approval); Devpost (OAuth is offered and needs owner consent); LaunchNests (the founder posted that week-50 free slots are booked); SmartBoats.org (ATL-focused); and Vessel API Hub (ATL-focused if an API is offered). Costs, account rules and dofollow notes are taken only from the discovery check; no Domain Rating, traffic or prices were invented.

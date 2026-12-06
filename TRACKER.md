@@ -11,13 +11,13 @@ Regenerate this file with `python3 render_tracker.py`.
 | Status | Count |
 | --- | ---: |
 | queued | 3 |
-| in review | 9 |
+| in review | 10 |
 | pending-user | 23 |
 | badge-required | 10 |
 | paid-only | 10 |
 | dead | 1 |
 | not started | 114 |
-| candidate | 10 |
+| candidate | 9 |
 | blocked-site | 1 |
 | **Total** | **181** |
 
@@ -215,7 +215,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 171 | [City-Data](https://www.city-data.com) | Startup directory | Not a conventional product directory (city statistics and forums). Homepage returned HTTP 429 (bot check) on 2026-12-05. | unknown | unknown | no / no | not started |  |  | Included because it appears on the Miracle_NNnn 50-directory list. Poor fit as a listing target. Added 2026-12-05 from the Miracle_NNnn 50-directory post (https://x.com/Miracle_NNnn/status/2125099943882871126, 24 Nov 2026) and official pages checked the same day. Nothing submitted. |
 | 172 | [Make with MapLibre](https://makewithmaplibre.com) | GIS showcase | Free, no account (email optional), manual review. Needs the URL where the map appears and a 1–2 sentence description; proof that it uses MapLibre can be added. | yes (live page outbound links had rel=noopener noreferrer only, no nofollow/ugc/sponsored) | no (email optional) | yes / yes | candidate |  |  | GIS/MapLibre showcase. High fit for both products if they render with MapLibre or Protomaps. Added 2026-12-06 from daily directory discovery after a live-page check. Nothing submitted. |
 | 173 | [OSINT Tools](https://osinttools.me) | OSINT directory | Free. Submissions start as pending and are reviewed. The site has a Sign in with Google option; it is unclear whether the form requires it. | yes (25 outbound links on the homepage, 0 nofollow) | unknown (Google sign-in offered; unclear if required) | yes / yes | candidate |  |  | OSINT tool directory, distinct from OSINT Tools Library (tools.osintnewsletter.com). High fit for UM, medium for ATL. Added 2026-12-06 from daily directory discovery after a live-page check. Nothing submitted. Do not use Google OAuth without owner consent. |
-| 174 | [OSINT4ALL](https://osint4all.com) | OSINT directory | Free, editorial review, no account (tool name, URL, use case, email). | unknown (live listing links not checked) | no | yes / yes | candidate |  |  | High fit for UM, medium for ATL. Added 2026-12-06 from daily directory discovery. Nothing submitted. |
+| 174 | [OSINT4ALL](https://osint4all.com) | OSINT directory | Free, editorial review, no account (tool name, URL, use case, email). | unknown (live listing links not checked) | no | yes / yes | in review | submitted 2026-12-06 (editorial review; no public URL yet) | submitted 2026-12-06 (editorial review; no public URL yet) | High fit for UM, medium for ATL. Added 2026-12-06 from daily directory discovery. Nothing submitted. Submitted 2026-12-06 via the no-account form (tool name, official URL, why it matters, use cases with Collaborations: @alexdolbun). No badge, fee, or captcha. Human review; publication not guaranteed; no reference id. |
 | 175 | [EpicTools](https://epictools.tech) | OSINT marketplace and catalog | The site says listing is never paid. Editorial review, form with name and email, no account. | unknown (live listing links not checked) | no | yes / yes | candidate |  |  | High fit for UM, medium for ATL. Added 2026-12-06 from daily directory discovery. Nothing submitted. |
 | 176 | [MaritimeSoftware.co](https://maritimesoftware.co) | Maritime software directory | Free to use. The submit page does not state a fee or say whether an account is needed. About 303 products. | unknown (live listing links not checked) | unknown | no / yes | candidate |  |  | High fit for ATL (AIS, ports, voyage tools), low for UM. Added 2026-12-06 from daily directory discovery. Nothing submitted. |
 | 177 | [Startup Stash](https://startupstash.com) | Startup directory | Free application with a work email and editor review; approval can take weeks. Paid plans are $299 or $599 one-time. Never pay without approval. | unknown (paid spots use rel=sponsored; free listings unverified) | yes (work email) | yes / no | candidate |  |  | Medium fit for UM, low for ATL. Added 2026-12-06 from daily directory discovery. Nothing submitted. |
