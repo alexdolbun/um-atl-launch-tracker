@@ -119,7 +119,13 @@ INTERNAL_PHRASES = [
     "nothing was created",
     "existing-listing search was inconclusive",
     "cloudflare returned 429",
+    "all declined",
+    "unicornsmap and https://unicornsmap.com were entered",
+    "website-save request returned a server error",
+    "pricing page: free eur",
 ]
+
+
 
 
 
