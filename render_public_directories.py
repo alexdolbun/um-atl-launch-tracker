@@ -140,7 +140,10 @@ INTERNAL_PHRASES = [
     "nothing was sent",
     "needs owner consent",
     "no captcha or hidden ai-agent text",
+    "submission pending",
+    "left as blocked-site",
 ]
+
 
 
 
