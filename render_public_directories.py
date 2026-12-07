@@ -168,7 +168,10 @@ INTERNAL_PHRASES = [
     "confirmation: 'added web site confirmation",
     "neither site was indexed before",
     "a url and an email only",
+    "neither product listed yet",
+    "next step is creating",
 ]
+
 
 
 
