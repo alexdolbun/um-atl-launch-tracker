@@ -11,12 +11,12 @@ Regenerate this file with `python3 render_tracker.py`.
 | Status | Count |
 | --- | ---: |
 | queued | 3 |
-| in review | 15 |
+| in review | 16 |
 | pending-user | 24 |
 | badge-required | 13 |
 | paid-only | 10 |
 | dead | 1 |
-| not started | 111 |
+| not started | 110 |
 | candidate | 2 |
 | blocked-site | 2 |
 | **Total** | **181** |
@@ -91,7 +91,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 47 | [ScrollLaunch](https://www.scrolllaunch.com) | Launch directory | Free with badge; confirm paid options on site | conditional | yes | yes / yes | not started |  |  | AgentLaunch: ~51K visits/mo, DR 70, mixed link type, badge and account. Homepage loaded 200. Find the current submit path after sign-in. |
 | 48 | [SimilarLabs](https://similarlabs.com) | Startup directory | No free listing. Listing only $30 (instant publishing, dofollow); +30-day promotion $50; +60-day $80; +90-day $110; Featured add-on +$20 one-time or $40 lifetime; claim existing product also paid. | yes (paid listings) | unknown (Sign In exists; not required before payment screen) | yes / yes | paid-only |  |  | AgentLaunch: ~63K visits/mo, DR 69. Homepage loaded 200. Locate the current submit control on the site. Reviewed 2026-12-04: submit form only asks Product URL then 'Pay $30 and continue'; no free path, no badge requirement stated, no captcha, no hidden AI-agent text. Site advertises DR 70, ~181k visitors/30 days. Needs owner approval to pay; not submitted. |
 | 49 | [SideProjectors](https://www.sideprojectors.com) | Community | Free / freemium (marketplace + showcase) | unknown | yes | yes / yes | not started |  |  | More a side-project marketplace than a launch board. Homepage loaded 200. DR/traffic unknown in Launchscaler DR columns. |
-| 50 | [Website Launches](https://websitelaunches.com) | Launch directory | Free | no | no | yes / yes | not started |  |  | AgentLaunch: ~33K visits/mo, DR 68, nofollow, no badge, no account. Homepage loaded 200. Confirm the current submit path on the site. |
+| 50 | [Website Launches](https://websitelaunches.com) | Launch directory | Free. The "Request Site Review" form takes a domain only. There is no account, badge, captcha or fee. | no | no | yes / yes | in review | domain review requested 2026-12-07 (unicornsmap.com); automatic listing if detected; no public URL yet | domain review requested 2026-12-07 (arctictradelanes.com); automatic listing if detected; no public URL yet | AgentLaunch: ~33K visits/mo, DR 68, nofollow, no badge, no account. Homepage loaded 200. Confirm the current submit path on the site. Reviewed and submitted 2026-12-07. Domain review requested for both products on 2026-12-07; listing is automatic if detected and is not guaranteed. The footer link 'Request Site Review' goes to /submit-site.php, which has a single Domain field. There are no descriptions, tags, logo or contact fields. The site auto-detects launches and assigns system-determined launch dates; listing is not guaranteed. Duplicate check: /site/unicornsmap.com and /site/arctictradelanes.com both returned 'no such domain name' before submitting. Confirmation for both: 'Thanks — we'll check this domain against our detection systems. If the site is live, it will be listed automatically with a system-determined launch date.' No hidden AI-agent instructions were seen. Nofollow per AgentLaunch. |
 | 51 | [Firsto](https://firsto.co) | Launch directory | Free with badge (signin) | yes | yes | yes / yes | not started |  |  | Ahrefs DR4 55, badge-gated (Launchscaler, 2026-12-01); ~37K visits/mo (AgentLaunch). Submit loaded 200. |
 | 52 | [Launchpadly](https://launchpadly.com) | Launch directory | N/A (domain parked) | yes | no | yes / yes | dead |  |  | AgentLaunch: ~14K visits/mo, DR 70, free, dofollow, no badge. Homepage loaded 200. Confirm current submit URL on the site. Site is dead as of 2026-12-02 (parked domain). Do not submit. |
 | 53 | [Days Launch](https://dayslaunch.com) | Launch directory | Free with badge (signin) | yes | yes | yes / yes | not started |  |  | AgentLaunch: ~2K visits/mo, DR 62. Homepage loaded 200. Daily board; badge typically required. |

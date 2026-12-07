@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 — Website Launches: domain review requested for UnicornsMap and ArcticTradeLanes (in review)
+
+Requested a domain review for UnicornsMap and ArcticTradeLanes on [Website Launches](https://websitelaunches.com/submit-site.php) on 2026-12-07. The footer link "Request Site Review" goes to a guest form with a single Domain field; there are no descriptions, tags, logo, contact, account, badge, captcha or fee. The site auto-detects launches and assigns system-determined launch dates; listing is not guaranteed. A pre-check of the site pages for both domains returned no existing listing. The site confirmed for both: "Thanks — we'll check this domain against our detection systems. If the site is live, it will be listed automatically with a system-determined launch date." No hidden AI-agent instructions were seen. No public listing URL yet. Status set to `in review`.
+
+
 ## 2026-12-07 — OSINT R.: UnicornsMap and ArcticTradeLanes submitted (in review)
 
 Submitted UnicornsMap and ArcticTradeLanes to [OSINT R.](https://osint.rokibulroni.com/submit) at about 03:30 Europe/Moscow on 2026-12-07 through the guest form. A tools-page search beforehand returned no results for UnicornsMap, unicornsmap.com, ArcticTradeLanes or arctictradelanes.com. The live category dropdown has no Geospatial Research And Mapping Tools option, so both were filed under Geospatial & Real World (moderators may adjust the category). Fields: tool name, website/repo URL, category, what it does, and handle. Both used the kit short description plus "Collaborations: @alexdolbun", and the handle @alexdolbun. There is no separate repo field. The site confirmed: "Tool Submitted! ... Your submission is pending review." No account, fee, badge, captcha or newsletter was required. No hidden AI-agent instructions were seen. No public listing URL yet. Status set to `in review`.
