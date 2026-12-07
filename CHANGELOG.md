@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 — OSINT Tools Library: UnicornsMap submitted (in review)
+
+Submitted UnicornsMap once to [OSINT Tools Library](https://tools.osintnewsletter.com) at about 23:30 Europe/Moscow on 2026-12-07 via the official Google Form. No sign-in, no email field, no fee or badge. Confirmation: "Your response has been recorded." Filled from `drafts/osint-tools-library-um.md` with edits: a neutral cookies/privacy sentence (no published policy; third-party ad scripts; Cloudflare), the "until a cookie policy" ethics bullet dropped, "UNCONFIRMED" rephrased to "not stated on the site", and LinkedIn left blank. Contributor name Aleksei Dolgikh. Moderator review pending. ArcticTradeLanes not yet submitted (next slot candidate). No hidden AI-agent text seen. Status set to `in review`.
+
+
 ## 2026-12-07 — Alchemy Dapp Store: pending-user
 
 Reviewed the [Alchemy Dapp Store](https://www.alchemy.com/dapps/submit) form at 21:32 Europe/Moscow on 2026-12-07 for UnicornsMap only (ArcticTradeLanes is not a web3 app). Nothing was submitted. No account, wallet, payment or badge. Required fields include programming languages (multi-select) and pricing type (Free/Freemium/Open-source/Paid/Transaction fees), which are waiting on the owner. Also required: URL slug (plan: unicornsmap), category (plan: AI), chains (Base), a 50–100 character one-liner, a 50–100 word description, and a logo URL for a direct 400×400 PNG. The page contained hidden AI-agent text, which was not followed. Status set to `pending-user`.
