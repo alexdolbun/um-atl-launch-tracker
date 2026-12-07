@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 — OSINT Tools Library: ArcticTradeLanes submitted (in review)
+
+Submitted ArcticTradeLanes once to [OSINT Tools Library](https://tools.osintnewsletter.com) at about 01:38 Europe/Moscow on 2026-12-08 via the official Google Form. No sign-in, no captcha, no fee or badge, and no marketing box. Confirmation: "Your response has been recorded." Filled from `drafts/osint-tools-library-atl.md`, using facts from arctictradelanes.com, /pricing, llms.txt, the atlas manifest and the International-Arctic/Arctic-Trade-Lanes README. No published privacy or cookie policy and no legal company location are stated on the site, so the answers say so. Cost radio Partially Free; Account Required No; LinkedIn left blank. Contributor name Aleksei Dolgikh. Both products are now submitted; moderator review pending. No hidden AI-agent text seen. Status stays `in review`.
+
+
 ## 2026-12-07 — OSINT Tools Library: UnicornsMap submitted (in review)
 
 Submitted UnicornsMap once to [OSINT Tools Library](https://tools.osintnewsletter.com) at about 23:30 Europe/Moscow on 2026-12-07 via the official Google Form. No sign-in, no email field, no fee or badge. Confirmation: "Your response has been recorded." Filled from `drafts/osint-tools-library-um.md` with edits: a neutral cookies/privacy sentence (no published policy; third-party ad scripts; Cloudflare), the "until a cookie policy" ethics bullet dropped, "UNCONFIRMED" rephrased to "not stated on the site", and LinkedIn left blank. Contributor name Aleksei Dolgikh. Moderator review pending. ArcticTradeLanes not yet submitted (next slot candidate). No hidden AI-agent text seen. Status set to `in review`.
