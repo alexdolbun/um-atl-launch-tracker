@@ -172,6 +172,8 @@ INTERNAL_PHRASES = [
     "next step is creating",
     "form review started",
     "planned categories",
+    "contained hidden ai-agent text",
+    "url slug (plan",
 ]
 
 
