@@ -170,7 +170,10 @@ INTERNAL_PHRASES = [
     "a url and an email only",
     "neither product listed yet",
     "next step is creating",
+    "form review started",
+    "planned categories",
 ]
+
 
 
 
