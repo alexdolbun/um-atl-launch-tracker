@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 — Active Search Results: UnicornsMap and ArcticTradeLanes submitted (in review)
+
+Submitted UnicornsMap and ArcticTradeLanes to [Active Search Results](https://www.activesearchresults.com/addwebsite.php) on 2026-12-07. The add form is a free search-engine URL submission with no account, no description field and no badge. The site confirmed: "Added Web Site Confirmation." Indexing follows their schedule page. Neither site was already indexed. Status set to `in review`.
+
+
 ## 2026-12-07 — Aixploria: paid-only, nofollow
 
 Reviewed [Aixploria](https://www.aixploria.com/en/featured-on-aixploria/) on 2026-12-07. The older `/en/add-ai/` path redirects there. The FAQ says there are no free listings anymore. Plans are Fast Listing $99, Verified $299, and Featured Ads $499 (one-time). All outbound links are nofollow. Listings go through manual review, with a refund only if rejected. A site search found no existing listing. Nothing was submitted and nothing was paid. ArcticTradeLanes was not submitted (not an AI tool). Status set to `paid-only`, pending the owner's decision. No payment without approval.
