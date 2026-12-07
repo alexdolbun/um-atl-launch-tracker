@@ -165,7 +165,11 @@ INTERNAL_PHRASES = [
     "only submit if a live",
     "awaiting owner decision",
     "site search empty",
+    "confirmation: 'added web site confirmation",
+    "neither site was indexed before",
+    "a url and an email only",
 ]
+
 
 
 
