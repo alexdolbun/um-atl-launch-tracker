@@ -33,10 +33,10 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 | queued | 3 |
 | in review | 16 |
 | pending-user | 24 |
-| badge-required | 13 |
+| badge-required | 14 |
 | paid-only | 10 |
 | dead | 1 |
-| not started | 110 |
+| not started | 109 |
 | candidate | 2 |
 | blocked-site | 2 |
 | **Total** | **181** |
