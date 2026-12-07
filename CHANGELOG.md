@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-07 — Daily discovery: 9 new directories added
+
+Added 9 directories from the 2026-12-07 daily discovery, after checking that none were already in the tracker. OSINTtools.io (https://osinttools.io) is a different site from the existing OSINT Tools (https://osinttools.me). Alchemy Dapp Store is a different site from dApp Catalog and DappRadar. Nothing was submitted. Statuses follow the live-page check: `not started` for OSINTtools.io, LarkLaunch, Awesome Indie, Saaspa.ge, Alchemy Dapp Store and MaritimeNews.ai; `candidate` for 402hub, Agent Bazaar (Saylor Innovations) and SML x402 Directory (ScriptMaster Labs).
+
+The new rows are: OSINTtools.io (free OSINT directory, editor review within 48h, OSINTVerse sign-in); LarkLaunch (free weekly launch board with one permanent dofollow backlink; a free launch needs 5 upvotes and 2 comments); Awesome Indie (daily indie launch board; `/add-product` 404s, so the submit path is the homepage Add product button; dofollow only after 20 upvotes); Saaspa.ge (free weekly launch; permanent dofollow only for the week's top 3 or a $9 Boost); Alchemy Dapp Store (free Web3 review form; high UM fit; the form asks for pricing type, a 50–100 word summary and a 400×400 PNG logo); 402hub (index of paid x402 agents; an agent URL must serve a valid /manifest.json); Agent Bazaar (Saylor Innovations) (free x402 marketplace; publish via a /.well-known/x402.json manifest URL); SML x402 Directory (ScriptMaster Labs) (free x402 service directory that probes a live 402 challenge); and MaritimeNews.ai (free maritime company profile form, oriented to yachts, shipyards and brokers; low-medium ATL fit). Costs, account rules and dofollow notes are taken only from the discovery check; no Domain Rating, traffic or prices were invented.
+
+Not added as directory rows: Maritime Fairtrade Directory (nofollow and a partnership form), Keelvault (the domain does not resolve), productarena.io (a Brazilian product school, not a launch platform), and wavegrain/awesome-launch-directories (a 0-star GitHub list). Two GitHub lists were kept as future-mine leads only: [mmmmingos/where-to-submit-your-startup](https://github.com/mmmmingos/where-to-submit-your-startup) and [alvinunreal/awesome-submitlist](https://github.com/alvinunreal/awesome-submitlist).
+
+
 ## 2026-12-07 — backlinks.fyi: badge-required + Google sign-in
 
 Reviewed [backlinks.fyi](https://backlinks.fyi/submit-startup) on 2026-12-07. A free listing stays live only while their dofollow badge stays on the homepage. Sign-in is with a Google account. No paid tier was seen on the submit page. Nothing was submitted. Status set to `badge-required`, pending the owner's badge decision.
