@@ -7,6 +7,8 @@ A ranked list of startup launch and backlink directories, plus a running record 
 
 This repository is the public tracker. It records where each product stands, what each site requires (badges, queues, payments, approvals, accounts), and the confirmation or listing links once a filing exists. It does not authorize payment or badge placement; those wait for an explicit go-ahead.
 
+The bot identity used for the Cloudflare verified-bots directory (Web Bot Auth keys, `bots.json`, BotBase steps) is documented in [BOTS-DIRECTORY.md](BOTS-DIRECTORY.md).
+
 The full table lives in [TRACKER.md](TRACKER.md). The machine-readable source is [data/directories.csv](data/directories.csv). A reusable public list, without our private submission statuses, is in [PUBLIC-DIRECTORIES.md](PUBLIC-DIRECTORIES.md). Submission copy is in [submission-kit.md](submission-kit.md). Regenerate the markdown table and the counts below with `python3 render_tracker.py`, and the public list with `python3 render_public_directories.py`.
 
 ## The products
