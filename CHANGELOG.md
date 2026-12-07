@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 — LarkLaunch: badge-required on free plan
+
+Reviewed [LarkLaunch](https://larklaunch.com/launch) at about 19:30 Europe/Moscow on 2026-12-07. The /launch path redirects to /submit (Larky AI chat), which requires sign-in (email+password or Google). The free plan is $0 with 1 permanent dofollow link, but it requires giving 5 upvotes and 2 comments to other makers inside the launch flow. Badge rules conflict: pricing says optional, while the /badge FAQ says the free launch's last step is placing and verifying the badge, or paying $1 to skip. Paid plans are $19 Premium and $59 SEO. Listings go through hand review. The site publishes llms.txt. Nothing was submitted. Status set to `badge-required`, pending the owner's consent for the badge and community step. No payment without approval.
+
+
 ## 2026-12-07 — OSINTtools.io: pending-user; LarkLaunch queued
 
 Created a free OSINTVerse account for [OSINTtools.io](https://osinttools.io/submit/) at about 17:40 Europe/Moscow on 2026-12-07 via an email sign-in link, and signed in. The submit form was reviewed: four sections (basics, inputs/category, pricing, footprint) with required fields for pricing (Free/Freemium/Paid), whether an account is needed, query logging and a privacy policy URL. Nothing was submitted. Status set to `pending-user`, waiting on the owner for those facts before submitting both. Planned categories are Companies and finance for UnicornsMap and Transport and tracking for ArcticTradeLanes. No badge or payment is required. This is a different site from OSINT Tools (https://osinttools.me).

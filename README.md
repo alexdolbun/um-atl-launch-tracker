@@ -32,10 +32,10 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 
 | Status | Count |
 | --- | ---: |
-| queued | 4 |
+| queued | 3 |
 | in review | 17 |
 | pending-user | 25 |
-| badge-required | 15 |
+| badge-required | 16 |
 | paid-only | 11 |
 | dead | 1 |
 | not started | 110 |
