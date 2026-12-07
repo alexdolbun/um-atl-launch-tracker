@@ -160,7 +160,11 @@ INTERNAL_PHRASES = [
     "confirmation for both",
     "we'll check this domain",
     "if the site is live, it will be listed automatically",
+    "do not invent pricing type",
+    "only submit um if",
+    "only submit if a live",
 ]
+
 
 
 
