@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 — Alchemy Dapp Store: pending-user
+
+Reviewed the [Alchemy Dapp Store](https://www.alchemy.com/dapps/submit) form at 21:32 Europe/Moscow on 2026-12-07 for UnicornsMap only (ArcticTradeLanes is not a web3 app). Nothing was submitted. No account, wallet, payment or badge. Required fields include programming languages (multi-select) and pricing type (Free/Freemium/Open-source/Paid/Transaction fees), which are waiting on the owner. Also required: URL slug (plan: unicornsmap), category (plan: AI), chains (Base), a 50–100 character one-liner, a 50–100 word description, and a logo URL for a direct 400×400 PNG. The page contained hidden AI-agent text, which was not followed. Status set to `pending-user`.
+
+
 ## 2026-12-07 — LarkLaunch: badge-required on free plan
 
 Reviewed [LarkLaunch](https://larklaunch.com/launch) at about 19:30 Europe/Moscow on 2026-12-07. The /launch path redirects to /submit (Larky AI chat), which requires sign-in (email+password or Google). The free plan is $0 with 1 permanent dofollow link, but it requires giving 5 upvotes and 2 comments to other makers inside the launch flow. Badge rules conflict: pricing says optional, while the /badge FAQ says the free launch's last step is placing and verifying the badge, or paying $1 to skip. Paid plans are $19 Premium and $59 SEO. Listings go through hand review. The site publishes llms.txt. Nothing was submitted. Status set to `badge-required`, pending the owner's consent for the badge and community step. No payment without approval.
