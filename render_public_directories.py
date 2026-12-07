@@ -150,7 +150,14 @@ INTERNAL_PHRASES = [
     "we'll review your listing",
     "contacting devpost support",
     "owner's approval",
+    "submitted both products around",
+    "tools-page search returned no results",
+    "both were filed under",
+    "both used the kit short description",
+    "confirmation: \"tool submitted",
+    "oauth needs the user's consent",
 ]
+
 
 
 
@@ -192,7 +199,10 @@ def public_notes(raw: str) -> str:
         low = part.lower()
         if any(p in low for p in INTERNAL_PHRASES):
             continue
-        kept.append(part.strip())
+        stripped = part.strip()
+        if stripped in {"...", "…"}:
+            continue
+        kept.append(stripped)
     text = " ".join(kept).strip()
     text = re.sub(r"(?:^|(?<=[.!?]\s))Thank you\.(?:\s|$)", " ", text, flags=re.I)
     text = re.sub(r"\s+", " ", text).strip()
