@@ -156,7 +156,12 @@ INTERNAL_PHRASES = [
     "both used the kit short description",
     "confirmation: \"tool submitted",
     "oauth needs the user's consent",
+    "duplicate check:",
+    "confirmation for both",
+    "we'll check this domain",
+    "if the site is live, it will be listed automatically",
 ]
+
 
 
 
