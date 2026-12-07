@@ -163,7 +163,10 @@ INTERNAL_PHRASES = [
     "do not invent pricing type",
     "only submit um if",
     "only submit if a live",
+    "awaiting owner decision",
+    "site search empty",
 ]
+
 
 
 
