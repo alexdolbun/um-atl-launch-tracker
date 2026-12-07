@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 — backlinks.fyi: badge-required + Google sign-in
+
+Reviewed [backlinks.fyi](https://backlinks.fyi/submit-startup) on 2026-12-07. A free listing stays live only while their dofollow badge stays on the homepage. Sign-in is with a Google account. No paid tier was seen on the submit page. Nothing was submitted. Status set to `badge-required`, pending the owner's badge decision.
+
+
 ## 2026-12-07 — ProductFame: badge-required on free plan
 
 Reviewed [ProductFame](https://productfame.com/products/submit) on 2026-12-07. The submit path is a landing page that requires sign-in (Google, GitHub or email+password, with Cloudflare Turnstile). Free Launch costs $0 but needs an account, Ahrefs DR ≥ 5, badge verification, and a badge kept permanently; dofollow is given only to the top 3 daily. Basic Launch is $9.9 one-time, with no badge and a guaranteed dofollow. Pro Launch is $29.9. Add-ons: Guest Post $49.9, Sponsor $49.9, Directory Submissions $99.9. Nothing was submitted and no account was created. A pricing page claims 345,070 monthly visitors and DR 50. Status set to `badge-required`, pending the owner's badge decision. No payment without approval.
