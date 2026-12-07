@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 — OSINTtools.io: account needed, queued
+
+Reviewed [OSINTtools.io](https://osinttools.io/submit/) at about 15:30 Europe/Moscow on 2026-12-07. The submit page redirects to a sign-in screen ("Sign in to submit a tool", with Continue with OSINTVerse or create a free OSINTVerse account). The footer states "Free to use, no paid placements." After sign-in, a four-section form goes to editor review within 48 hours. Neither product was already listed. Nothing was submitted. Status set to `queued`. Next step is creating a free OSINTVerse account via email link, then submitting both. This is a different site from OSINT Tools (https://osinttools.me).
+
+
 ## 2026-12-07 — Active Search Results: UnicornsMap and ArcticTradeLanes submitted (in review)
 
 Submitted UnicornsMap and ArcticTradeLanes to [Active Search Results](https://www.activesearchresults.com/addwebsite.php) on 2026-12-07. The add form is a free search-engine URL submission with no account, no description field and no badge. The site confirmed: "Added Web Site Confirmation." Indexing follows their schedule page. Neither site was already indexed. Status set to `in review`.
