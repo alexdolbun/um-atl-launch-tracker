@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-07 — OSINTtools.io: pending-user; LarkLaunch queued
+
+Created a free OSINTVerse account for [OSINTtools.io](https://osinttools.io/submit/) at about 17:40 Europe/Moscow on 2026-12-07 via an email sign-in link, and signed in. The submit form was reviewed: four sections (basics, inputs/category, pricing, footprint) with required fields for pricing (Free/Freemium/Paid), whether an account is needed, query logging and a privacy policy URL. Nothing was submitted. Status set to `pending-user`, waiting on the owner for those facts before submitting both. Planned categories are Companies and finance for UnicornsMap and Transport and tracking for ArcticTradeLanes. No badge or payment is required. This is a different site from OSINT Tools (https://osinttools.me).
+
+A form review of [LarkLaunch](https://larklaunch.com/launch) was started at 19:30 Europe/Moscow on 2026-12-07. Status set to `queued`. Nothing was submitted.
+
+
 ## 2026-12-07 — OSINTtools.io: account needed, queued
 
 Reviewed [OSINTtools.io](https://osinttools.io/submit/) at about 15:30 Europe/Moscow on 2026-12-07. The submit page redirects to a sign-in screen ("Sign in to submit a tool", with Continue with OSINTVerse or create a free OSINTVerse account). The footer states "Free to use, no paid placements." After sign-in, a four-section form goes to editor review within 48 hours. Neither product was already listed. Nothing was submitted. Status set to `queued`. Next step is creating a free OSINTVerse account via email link, then submitting both. This is a different site from OSINT Tools (https://osinttools.me).
