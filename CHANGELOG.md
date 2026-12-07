@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 — Aixploria: paid-only, nofollow
+
+Reviewed [Aixploria](https://www.aixploria.com/en/featured-on-aixploria/) on 2026-12-07. The older `/en/add-ai/` path redirects there. The FAQ says there are no free listings anymore. Plans are Fast Listing $99, Verified $299, and Featured Ads $499 (one-time). All outbound links are nofollow. Listings go through manual review, with a refund only if rejected. A site search found no existing listing. Nothing was submitted and nothing was paid. ArcticTradeLanes was not submitted (not an AI tool). Status set to `paid-only`, pending the owner's decision. No payment without approval.
+
+
 ## 2026-12-07 — Daily discovery: 9 new directories added
 
 Added 9 directories from the 2026-12-07 daily discovery, after checking that none were already in the tracker. OSINTtools.io (https://osinttools.io) is a different site from the existing OSINT Tools (https://osinttools.me). Alchemy Dapp Store is a different site from dApp Catalog and DappRadar. Nothing was submitted. Statuses follow the live-page check: `not started` for OSINTtools.io, LarkLaunch, Awesome Indie, Saaspa.ge, Alchemy Dapp Store and MaritimeNews.ai; `candidate` for 402hub, Agent Bazaar (Saylor Innovations) and SML x402 Directory (ScriptMaster Labs).

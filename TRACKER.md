@@ -14,9 +14,9 @@ Regenerate this file with `python3 render_tracker.py`.
 | in review | 16 |
 | pending-user | 24 |
 | badge-required | 15 |
-| paid-only | 10 |
+| paid-only | 11 |
 | dead | 1 |
-| not started | 114 |
+| not started | 113 |
 | candidate | 5 |
 | blocked-site | 2 |
 | **Total** | **190** |
@@ -119,7 +119,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 75 | [Futurepedia](https://www.futurepedia.io) | AI/agent directory | No public listing price or submit form as of 2026-12-02 | unknown | unknown | yes / no | not started |  |  | Homepage loaded 200. /submit-tool returned 404 (also reported 404 in mid/late Nov 2026 guides). Update-a-tool may exist for already-listed products. Do not pay a third party for access to a submit page the site does not publish. |
 | 76 | [Future Tools](https://www.futuretools.io) | AI/agent directory | Unknown (captcha on submit; confirm any fee on the form) | unknown | unknown | yes / no | not started |  |  | Ahrefs DR4 58 (Launchscaler, 2026-12-01). Submit URL loaded 200. AI-tool directory. |
 | 77 | [aitools.fyi](https://aitools.fyi) | AI/agent directory | Confirm on form (some lists mark this paid) | unknown | unknown | yes / no | not started |  |  | Form loaded 200. Do not assume it is free. AI-only, so ATL is a weak fit. |
-| 78 | [Aixploria](https://www.aixploria.com) | AI/agent directory | Free form (confirm on page) | unknown | no | yes / no | not started |  |  | Ahrefs DR4 51 (Launchscaler, 2026-12-01). Add-AI form loaded 200. |
+| 78 | [Aixploria](https://www.aixploria.com) | AI/agent directory | Paid only: Fast Listing $99, Verified $299, Featured Ads $499 (one-time). FAQ says no free listings anymore. | no (FAQ: all outbound links nofollow) | unknown | yes / no | paid-only | no | no (ATL not an AI tool) | Ahrefs DR4 51 (Launchscaler, 2026-12-01). Add-AI form loaded 200. Reviewed 2026-12-07. Listings are paid-only; the FAQ says there are no free listings anymore, and outbound links are nofollow. /en/add-ai/ redirects to /en/featured-on-aixploria/. Not listed yet (site search empty). Manual review, with a refund only if rejected. Not paid, awaiting owner decision. ATL was not submitted (not an AI tool). |
 | 79 | [Insidr AI](https://www.insidr.ai) | AI/agent directory | Unknown (confirm on form) | unknown | unknown | yes / no | not started |  |  | Ahrefs DR4 33 (Launchscaler, 2026-12-01). Submit loaded 200. |
 | 80 | [AI Tools Directory](https://aitoolsdirectory.com) | AI/agent directory | Unknown (confirm on form) | unknown | unknown | yes / no | not started |  |  | Ahrefs DR4 37 (Launchscaler, 2026-12-01). Submit loaded 200. |
 | 81 | [AI Agent Store](https://aiagentstore.ai) | AI/agent directory | Unknown (confirm on site) | unknown | unknown | yes / no | not started |  |  | Homepage loaded 200. Relevant if $UM Radar is presented as an agentic product. Confirm the current submit path in a browser (do not use a mismatched setup-files form). |
