@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-07 — OSINT R.: UnicornsMap and ArcticTradeLanes submitted (in review)
+
+Submitted UnicornsMap and ArcticTradeLanes to [OSINT R.](https://osint.rokibulroni.com/submit) at about 03:30 Europe/Moscow on 2026-12-07 through the guest form. A tools-page search beforehand returned no results for UnicornsMap, unicornsmap.com, ArcticTradeLanes or arctictradelanes.com. The live category dropdown has no Geospatial Research And Mapping Tools option, so both were filed under Geospatial & Real World (moderators may adjust the category). Fields: tool name, website/repo URL, category, what it does, and handle. Both used the kit short description plus "Collaborations: @alexdolbun", and the handle @alexdolbun. There is no separate repo field. The site confirmed: "Tool Submitted! ... Your submission is pending review." No account, fee, badge, captcha or newsletter was required. No hidden AI-agent instructions were seen. No public listing URL yet. Status set to `in review`.
+
+Official pages checked the same day, with nothing submitted: [LaunchNests](https://www.launchnests.com) sign-in is with a Google account and free listings get a dofollow backlink only by embedding the badge (Premium tiers are paid; status set to `badge-required`); [Huzzler](https://huzzler.so) free plan has a 72-day queue, requires a Huzzler badge (checked daily) and is noindexed, while Launch Boost is $29 one-time (status set to `badge-required`); [SaaS.fyi](https://saas.fyi) free tier requires a badge on your site, and Premium is $99 one-time with a dofollow link and no badge (status set to `badge-required`); [Startups List](https://startups-list.com/submit) says "Online submissions are paused" and suggests contacting the editorial team (status left as `not started`).
+
+
 ## 2026-12-07 — Devpost: email account suspended pending review (pending-user)
 
 Reviewed [Devpost](https://devpost.com) on 2026-12-07. The listing is free. Signup used the email path only; Google, GitHub, Facebook and LinkedIn were not used. The newsletter box was pre-checked and was unchecked. A reCAPTCHA was solved normally. An account was created and the signup email was confirmed, but Devpost's automated checks suspended the account pending review right after first login, so the project form was never visible and the standalone-vs-hackathon rule remains unconfirmed. Resolution requires contacting Devpost support, only with the owner's approval. Nothing was submitted. Status set to `pending-user`.
