@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 — Open Source Alternative: ATL submitted (in review)
+
+Submitted ArcticTradeLanes to [Open Source Alternative](https://opensourcealternative.dev/submit/) on 2026-12-08 at 23:35 Europe/Moscow via the official free form (no account, email left blank, maintainer ticked, licence Apache-2.0). Confirmation: "Thanks, we got your suggestion." The listing appears after the next weekly update if it passes review; no public listing URL yet. Reviewed 2026-12-08: free, no backlink, no account, no payment, no captcha; required fields project name and source URL; optional website, paid app replaced, licence, notes, email, maintainer box. Listing criteria: public repo, open source/source-available/fair-code licence, commit within 24 months. A README "Alternative to" badge is offered after listing (optional, not added). The page contained hidden AI-agent text, which was ignored. UnicornsMap was not submitted (the UM-Radar repo has no LICENSE file; the directory lists only public-source projects with a licence). Status set to `in review`.
+
+
 ## 2026-12-08 — Make with MapLibre: UM in review; Launch Feed and IndieLaunch badge-required
 
 Submitted UnicornsMap to [Make with MapLibre](https://makewithmaplibre.com/suggest/product/) on 2026-12-08 at 21:31 Europe/Moscow via the official free product-suggestion form (no account, email left blank). Confirmation: "Thank you — We have it, and will take a look." Manual review; no public listing URL yet. UM MapLibre evidence: the public UM-Radar README says "Protomaps + MapLibre GL JS on every single page" and the live site loads a MapLibre GL bundle. Cloudflare Turnstile passed without a visible challenge; no badge, fee or hidden AI-agent text. ArcticTradeLanes was not submitted (it loads OpenLayers, not MapLibre). Status set to `in review`.
