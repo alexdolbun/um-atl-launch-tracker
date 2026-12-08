@@ -183,6 +183,12 @@ INTERNAL_PHRASES = [
     "onboarding fields are only visible",
     "rel=ugc nofollow",
     "terms forbid accounts",
+    "profile setup is a 6-step onboarding",
+    "step 1 offers autofill",
+    "autofill skipped",
+    "read the manual steps",
+    "plan: unicornsmap profile first",
+    "no badge, payment or captcha",
 ]
 
 
