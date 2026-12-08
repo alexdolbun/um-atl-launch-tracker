@@ -202,6 +202,14 @@ INTERNAL_PHRASES = [
     "neither project listed",
     "no hidden ai text",
     "plan: email account, um first",
+    "submit form at /submit has a single url field",
+    "free launch is queued (next free day",
+    "commenting on other products can move",
+    "no badge required; link is nofollow",
+    "eligibility: independent-maker software",
+    "paid tiers skipped",
+    "mcp submit server",
+    "review the ai-drafted listing",
 ]
 
 

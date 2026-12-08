@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 — Awesome Indie: account verified, form reviewed
+
+An email account for [Awesome Indie](https://awesomeindie.com) was created and verified on 2026-12-08 around 11:29 MSK, and the weekly newsletter was turned off in settings. The submit form at /submit has a single URL field; the site's AI drafts name, pitch and details from the page, editable afterwards. Incomplete listings stay private drafts. The free launch is queued, with the next free day around 7–14 Apr 2027; every submission is reviewed first, usually within the hour. Commenting on other products can move a queued launch earlier; that was not used and needs consent. No badge is required; the link is nofollow until 20 upvotes, then followed. Eligibility is independent-maker software with a public loading URL; sites launched there within 6 months are refused. Paid tiers were skipped. The site has an MCP submit server, which was not used (no direct submit APIs). Next: submit https://unicornsmap.com via the URL field and review the AI-drafted listing against `submission-kit.md` before it goes public. Nothing was submitted. Status stays `not started`.
+
+
 ## 2026-12-08 — Add 11 directories from 2026-12-08 daily discovery
 
 Added 11 directories from the 2026-12-08 daily discovery, after checking that none of the 11 URLs were already in the tracker. Nothing was submitted. Statuses follow the live-page check: `not started` for IndieLaunch, The Launch Feed, SaaSquirrel, ZIRULAB, Open Source Alternative, Base Ecosystem and Agents Index; `badge-required` for TheDevToolsDir; `candidate` for x402scan, x402dash and x402-list.
