@@ -210,6 +210,15 @@ INTERNAL_PHRASES = [
     "paid tiers skipped",
     "mcp submit server",
     "review the ai-drafted listing",
+    "submitted on the free launch",
+    "launch slot shown:",
+    "launch page pre-selected skip the line",
+    "nothing paid.",
+    "ai draft had unsupported claims",
+    "categories: ai agents, investing",
+    "no collaborations field",
+    "no badge, comments or upvotes",
+    "hidden ai-agent text on the site",
 ]
 
 
