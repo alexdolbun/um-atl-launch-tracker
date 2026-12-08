@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 — Base Ecosystem — UM submitted (in review), ATL not applicable
+
+Submitted UnicornsMap to the [Base Ecosystem](https://www.base.org/ecosystem) Project Update Submission Google Form (owner Coinbase) on 2026-12-08 at 19:33 Europe/Moscow. Confirmation: "Your response has been recorded." No public listing URL yet. Form fields: Project Name*, Website*, Brief Description (optional), Logo Image URL*, Primary Category (AI/Wallet/DeFi/Consumer/Onramp/Infra/Other) with a branching subcategory page. Google sign-in is optional (save progress); no email field, captcha, fee or badge; no hidden AI-agent text. UM was entered with the kit name, URL and 526-character long description, logo the site's own 512x512 PNG (https://unicornsmap.com/icons/icon-512.png), category AI, subcategory AI. ArcticTradeLanes was not submitted (no Base component). Status set to `in review`.
+
+
 ## 2026-12-08 — ZIRULAB: UM submitted (in review)
 
 Submitted UnicornsMap to [ZIRULAB](https://zirulab.org/en/request-tool) on 2026-12-08 around 17:48 MSK via the same free request-tool form (no account). Same confirmation as the ArcticTradeLanes submission. English only; categories GIS mapping, Web maps; pricing Free with limits; open source Not sure, licence blank (the UM-Radar repo has no LICENSE file); developer UnicornsMap-com; evidence URL unicornsmap.com/llms.txt; interface languages 30+; repo linked. Turnstile passed on its own. No badge, payment or newsletter. Both products are now in review. Status stays `in review`.
