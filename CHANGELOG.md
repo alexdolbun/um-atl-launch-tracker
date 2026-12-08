@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 — ZIRULAB: UM submitted (in review)
+
+Submitted UnicornsMap to [ZIRULAB](https://zirulab.org/en/request-tool) on 2026-12-08 around 17:48 MSK via the same free request-tool form (no account). Same confirmation as the ArcticTradeLanes submission. English only; categories GIS mapping, Web maps; pricing Free with limits; open source Not sure, licence blank (the UM-Radar repo has no LICENSE file); developer UnicornsMap-com; evidence URL unicornsmap.com/llms.txt; interface languages 30+; repo linked. Turnstile passed on its own. No badge, payment or newsletter. Both products are now in review. Status stays `in review`.
+
+
 ## 2026-12-08 — ZIRULAB: ATL submitted (in review)
 
 Submitted ArcticTradeLanes to [ZIRULAB](https://zirulab.org/en/request-tool) on 2026-12-08 around 15:35 MSK via the free request-tool form (no account). Confirmation: "Your details reached the review inbox. Listings are checked before publication and acceptance is not guaranteed." English only (editors translate). Categories GIS mapping, Web maps; pricing Free with limits; open source Yes, Apache-2.0; developer International-Arctic; evidence URL arctictradelanes.com/llms.txt; repo linked. Cloudflare Turnstile passed on its own. No badge, payment or newsletter. Outbound links on listing pages have rel noopener noreferrer (no nofollow). UnicornsMap not yet submitted (later slot). Status set to `in review`.
