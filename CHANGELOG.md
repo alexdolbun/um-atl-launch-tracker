@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 — Awesome Indie: requirements reviewed, nothing submitted
+
+Reviewed [Awesome Indie](https://awesomeindie.com) live on 2026-12-08. Add product opens a sign-in modal; the form is only visible after login. Sign-in options are Google, Apple, GitHub, X or email. Free launch: next queue slot, no badge or backlink required, dofollow at 20 upvotes. Free accounts get 1 product for life (2 after a 7-day login streak). New accounts are subscribed to the weekly newsletter (unsubscribe after sign-up). Paid: Skip the Line $9.99, Boost $29.99, Premium $59.99, Pro $49.99/yr. Neither project listed. No hidden AI text. Plan: email account, UnicornsMap first. Nothing was submitted. Status stays `not started`.
+
+
 ## 2026-12-08 — Enterprise League: manual profile step 2 reviewed, waiting on company facts
 
 Reviewed the manual onboarding for [Enterprise League](https://enterpriseleague.com) on 2026-12-08. Step 2 of 6 asks for company name (required), employee count (ranges 1 to 5000+), and an optional website. Steps 3-6 only appear after a company name is entered. No pricing, badge, captcha or marketing checkbox seen. Waiting on the user for team size, location and founded year. Nothing was submitted. Status stays `pending-user`.

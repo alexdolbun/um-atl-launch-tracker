@@ -193,6 +193,15 @@ INTERNAL_PHRASES = [
     "step 2 of 6 asks",
     "steps 3-6 only appear",
     "marketing checkbox seen",
+    "reviewed live.",
+    "sign-in modal",
+    "free launch: next queue slot",
+    "7-day login streak",
+    "subscribed to the weekly newsletter",
+    "pro $49.99/yr",
+    "neither project listed",
+    "no hidden ai text",
+    "plan: email account, um first",
 ]
 
 
