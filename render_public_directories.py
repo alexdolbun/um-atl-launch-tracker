@@ -232,6 +232,8 @@ INTERNAL_PHRASES = [
     "form fields: project name*",
     "google sign-in only optional",
     "um entered with the kit name",
+    "optional readme badge only for claimed",
+    "um entered with mcp endpoint",
 ]
 
 
