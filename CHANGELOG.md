@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 — Enterprise League: manual profile step 2 reviewed, waiting on company facts
+
+Reviewed the manual onboarding for [Enterprise League](https://enterpriseleague.com) on 2026-12-08. Step 2 of 6 asks for company name (required), employee count (ranges 1 to 5000+), and an optional website. Steps 3-6 only appear after a company name is entered. No pricing, badge, captcha or marketing checkbox seen. Waiting on the user for team size, location and founded year. Nothing was submitted. Status stays `pending-user`.
+
+
 ## 2026-12-08 — Enterprise League: account verified, profile not yet filled
 
 An [Enterprise League](https://enterpriseleague.com) account was created and email verified on 2026-12-08 with the connected email; a free-mail address was accepted. Profile setup is a 6-step onboarding. Step 1 offers autofill from a LinkedIn or website URL, or manual entry. Autofill was skipped so unverified public data is not used. Next: read the manual steps (company name, location, category, and so on) without submitting. Location, founded year and team size need the owner. Plan: UnicornsMap profile first, one company per account. No badge, payment or captcha. Nothing was submitted. Status set to `pending-user`.

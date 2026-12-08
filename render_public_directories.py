@@ -189,6 +189,10 @@ INTERNAL_PHRASES = [
     "read the manual steps",
     "plan: unicornsmap profile first",
     "no badge, payment or captcha",
+    "manual onboarding reviewed",
+    "step 2 of 6 asks",
+    "steps 3-6 only appear",
+    "marketing checkbox seen",
 ]
 
 
