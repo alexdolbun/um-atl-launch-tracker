@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 — Awesome Indie: UM submitted (free, in review)
+
+Submitted UnicornsMap (https://unicornsmap.com) to [Awesome Indie](https://awesomeindie.com) on 2026-12-08 around 13:29 MSK on the free launch. The listing is in review (automatic check, usually within the hour). Launch slot shown: around 7–14 Apr 2027 after review. The launch page pre-selected Skip the Line $9.99; it was switched to Free. Nothing was paid. The AI draft had unsupported claims (500K+ pages, 20+ currencies, API, USAID files, Regolith); those were replaced with the approved kit name, tagline and long description, plus 5 features from kit facts. Categories: AI Agents, Investing, Maps, Startup, Venture Capital (no GIS or OSINT category). No collaborations field. No badge, comments or upvotes. The site had hidden AI-agent text, which was not followed. ArcticTradeLanes was not submitted: a free account allows 1 product (a 2nd after a 7-day login streak). Status set to `in review`.
+
+
 ## 2026-12-08 — Awesome Indie: account verified, form reviewed
 
 An email account for [Awesome Indie](https://awesomeindie.com) was created and verified on 2026-12-08 around 11:29 MSK, and the weekly newsletter was turned off in settings. The submit form at /submit has a single URL field; the site's AI drafts name, pitch and details from the page, editable afterwards. Incomplete listings stay private drafts. The free launch is queued, with the next free day around 7–14 Apr 2027; every submission is reviewed first, usually within the hour. Commenting on other products can move a queued launch earlier; that was not used and needs consent. No badge is required; the link is nofollow until 20 upvotes, then followed. Eligibility is independent-maker software with a public loading URL; sites launched there within 6 months are refused. Paid tiers were skipped. The site has an MCP submit server, which was not used (no direct submit APIs). Next: submit https://unicornsmap.com via the URL field and review the AI-drafted listing against `submission-kit.md` before it goes public. Nothing was submitted. Status stays `not started`.
