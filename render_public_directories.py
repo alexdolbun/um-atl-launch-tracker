@@ -219,6 +219,13 @@ INTERNAL_PHRASES = [
     "no collaborations field",
     "no badge, comments or upvotes",
     "hidden ai-agent text on the site",
+    "atl submitted via the free request-tool form",
+    "your details reached the review inbox",
+    "listings are checked before publication",
+    "categories gis mapping, web maps",
+    "no badge, payment or newsletter",
+    "outbound links on listing pages have rel noopener",
+    "um not yet submitted (later slot)",
 ]
 
 
