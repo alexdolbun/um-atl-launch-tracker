@@ -226,6 +226,9 @@ INTERNAL_PHRASES = [
     "no badge, payment or newsletter",
     "outbound links on listing pages have rel noopener",
     "um not yet submitted (later slot)",
+    "um submitted via the same free form",
+    "same confirmation.",
+    "both products now in review",
 ]
 
 
