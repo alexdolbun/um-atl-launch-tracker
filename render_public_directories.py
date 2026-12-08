@@ -229,6 +229,9 @@ INTERNAL_PHRASES = [
     "um submitted via the same free form",
     "same confirmation.",
     "both products now in review",
+    "form fields: project name*",
+    "google sign-in only optional",
+    "um entered with the kit name",
 ]
 
 
