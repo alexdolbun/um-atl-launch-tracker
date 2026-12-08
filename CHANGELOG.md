@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-08 — Add 11 directories from 2026-12-08 daily discovery
+
+Added 11 directories from the 2026-12-08 daily discovery, after checking that none of the 11 URLs were already in the tracker. Nothing was submitted. Statuses follow the live-page check: `not started` for IndieLaunch, The Launch Feed, SaaSquirrel, ZIRULAB, Open Source Alternative, Base Ecosystem and Agents Index; `badge-required` for TheDevToolsDir; `candidate` for x402scan, x402dash and x402-list.
+
+The new rows are: IndieLaunch (free, hand-reviewed launch platform; dofollow only with their badge on your site); The Launch Feed (free daily launch at 06:00 IST / 03:30 MSK, permanent product page; rank badge optional); SaaSquirrel (free weekly launch Mondays 09:00 UTC / 12:00 MSK; requires upvoting 3 other projects before submitting); TheDevToolsDir (free only with their badge on your site, removed after 21 days without it; Featured $19 one-time, no badge); ZIRULAB (free research software directory with GIS mapping, remote sensing and spatial categories); Open Source Alternative (free open-source alternatives directory, no backlink required, nofollow); Base Ecosystem (free reviewed Web3 ecosystem page; project must be live on Base); x402scan (free x402 directory that reads /openapi.json and checks live HTTP 402); x402dash (free instant x402 directory; endpoint must return 402 with a valid x402 spec, USDC on Base); x402-list (free web form for services on your own domain; free-compute hosts only via API with a $1 non-refundable x402 fee); and Agents Index (free MCP/agent directory; official MCP Registry servers listed automatically). Costs, account rules and dofollow notes are taken only from the discovery check; no Domain Rating, traffic or prices were invented.
+
+Not added: Keelvault (domain doesn't resolve), VesselPDA, Best GEO Tools, EcoGeo and mcp.so (unverified).
+
+
 ## 2026-12-08 — Awesome Indie: requirements reviewed, nothing submitted
 
 Reviewed [Awesome Indie](https://awesomeindie.com) live on 2026-12-08. Add product opens a sign-in modal; the form is only visible after login. Sign-in options are Google, Apple, GitHub, X or email. Free launch: next queue slot, no badge or backlink required, dofollow at 20 upvotes. Free accounts get 1 product for life (2 after a 7-day login streak). New accounts are subscribed to the weekly newsletter (unsubscribe after sign-up). Paid: Skip the Line $9.99, Boost $29.99, Premium $59.99, Pro $49.99/yr. Neither project listed. No hidden AI text. Plan: email account, UnicornsMap first. Nothing was submitted. Status stays `not started`.

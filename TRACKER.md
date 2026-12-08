@@ -6,20 +6,20 @@ Full ranked list of startup launch and backlink directories for
 Source of truth for the table is [`data/directories.csv`](data/directories.csv).
 Regenerate this file with `python3 render_tracker.py`.
 
-**190 directories** in the current ranked list.
+**201 directories** in the current ranked list.
 
 | Status | Count |
 | --- | ---: |
 | queued | 3 |
 | in review | 18 |
 | pending-user | 27 |
-| badge-required | 16 |
+| badge-required | 17 |
 | paid-only | 11 |
 | dead | 1 |
-| not started | 107 |
-| candidate | 5 |
+| not started | 114 |
+| candidate | 8 |
 | blocked-site | 2 |
-| **Total** | **190** |
+| **Total** | **201** |
 
 ## Legend
 
@@ -232,3 +232,14 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 188 | [Agent Bazaar (Saylor Innovations)](https://bazaar.saylorinnovations.com) | x402 marketplace for APIs, MCP tools and agents | Free, no account, no KYC. | unknown | no | yes / no | candidate |  |  | High fit for UM, low for ATL. Publish by posting a /.well-known/x402.json manifest URL (needs x402Version and accepts[]); also mirrors Coinbase Bazaar. Only submit if a live manifest URL exists. Added 2026-12-07 from daily directory discovery after a live-page check. Nothing submitted. |
 | 189 | [SML x402 Directory (ScriptMaster Labs)](https://scriptmasterlabs.com/x402-directory) | x402 service directory | Free, no account, no PR. | unknown | no | yes / no | candidate |  |  | High fit for UM, low for ATL. The directory probes the live 402 challenge on Base and other networks; it re-probes every 20 minutes and drops a row after 3 failures. Needs a live x402 endpoint. Added 2026-12-07 from daily directory discovery after a live-page check. Nothing submitted. |
 | 190 | [MaritimeNews.ai](https://maritimenews.ai) | Maritime company directory | Free company profile form (admin approval mentioned in search results, not confirmed on the page). | unknown | unknown | no / yes | not started |  |  | Low fit for UM, low-medium fit for ATL. The directory appears oriented to yachts, shipyards and brokers. Added 2026-12-07 from daily directory discovery after a live-page check. Nothing submitted. |
+| 191 | [IndieLaunch](https://indielaunch.dev) | Launch platform | Free, hand-reviewed, live on approval day; paid Premium | dofollow only with their badge on your site | yes (email one-time code) | yes / yes | not started |  |  | Badge only affects dofollow; do not place a badge without owner consent. UM medium-high, ATL medium. Added 2026-12-08 from daily directory discovery after a live-page check. Nothing submitted. |
+| 192 | [The Launch Feed](https://thelaunchfeed.com) | Daily launch board | Free daily launch 06:00 IST (03:30 MSK), permanent product page; rank badge optional | yes (live listing had no nofollow) | yes (method unknown, login page needs JS) | yes / yes | not started |  |  | Added 2026-12-08 from daily directory discovery after a live-page check. Nothing submitted. |
+| 193 | [SaaSquirrel](https://www.saasquirrel.com) | Weekly launch board | Free weekly launch Mondays 09:00 UTC (12:00 MSK), up to 10 projects, hand-reviewed, cutoff 48h before | yes (confirmed live) | yes | yes / yes | not started |  |  | Requires upvoting 3 other projects before submitting; do not upvote without owner consent. Badge optional. Added 2026-12-08 from daily directory discovery after a live-page check. Nothing submitted. |
+| 194 | [TheDevToolsDir](https://thedevtoolsdir.com) | Dev tools directory | Free only with their badge on your site (removed after 21 days without it); Featured $19 one-time, no badge | claimed dofollow (unconfirmed, JS links) | no | yes / no | badge-required |  |  | UM medium (dev/API/MCP angle), ATL low-medium. Added 2026-12-08 from daily directory discovery after a live-page check. Nothing submitted. |
+| 195 | [ZIRULAB](https://zirulab.org) | Research software directory | Free, editorial review, publication not guaranteed; GIS mapping, remote sensing, spatial categories | yes (confirmed live) | no (form) | yes / yes | not started |  |  | ATL high, UM medium-high. Added 2026-12-08 from daily directory discovery after a live-page check. Nothing submitted. |
+| 196 | [Open Source Alternative](https://opensourcealternative.dev) | Open-source alternatives directory | Free, no backlink required; has Scientific research and GIS software, and Maps and navigation categories | no (nofollow confirmed) | none mentioned | yes / yes | not started |  |  | Visibility only; suits the public GitHub repos. Added 2026-12-08 from daily directory discovery after a live-page check. Nothing submitted. |
+| 197 | [Base Ecosystem](https://www.base.org/ecosystem) | Web3 ecosystem page | Free, reviewed; project must be live on Base; needs name, URL, description, high-res logo URL, category | unknown | no (Google Form) | yes / no | not started |  |  | UM high ($UM on Base); ATL only if it has a Base component. GitHub PR route archived. Added 2026-12-08 from daily directory discovery after a live-page check. Nothing submitted. |
+| 198 | [x402scan](https://www.x402scan.com) | x402 directory | Free; register origin, reads /openapi.json and checks live HTTP 402 | unknown | unknown | yes / no | candidate |  |  | UM high only if UM-Radar has a public x402 endpoint. Added 2026-12-08 from daily directory discovery after a live-page check. Nothing submitted. |
+| 199 | [x402dash](https://x402dash.com) | x402 directory | Free, instant, no account; endpoint must return 402 with valid x402 spec, USDC on Base (eip155:8453) | unknown | no | yes / no | candidate |  |  | UM high only with a live x402 endpoint. Added 2026-12-08 from daily directory discovery after a live-page check. Nothing submitted. |
+| 200 | [x402-list](https://x402-list.com) | x402 directory | Free web form for services on your own domain; free-compute hosts (workers.dev, vercel.app) only via API with a $1 non-refundable x402 fee; static hosts/tunnels rejected; 1 submission per email per 7 days | unknown | no | yes / no | candidate |  |  | Use unicornsmap.com, not a workers.dev URL. Needs a live x402 endpoint. Added 2026-12-08 from daily directory discovery after a live-page check. Nothing submitted. |
+| 201 | [Agents Index](https://agentsindex.org) | MCP/agent directory | Free; official MCP Registry servers listed automatically, others via form | no (rel="sponsored") | no | yes / no | not started |  |  | UM medium if UM-Radar exposes an MCP/agent endpoint. Added 2026-12-08 from daily directory discovery after a live-page check. Nothing submitted. |
