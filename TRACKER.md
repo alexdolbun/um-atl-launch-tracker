@@ -11,12 +11,12 @@ Regenerate this file with `python3 render_tracker.py`.
 | Status | Count |
 | --- | ---: |
 | queued | 3 |
-| in review | 23 |
+| in review | 24 |
 | pending-user | 27 |
 | badge-required | 19 |
 | paid-only | 11 |
 | dead | 1 |
-| not started | 108 |
+| not started | 107 |
 | candidate | 7 |
 | blocked-site | 2 |
 | **Total** | **201** |
@@ -242,4 +242,4 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 198 | [x402scan](https://www.x402scan.com) | x402 directory | Free; register origin, reads /openapi.json and checks live HTTP 402 | unknown | unknown | yes / no | candidate |  |  | UM high only if UM-Radar has a public x402 endpoint. Added 2026-12-08 from daily directory discovery after a live-page check. Nothing submitted. |
 | 199 | [x402dash](https://x402dash.com) | x402 directory | Free, instant, no account; endpoint must return 402 with valid x402 spec, USDC on Base (eip155:8453) | unknown | no | yes / no | candidate |  |  | UM high only with a live x402 endpoint. Added 2026-12-08 from daily directory discovery after a live-page check. Nothing submitted. |
 | 200 | [x402-list](https://x402-list.com) | x402 directory | Free web form for services on your own domain; free-compute hosts (workers.dev, vercel.app) only via API with a $1 non-refundable x402 fee; static hosts/tunnels rejected; 1 submission per email per 7 days | unknown | no | yes / no | candidate |  |  | Use unicornsmap.com, not a workers.dev URL. Needs a live x402 endpoint. Added 2026-12-08 from daily directory discovery after a live-page check. Nothing submitted. |
-| 201 | [Agents Index](https://agentsindex.org) | MCP/agent directory | Free; official MCP Registry servers listed automatically, others via form | no (rel="sponsored") | no | yes / no | not started |  |  | UM medium if UM-Radar exposes an MCP/agent endpoint. Added 2026-12-08 from daily directory discovery after a live-page check. Nothing submitted. |
+| 201 | [Agents Index](https://agentsindex.org) | MCP/agent directory | Free; official MCP Registry servers listed automatically, others via form | no (rel="sponsored") | no | yes / no | in review | submitted 2026-12-09 01:33 Europe/Moscow via the official free form (no account, Free plan; Fast-track $29 not used). Confirmation: "Thanks! Your submission is in the review queue ... Free submissions are reviewed in the order received, with no promised date; we reply by email." Free queue can take up to a month. | not submitted (not a fit; no MCP endpoint). | UM medium if UM-Radar exposes an MCP/agent endpoint. Added 2026-12-08 from daily directory discovery after a live-page check. Nothing submitted. Reviewed 2026-12-09. Free, no account, no captcha; required agent name, website, description (max 500), contact email; optional MCP endpoint, A2A card URL, repo. Fast-track $29 (1 business day, 7 days Sponsored slot). Sponsored links are rel="sponsored". Optional README badge only for claimed listings (Partner); not added. UM entered with MCP endpoint https://mcp.unicornsmap.com/mcp (answers initialize), A2A card https://unicornsmap.com/.well-known/agent-card.json, repo https://github.com/UnicornsMap-com/UM-Radar, kit short description plus "Collaborations: @alexdolbun", category Travel, Maps & Places. No hidden AI-agent text. |

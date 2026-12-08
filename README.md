@@ -33,12 +33,12 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 | Status | Count |
 | --- | ---: |
 | queued | 3 |
-| in review | 23 |
+| in review | 24 |
 | pending-user | 27 |
 | badge-required | 19 |
 | paid-only | 11 |
 | dead | 1 |
-| not started | 108 |
+| not started | 107 |
 | candidate | 7 |
 | blocked-site | 2 |
 | **Total** | **201** |
