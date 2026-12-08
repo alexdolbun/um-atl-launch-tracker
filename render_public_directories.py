@@ -174,6 +174,15 @@ INTERNAL_PHRASES = [
     "planned categories",
     "contained hidden ai-agent text",
     "url slug (plan",
+    "sign-up at /register",
+    "no captcha seen.",
+    "refusal message for some email providers",
+    "password rules:",
+    "public company sitemap",
+    "no badge or backlink is required",
+    "onboarding fields are only visible",
+    "rel=ugc nofollow",
+    "terms forbid accounts",
 ]
 
 
