@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-08 — Make with MapLibre: UM in review; Launch Feed and IndieLaunch badge-required
+
+Submitted UnicornsMap to [Make with MapLibre](https://makewithmaplibre.com/suggest/product/) on 2026-12-08 at 21:31 Europe/Moscow via the official free product-suggestion form (no account, email left blank). Confirmation: "Thank you — We have it, and will take a look." Manual review; no public listing URL yet. UM MapLibre evidence: the public UM-Radar README says "Protomaps + MapLibre GL JS on every single page" and the live site loads a MapLibre GL bundle. Cloudflare Turnstile passed without a visible challenge; no badge, fee or hidden AI-agent text. ArcticTradeLanes was not submitted (it loads OpenLayers, not MapLibre). Status set to `in review`.
+
+Checked [The Launch Feed](https://thelaunchfeed.com) on 2026-12-08 from official llms.txt and /launch-guide. A free launch requires adding their badge to your site and upvoting 3 other new launches before it goes live; paid one-time $5 (Featured ticker 30 days) or $10 (adds Spotlight) skips the badge and upvote steps; sidebar Spotlight $1 per 3 days. Free launches are dofollow only while their badge stays on the site; paid is always dofollow. Not submitted: badge and upvotes need owner consent. Status set to `badge-required`.
+
+Checked [IndieLaunch](https://indielaunch.dev/submit-your-startup) on 2026-12-08 on /pricing: "Free launches need our badge on your site, and in return your link is dofollow." Premium is $4.99 one-time (price rises as spots sell), always dofollow with no badge. Login is Google or an emailed 4-digit code. Not submitted: badge needs owner consent; never pay without approval. Status set to `badge-required`.
+
+
 ## 2026-12-08 — Base Ecosystem — UM submitted (in review), ATL not applicable
 
 Submitted UnicornsMap to the [Base Ecosystem](https://www.base.org/ecosystem) Project Update Submission Google Form (owner Coinbase) on 2026-12-08 at 19:33 Europe/Moscow. Confirmation: "Your response has been recorded." No public listing URL yet. Form fields: Project Name*, Website*, Brief Description (optional), Logo Image URL*, Primary Category (AI/Wallet/DeFi/Consumer/Onramp/Infra/Other) with a branching subcategory page. Google sign-in is optional (save progress); no email field, captcha, fee or badge; no hidden AI-agent text. UM was entered with the kit name, URL and 526-character long description, logo the site's own 512x512 PNG (https://unicornsmap.com/icons/icon-512.png), category AI, subcategory AI. ArcticTradeLanes was not submitted (no Base component). Status set to `in review`.
