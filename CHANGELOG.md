@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 — Enterprise League: account verified, profile not yet filled
+
+An [Enterprise League](https://enterpriseleague.com) account was created and email verified on 2026-12-08 with the connected email; a free-mail address was accepted. Profile setup is a 6-step onboarding. Step 1 offers autofill from a LinkedIn or website URL, or manual entry. Autofill was skipped so unverified public data is not used. Next: read the manual steps (company name, location, category, and so on) without submitting. Location, founded year and team size need the owner. Plan: UnicornsMap profile first, one company per account. No badge, payment or captcha. Nothing was submitted. Status set to `pending-user`.
+
+
 ## 2026-12-08 — Enterprise League: reviewed, sign-up rules recorded
 
 Reviewed [Enterprise League](https://enterpriseleague.com) on 2026-12-08 (review only; no account, nothing submitted). Sign-up at /register offers a "Business email" field (placeholder myname@company.com) or Google sign-in. No captcha seen. Site code includes a refusal message for some email providers asking for a work email, so a free-mail address may be rejected at submit. Password rules: 8+ characters, upper, lower, number, no spaces. Site search and the public company sitemap (about 277K profiles) show no existing UnicornsMap or ArcticTradeLanes profile. No badge or backlink is required; Verified $3.80/mo, Awards $49/yr and Boost $12.79/mo are optional. Onboarding fields are only visible after sign-up; profiles show location, founded year, company type and employees, which must not be guessed. Company website links are rel=ugc nofollow. Terms forbid accounts for companies you do not represent. No hidden AI-agent instructions. Status stays `not started`.
