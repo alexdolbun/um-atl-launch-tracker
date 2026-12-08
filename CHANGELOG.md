@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 — ZIRULAB: ATL submitted (in review)
+
+Submitted ArcticTradeLanes to [ZIRULAB](https://zirulab.org/en/request-tool) on 2026-12-08 around 15:35 MSK via the free request-tool form (no account). Confirmation: "Your details reached the review inbox. Listings are checked before publication and acceptance is not guaranteed." English only (editors translate). Categories GIS mapping, Web maps; pricing Free with limits; open source Yes, Apache-2.0; developer International-Arctic; evidence URL arctictradelanes.com/llms.txt; repo linked. Cloudflare Turnstile passed on its own. No badge, payment or newsletter. Outbound links on listing pages have rel noopener noreferrer (no nofollow). UnicornsMap not yet submitted (later slot). Status set to `in review`.
+
+
 ## 2026-12-08 — Awesome Indie: UM submitted (free, in review)
 
 Submitted UnicornsMap (https://unicornsmap.com) to [Awesome Indie](https://awesomeindie.com) on 2026-12-08 around 13:29 MSK on the free launch. The listing is in review (automatic check, usually within the hour). Launch slot shown: around 7–14 Apr 2027 after review. The launch page pre-selected Skip the Line $9.99; it was switched to Free. Nothing was paid. The AI draft had unsupported claims (500K+ pages, 20+ currencies, API, USAID files, Regolith); those were replaced with the approved kit name, tagline and long description, plus 5 features from kit facts. Categories: AI Agents, Investing, Maps, Startup, Venture Capital (no GIS or OSINT category). No collaborations field. No badge, comments or upvotes. The site had hidden AI-agent text, which was not followed. ArcticTradeLanes was not submitted: a free account allows 1 product (a 2nd after a 7-day login streak). Status set to `in review`.
