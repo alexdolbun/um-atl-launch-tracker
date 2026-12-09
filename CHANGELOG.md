@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-09 — Future Tools: UM submitted (in review)
+
+Submitted UnicornsMap to [Future Tools](https://www.futuretools.io/submit-a-tool) on 2026-12-09 at 03:32 Europe/Moscow via the official free form. Confirmation: "Tool Submitted! Thanks for submitting your tool. Matt will review it and, if approved, it will appear in the database soon." The form is free, needs no account, and has no badge; the optional newsletter box was left unchecked and a newsletter popup was declined. Cloudflare Turnstile passed on its own. Required fields: tool name, URL, short description, category, pricing tier, email. Humans review manually; the FAQ says inclusion is not guaranteed, most submissions are not approved, they usually do not reply, and you may resubmit only after a week. UM was entered with category Research, pricing Freemium (per the UM MCP card: free tools, paid from 0.35 USDC via x402), and the kit short description plus "Collaborations: @alexdolbun". No hidden AI-agent text. ArcticTradeLanes was not submitted (AI-tool directory; not a fit). Status set to `in review`.
+
+[AI Tools Directory](https://aitoolsdirectory.com/submit-tool) was reviewed on 2026-12-08: the site's submission guidelines bar crypto-related products and AI-written content, so neither project is a fit. Nothing submitted. Status set to `skipped`.
+
+
 ## 2026-12-09 — Agents Index: UM submitted (in review)
 
 Submitted UnicornsMap to [Agents Index](https://agentsindex.org/submit/) on 2026-12-09 at 01:33 Europe/Moscow via the official free form (no account, Free plan; Fast-track $29 not used). Confirmation: "Thanks! Your submission is in the review queue ... Free submissions are reviewed in the order received, with no promised date; we reply by email." The free queue can take up to a month. Reviewed 2026-12-09: free, no account, no captcha; required agent name, website, description (max 500), contact email; optional MCP endpoint, A2A card URL, repo. Fast-track $29 (1 business day, 7 days Sponsored slot). Sponsored links are rel="sponsored". An optional README badge is only for claimed listings (Partner); not added. UM was entered with MCP endpoint https://mcp.unicornsmap.com/mcp (answers initialize), A2A card https://unicornsmap.com/.well-known/agent-card.json, repo https://github.com/UnicornsMap-com/UM-Radar, the kit short description plus "Collaborations: @alexdolbun", category Travel, Maps & Places. No hidden AI-agent text. ArcticTradeLanes was not submitted (not a fit; no MCP endpoint). Status set to `in review`.

@@ -11,14 +11,15 @@ Regenerate this file with `python3 render_tracker.py`.
 | Status | Count |
 | --- | ---: |
 | queued | 3 |
-| in review | 24 |
+| in review | 25 |
 | pending-user | 27 |
 | badge-required | 19 |
 | paid-only | 11 |
 | dead | 1 |
-| not started | 107 |
+| not started | 105 |
 | candidate | 7 |
 | blocked-site | 2 |
+| skipped | 1 |
 | **Total** | **201** |
 
 ## Legend
@@ -117,11 +118,11 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 73 | [1000 Tools](https://1000.tools) | Startup directory | Unknown (find submit on site) | unknown | unknown | yes / yes | not started |  |  | Curated tools directory. Homepage loaded 200. Confirm whether a public submit form still exists before investing time. |
 | 74 | [Toolify](https://www.toolify.ai) | AI/agent directory | Paid (commonly cited $99 one-time; confirm at checkout — FAQ price is not always in static HTML) | conditional | unknown | yes / no | not started |  |  | Official submit page (often bot-walled, 403 here) claims listing in the main list and Just Launched within 48 hours, and 'no less than 6 quality dofollow links' — their claim, not re-audited here. No confirmed free route. AI-tool fit for $UM Radar. |
 | 75 | [Futurepedia](https://www.futurepedia.io) | AI/agent directory | No public listing price or submit form as of 2026-12-02 | unknown | unknown | yes / no | not started |  |  | Homepage loaded 200. /submit-tool returned 404 (also reported 404 in mid/late Nov 2026 guides). Update-a-tool may exist for already-listed products. Do not pay a third party for access to a submit page the site does not publish. |
-| 76 | [Future Tools](https://www.futuretools.io) | AI/agent directory | Unknown (captcha on submit; confirm any fee on the form) | unknown | unknown | yes / no | not started |  |  | Ahrefs DR4 58 (Launchscaler, 2026-12-01). Submit URL loaded 200. AI-tool directory. |
+| 76 | [Future Tools](https://www.futuretools.io) | AI/agent directory | Free (no account; optional newsletter box; Cloudflare Turnstile) | unknown | no | yes / no | in review | submitted 2026-12-09 03:32 Europe/Moscow via the official free form; confirmation "Tool Submitted! Thanks for submitting your tool. Matt will review it and, if approved, it will appear in the database soon." | not submitted (AI-tool directory; not a fit) | Ahrefs DR4 58 (Launchscaler, 2026-12-01). Submit URL loaded 200. AI-tool directory. Reviewed 2026-12-09. Free, no account, no badge. Required: tool name, URL, short description, category, pricing tier, email. Humans review manually; the FAQ says inclusion is not guaranteed, most submissions are not approved, they usually do not reply, and you may resubmit only after a week. UM entered with category Research, pricing Freemium (per UM MCP card: free tools, paid from 0.35 USDC via x402), and the kit short description plus Collaborations: @alexdolbun. Newsletter box left unchecked and a newsletter popup declined. Turnstile passed on its own. No hidden AI-agent text. |
 | 77 | [aitools.fyi](https://aitools.fyi) | AI/agent directory | Confirm on form (some lists mark this paid) | unknown | unknown | yes / no | not started |  |  | Form loaded 200. Do not assume it is free. AI-only, so ATL is a weak fit. |
 | 78 | [Aixploria](https://www.aixploria.com) | AI/agent directory | Paid only: Fast Listing $99, Verified $299, Featured Ads $499 (one-time). FAQ says no free listings anymore. | no (FAQ: all outbound links nofollow) | unknown | yes / no | paid-only | no | no (ATL not an AI tool) | Ahrefs DR4 51 (Launchscaler, 2026-12-01). Add-AI form loaded 200. Reviewed 2026-12-07. Listings are paid-only; the FAQ says there are no free listings anymore, and outbound links are nofollow. /en/add-ai/ redirects to /en/featured-on-aixploria/. Not listed yet (site search empty). Manual review, with a refund only if rejected. Not paid, awaiting owner decision. ATL was not submitted (not an AI tool). |
 | 79 | [Insidr AI](https://www.insidr.ai) | AI/agent directory | Unknown (confirm on form) | unknown | unknown | yes / no | not started |  |  | Ahrefs DR4 33 (Launchscaler, 2026-12-01). Submit loaded 200. |
-| 80 | [AI Tools Directory](https://aitoolsdirectory.com) | AI/agent directory | Unknown (confirm on form) | unknown | unknown | yes / no | not started |  |  | Ahrefs DR4 37 (Launchscaler, 2026-12-01). Submit loaded 200. |
+| 80 | [AI Tools Directory](https://aitoolsdirectory.com) | AI/agent directory | Unknown (confirm on form) | unknown | unknown | yes / no | skipped |  |  | Ahrefs DR4 37 (Launchscaler, 2026-12-01). Submit loaded 200. Reviewed 2026-12-08: the site's submission guidelines bar crypto-related products and AI-written content, so neither project is a fit. Nothing submitted. |
 | 81 | [AI Agent Store](https://aiagentstore.ai) | AI/agent directory | Unknown (confirm on site) | unknown | unknown | yes / no | not started |  |  | Homepage loaded 200. Relevant if $UM Radar is presented as an agentic product. Confirm the current submit path in a browser (do not use a mismatched setup-files form). |
 | 82 | [ToolPilot](https://www.toolpilot.ai) | AI/agent directory | Unknown (captcha; badge may be required) | unknown | unknown | yes / no | not started |  |  | Ahrefs DR4 78 (Launchscaler, 2026-12-01). Submit path loaded 200. Relatively high DR for an AI directory — confirm cost and link type on the form or a live listing. |
 | 83 | [SaaS AI Tools](https://saasaitools.com) | AI/agent directory | Unknown (account; listing-type page) | unknown | yes | yes / no | not started |  |  | Ahrefs DR4 53 (Launchscaler, 2026-12-01). Listing-type page loaded 200. |
