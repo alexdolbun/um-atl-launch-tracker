@@ -12,13 +12,13 @@ Regenerate this file with `python3 render_tracker.py`.
 | --- | ---: |
 | listed | 1 |
 | queued | 3 |
-| in review | 26 |
+| in review | 27 |
 | pending-user | 28 |
 | badge-required | 20 |
 | paid-only | 13 |
 | dead | 1 |
 | not started | 99 |
-| candidate | 19 |
+| candidate | 18 |
 | blocked-site | 3 |
 | skipped | 2 |
 | **Total** | **215** |
@@ -255,7 +255,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 208 | [LotsDirectory](https://lots.directory) | Startup directory | Free path; LotsTech account (email/password or Google) | outbound links on lists are nofollow | yes | yes / yes | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. Its list of 206 launch directories (https://lots.directory/launch-directories) is a discovery source. |
 | 209 | [ALLAGENTS](https://allagents.app) | AI/agent directory | Free, instant, no account; optional badge | unknown | no | yes / yes | listed | listed 2026-12-09 11:31 Europe/Moscow via the visible free form (no account, no captcha, no fee); confirmation "Listed. Your agent is in the book."; card https://allagents.app/agent/unicornsmap-um-radar | not submitted (low fit; no agent endpoint) | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. UM high (agentic and x402; already lists x402 agents), ATL low. Listed 2026-12-09: instant, no approval queue. Optional badge and llms.txt line not added (badge needs owner consent). Optional domain-ownership proof file not added (owner decision). Protocols A2A, MCP, HTTP; payment x402; country, languages and price left blank (unknown). No hidden AI text. |
 | 210 | [AI Agents Listing](https://aiagentslisting.com) | AI/agent directory | Basic listing free; sign-in; also offers an MCP submit (do not use; visible form only) | unknown | yes | yes / yes | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. UM high if the UM-Radar agent or MCP is listed, ATL low. |
-| 211 | [L'Agora](https://lagora.dev) | MCP/agent directory | Free; email sign-in; median wait ~26h | unknown | yes | yes / yes | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. UM high, ATL low-medium if ATL exposes an API or MCP. |
+| 211 | [L'Agora](https://lagora.dev) | MCP/agent directory | Free; email sign-in; median wait ~26h | unknown | yes | yes / yes | in review | submitted 2026-12-09 as MCP server; waiting for manual check (median ~26h); site MCP test: Responds (lists tools) |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. UM high, ATL low-medium if ATL exposes an API or MCP. Submitted 2026-12-09 via email sign-in link (no password). Fields: type, name (2-80), short description (20-600, no web addresses allowed: use the dedicated fields), repo, website, remote MCP URL (tested at once with initialize and tools/list). No captcha, payment or badge required; verified-author badge optional and not used. UM description is the kit long text with domain-style names shortened (UnicornsMap, Bankr) plus Collaborations: @alexdolbun. |
 | 212 | [xpaysh/awesome-x402](https://github.com/xpaysh/awesome-x402) | x402 directory | Free; added by GitHub PR, one change per PR, format `[Name](link) - Description.`, follow their PR template; PR needs owner consent | nofollow (GitHub) | GitHub account | yes / no | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. UM high (x402). Related list: Haustorium12/gold-402. |
 | 213 | [DappScore](https://dappscore.io) | Crypto/web3 | Standard listing free; Premium 100 USDC for 7 days featured (never pay without approval) | unknown | Web3 wallet connect | yes / no | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. UM high ($UM on Base; supports Base and contract addresses). |
 | 214 | [VesselPDA](https://vesselpda.com) | Logistics/maritime/Arctic | Free, published after review, listed by port and category; aimed at ship agency and supply services | no (nofollow seen) | unknown | no / yes | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. ATL low-medium. |

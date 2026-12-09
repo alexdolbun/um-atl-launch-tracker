@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — L'Agora: UM submitted (in review)
+
+Submitted UnicornsMap to [L'Agora](https://lagora.dev/en/submit) on 2026-12-09 as an MCP server, after an email sign-in link (no password). The site is waiting for a manual check (median ~26h). The site MCP test reported: Responds (lists tools). Fields: type, name (2-80), short description (20-600, no web addresses allowed: use the dedicated fields), repo, website, remote MCP URL (tested at once with initialize and tools/list). No captcha, payment or badge required; the verified-author badge is optional and was not used. The UM description is the kit long text with domain-style names shortened (UnicornsMap, Bankr) plus "Collaborations: @alexdolbun". That wording is recorded in submission-kit.md section 6. ArcticTradeLanes was not submitted. Status set to `in review`.
+
+
 ## 2026-12-09 — ALLAGENTS: UnicornsMap listed
 
 UnicornsMap was listed on [ALLAGENTS](https://allagents.app/submit) at 11:31 Europe/Moscow on 2026-12-09 via the visible free form (no account, no captcha, no fee). Confirmation: "Listed. Your agent is in the book." The live card is https://allagents.app/agent/unicornsmap-um-radar. Listing was instant, with no approval queue. Protocols A2A, MCP, HTTP; payment x402. Country, languages and price were left blank (unknown). The optional badge and llms.txt line were not added (badge needs owner consent). The optional domain-ownership proof file was not added (owner decision). No hidden AI text. ArcticTradeLanes was not submitted (low fit; no agent endpoint). Status set to `listed` (live). The status summaries and legends now include `listed` as a live public listing.
