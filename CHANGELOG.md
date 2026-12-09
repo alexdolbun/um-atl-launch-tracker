@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — FridayHunt: Terms tie the free dofollow link to top 3 plus their badge
+
+Rechecked [FridayHunt](https://fridayhunt.com/projects/submit) in a paced step on 2026-12-10 (01:26 MSK). The [Terms of Service](https://fridayhunt.com/legal/terms) say that for free launches "a dofollow backlink is granted only when you embed our badge ... on your website", alongside finishing in the weekly top 3; the pricing page only says "Dofollow backlink if top 3". The free listing itself is not described as requiring the badge. The sign-in page requires ticking "I agree to the Terms of Service and Privacy Policy" before it sends the email magic link, and no newsletter auto-subscribe was found in the site's code. Nothing was submitted and no account was created; FridayHunt stays `candidate`.
+
 ## 2026-12-09 — LotsDirectory scan: FridayHunt and TinyLaunchpad free launches need sign-in
 
 Reviewed new directories from the LotsDirectory list in a paced step on 2026-12-09 (23:29 MSK). Nothing was submitted, no account was created, and nothing was paid.
