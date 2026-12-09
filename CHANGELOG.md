@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-12-09 — LotsDirectory scan: FridayHunt and TinyLaunchpad free launches need sign-in
+
+Reviewed new directories from the LotsDirectory list in a paced step on 2026-12-09 (23:29 MSK). Nothing was submitted, no account was created, and nothing was paid.
+
+Added as `candidate`:
+- [FridayHunt](https://fridayhunt.com/projects/submit): the pricing page lists a Free $0 plan (listed on launch day, up to 6 free projects a week, schedule up to 45 days ahead) with no badge requirement. Free launches earn a dofollow backlink only by finishing in the top 3 of their weekly launch; Premium is $10 one-time with a guaranteed dofollow link. The submit path redirects to sign-in (Google or email magic link), so the form fields were not visible. Project pages for unicornsmap and arctictradelanes show "Project Not Found".
+- [TinyLaunchpad](https://tinylaunchpad.com/projects/submit): the pricing FAQ says free launches are featured on the homepage and get a dofollow backlink if they finish in the top 3 or receive a badge, so the free listing itself does not require the badge. Premium is $9.99 one-time. The submit path redirects to sign-in (Google, GitHub or email magic link). Project pages for both projects return 404.
+
+Ruled out or on hold in the same scan:
+- [DeepLaunch](https://deeplaunch.io/submit) and [StartupTrusted](https://startuptrusted.com/submit): the free listing requires adding their badge to your site.
+- [IndieHunt](https://indiehunt.io/pricing) and [SubmitMySaaS](https://submitmysaas.com/submit): the free launch requires their badge; SubmitMySaaS also requires upvoting 3 products and commenting on 1.
+- [LaunchWren](https://launchwren.com/submit): sign in with Google; after submitting you give short feedback to 3 other makers; the product-page link is nofollow unless you add their badge or finish top 3.
+- [Projecthunt](https://projecthunt.me/submit): free, but submissions go by email, and they verify you represent the product by checking a company email domain. Emailing a directory needs owner consent.
+- [Startup Listing](https://startuplist.ing/pricing): $4 one-time, paid only.
+- [SaasHunt](https://saashunt.best/projects/submit): free launch is nofollow only; submit needs sign-in.
+
 ## 2026-12-09 — HUNT0: free launch weeks booked through June 2027
 
 Checked [HUNT0](https://hunt0.com/submit) in a paced step on 2026-12-09 (21:32 MSK), from the LotsDirectory list of launch directories. The submit page lists 26 free launch weeks, from 2026-12-14 to 2027-06-07, and every one shows 70 of 70 slots reserved with 0 available. The free community launch itself needs no badge; the separate Verified Badge Launch needs their badge and skips the free queue, and Premium Launch is $16.90 one-time. The page says an ordinary website link goes to the weekly top 20, and that Premium links default to sponsored and badge links default to nofollow until then. Submitting needs an account (email and password, Google or GitHub), and the site's configuration auto-subscribes new accounts to its newsletter, so that would need unsubscribing. Required fields include a logo, 1 to 9 gallery screenshots, a pricing model (Free, Freemium or Paid), a launch week and at least one social link or contact email. The product pages for unicornsmap and arctictradelanes return 404, so neither project is listed. Nothing was submitted and no account was created; HUNT0 was added to the list with status `blocked-site` because no free slot is open.
