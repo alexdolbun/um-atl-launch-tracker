@@ -22,6 +22,7 @@ from collections import Counter
 from pathlib import Path
 
 STATUS_ORDER = [
+    "listed",
     "queued",
     "in review",
     "submitted",
@@ -132,6 +133,7 @@ def render_tracker(rows: list[dict]) -> str:
         "",
         "## Legend",
         "",
+        "- **listed** — live public listing.",
         "- **queued** — submitted and waiting in a free review or launch queue.",
         "- **in review** — submitted and under manual review.",
         "- **submitted** — filed successfully; no separate queue or review state.",
