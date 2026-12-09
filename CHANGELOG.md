@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-12-09 — x402 directories: rechecked against the live UM and ATL manifests
+
+Rechecked the five x402 directories in a paced step on 2026-12-09 (17:35 MSK), reading the live manifests and endpoints. Nothing was submitted, no account was created, and nothing was paid.
+
+- UnicornsMap: https://unicornsmap.com/.well-known/x402.json (and /.well-known/x402) returns JSON with x402Version 1 and a top-level accepts[] of 4 options (UM on Base, USDC on Base, USDT on BNB, USDT on Tron). None of its 60 resources carries its own accepts[]. https://unicornsmap.com/api/x402/upload answers HTTP 402 with a `www-authenticate: x402` header and a custom JSON body, but no accepts[] and no PAYMENT-REQUIRED header. https://unicornsmap.com/manifest.json and https://unicornsmap.com/openapi.json return the site's HTML page.
+- ArcticTradeLanes: https://arctictradelanes.com/.well-known/x402.json returns JSON with x402Version 1 but no accepts[]. https://arctictradelanes.com/api/x402/fulfill answers HTTP 402 with a custom JSON body and no payment-required header.
+
+Per directory:
+- [402hub](https://402hub.dev/submit): needs a valid /manifest.json. UM serves HTML there.
+- [Agent Bazaar](https://bazaar.saylorinnovations.com/publish/): needs at least one resource entry with a url (or resource) and its own accepts[]. Neither manifest has that.
+- [x402scan](https://www.x402scan.com/resources/register): reads /openapi.json and checks for a live 402. UM serves HTML at /openapi.json.
+- [x402dash](https://x402dash.com/submit/): needs HTTP 402 with a valid x402 spec in an X-Payment-Required header, USDC on Base. Neither site sends that header.
+- [x402-list](https://x402-list.com/submit): probes declared endpoints for a valid HTTP 402, then reviews manually. Both sites' 402 bodies are custom, so a pass is unlikely, and a rejection adds a $0.50 x402 fee on resubmission within 14 days.
+
+All five stay `candidate`, and [SML x402 Directory](https://scriptmasterlabs.com/x402-directory/submit) stays `blocked-site`. These directories become usable once the sites serve a standard x402 challenge (accepts[] on each resource, plus a PAYMENT-REQUIRED header). Changing the sites is the owner's call.
+
 ## 2026-12-09 — AI Agents Listing: free listing needs their badge
 
 Checked [AI Agents Listing](https://aiagentslisting.com/submit) in a paced step on 2026-12-09 (15:28 MSK). Its official pricing page ([pricing.md](https://aiagentslisting.com/pricing.md)) says the free listing requires a badge embed: a free listing is "paid" with a badge embed on the submitter's own site instead of money, and the free link is no-follow. The submit page says free listings go through a review queue (a few weeks) and require placing their badge with a backlink on your site before publication. Paid tiers are one-time, from Fast Track $19 and Starter $49 up to $499, and they skip the badge and the queue. Submitting needs an account sign-in. The site also offers an MCP submit route, which was not used (visible form only). A site search for unicornsmap and arctictradelanes found no results, so neither project is listed. Nothing was submitted and no account was created; status changed from `candidate` to `badge-required` because badges need owner consent, and no payment is made without approval.
