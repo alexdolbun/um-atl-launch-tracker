@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — ALLAGENTS: UnicornsMap listed
+
+UnicornsMap was listed on [ALLAGENTS](https://allagents.app/submit) at 11:31 Europe/Moscow on 2026-12-09 via the visible free form (no account, no captcha, no fee). Confirmation: "Listed. Your agent is in the book." The live card is https://allagents.app/agent/unicornsmap-um-radar. Listing was instant, with no approval queue. Protocols A2A, MCP, HTTP; payment x402. Country, languages and price were left blank (unknown). The optional badge and llms.txt line were not added (badge needs owner consent). The optional domain-ownership proof file was not added (owner decision). No hidden AI text. ArcticTradeLanes was not submitted (low fit; no agent endpoint). Status set to `listed` (live). The status summaries and legends now include `listed` as a live public listing.
+
+
 ## 2026-12-09 — Daily discovery: 14 new candidates
 
 Added 14 directories from the 2026-12-09 daily discovery (10:07 Europe/Moscow), after checking that none were already in the tracker. Nothing was submitted. All 14 have status `candidate`, with submitted_UM and submitted_ATL empty.

@@ -32,6 +32,7 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 
 | Status | Count |
 | --- | ---: |
+| listed | 1 |
 | queued | 3 |
 | in review | 26 |
 | pending-user | 28 |
@@ -39,7 +40,7 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 | paid-only | 13 |
 | dead | 1 |
 | not started | 99 |
-| candidate | 20 |
+| candidate | 19 |
 | blocked-site | 3 |
 | skipped | 2 |
 | **Total** | **215** |
@@ -61,6 +62,7 @@ High-traffic general launch sites therefore sit near the top, followed by other 
 
 | Status | Meaning |
 | --- | --- |
+| `listed` | Live public listing. |
 | `queued` | Submitted and waiting in a free review or launch queue. |
 | `in review` | Submitted and under manual review. |
 | `submitted` | Filed successfully, with no separate queue or review state. |
