@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-09 — SML x402: UM not listed; five directories reviewed
+
+Tried UnicornsMap on [SML x402 Directory](https://scriptmasterlabs.com/x402-directory/submit) at 09:37 Europe/Moscow on 2026-12-09 via the visible free form (no account, no captcha, no hidden AI text). The directory answered HTTP 422: "Not listed: no x402 challenge or /.well-known/x402 manifest with accepts[] answered at that URL (HTTP 402)". The UM endpoint returns 402 with a custom JSON body, but no standard `accepts[]` or `PAYMENT-REQUIRED` header, and the manifest resources lack per-resource `accepts[]`. Nothing was paid. Resubmit after the site serves a standard x402 challenge. Status set to `blocked-site`; submitted_UM recorded as rejected 2026-12-09.
+
+Also reviewed on 2026-12-09, nothing submitted:
+
+- [Product Launchify](https://productlaunchify.com/projects/submit): free launch $0 (5/day, up to 180 days out), Premium $6. The official badges page says a visual dofollow badge on all pages is mandatory. Not submitted: badge needs owner consent. Status set to `badge-required`.
+- [Saaspa.ge](https://www.saaspa.ge/submit): official guidelines say crypto, web3, token and NFT projects are not accepted, so UM is out. Status set to `skipped`.
+- [Magic Box](https://magicbox.tools/submit): official pricing has no free tier; Basic $15.90 one-time (refund if not approved), Featured $19.90, Sponsored $29.90/mo. Status set to `paid-only`.
+- [AI Agent Store](https://aiagentstore.ai): the new-agent page states a simple listing costs $49.99. Status set to `paid-only`.
+- [Console.dev](https://console.dev/selection-criteria): submissions only by email to the editors (no form). Needs owner OK before any email is drafted. Status set to `pending-user`.
+
+
 ## 2026-12-09 — SideProjects: retried, free launch dates still full
 
 Retried [SideProjects](https://sideprojects.net/projects/submit) at 07:33 Europe/Moscow on 2026-12-09 while already signed in. The Launch date select still had zero options. Nothing was submitted, Skip the line was not clicked, and nothing was paid. Status stays `blocked-site`. Retry again in a few days.
