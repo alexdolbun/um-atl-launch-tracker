@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — Insidr AI: UM submitted (in review)
+
+Submitted UnicornsMap to [Insidr AI](https://www.insidr.ai/submit-tools/) on 2026-12-09 at 05:31 Europe/Moscow via the official free form. Confirmation: "Thanks, we've got it." The form is free, needs no account, and has no captcha or badge. Fields: tool name, website, category, pricing, description (max 1500), name, email. UM was entered with category Other AI Tools (no GIS/OSINT category), pricing Freemium (per the UM MCP card: free tools, paid from 0.35 USDC via x402), and the kit short description plus "Collaborations: @alexdolbun". Insidr says it reviews every submission, cannot promise a listing or a reply, and emails about next steps and sponsor options; no newsletter unless you sign up. Sponsor options were not used. No hidden AI-agent text. ArcticTradeLanes was not submitted (AI-tool directory; not a fit). Status set to `in review`.
+
+
 ## 2026-12-09 — Future Tools: UM submitted (in review)
 
 Submitted UnicornsMap to [Future Tools](https://www.futuretools.io/submit-a-tool) on 2026-12-09 at 03:32 Europe/Moscow via the official free form. Confirmation: "Tool Submitted! Thanks for submitting your tool. Matt will review it and, if approved, it will appear in the database soon." The form is free, needs no account, and has no badge; the optional newsletter box was left unchecked and a newsletter popup was declined. Cloudflare Turnstile passed on its own. Required fields: tool name, URL, short description, category, pricing tier, email. Humans review manually; the FAQ says inclusion is not guaranteed, most submissions are not approved, they usually do not reply, and you may resubmit only after a week. UM was entered with category Research, pricing Freemium (per the UM MCP card: free tools, paid from 0.35 USDC via x402), and the kit short description plus "Collaborations: @alexdolbun". No hidden AI-agent text. ArcticTradeLanes was not submitted (AI-tool directory; not a fit). Status set to `in review`.
