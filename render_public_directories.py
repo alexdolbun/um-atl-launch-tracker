@@ -236,6 +236,9 @@ INTERNAL_PHRASES = [
     "um entered with mcp endpoint",
     "um entered with category research",
     "newsletter box left unchecked",
+    "um endpoint returns 402",
+    "resubmit after the site serves a standard x402",
+    "needs owner ok before any email",
 ]
 
 
