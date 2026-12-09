@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — SideProjects: retried, free launch dates still full
+
+Retried [SideProjects](https://sideprojects.net/projects/submit) at 07:33 Europe/Moscow on 2026-12-09 while already signed in. The Launch date select still had zero options. Nothing was submitted, Skip the line was not clicked, and nothing was paid. Status stays `blocked-site`. Retry again in a few days.
+
+
 ## 2026-12-09 — Insidr AI: UM submitted (in review)
 
 Submitted UnicornsMap to [Insidr AI](https://www.insidr.ai/submit-tools/) on 2026-12-09 at 05:31 Europe/Moscow via the official free form. Confirmation: "Thanks, we've got it." The form is free, needs no account, and has no captcha or badge. Fields: tool name, website, category, pricing, description (max 1500), name, email. UM was entered with category Other AI Tools (no GIS/OSINT category), pricing Freemium (per the UM MCP card: free tools, paid from 0.35 USDC via x402), and the kit short description plus "Collaborations: @alexdolbun". Insidr says it reviews every submission, cannot promise a listing or a reply, and emails about next steps and sponsor options; no newsletter unless you sign up. Sponsor options were not used. No hidden AI-agent text. ArcticTradeLanes was not submitted (AI-tool directory; not a fit). Status set to `in review`.
