@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-09 — AI Agents Listing: free listing needs their badge
+
+Checked [AI Agents Listing](https://aiagentslisting.com/submit) in a paced step on 2026-12-09 (15:28 MSK). Its official pricing page ([pricing.md](https://aiagentslisting.com/pricing.md)) says the free listing requires a badge embed: a free listing is "paid" with a badge embed on the submitter's own site instead of money, and the free link is no-follow. The submit page says free listings go through a review queue (a few weeks) and require placing their badge with a backlink on your site before publication. Paid tiers are one-time, from Fast Track $19 and Starter $49 up to $499, and they skip the badge and the queue. Submitting needs an account sign-in. The site also offers an MCP submit route, which was not used (visible form only). A site search for unicornsmap and arctictradelanes found no results, so neither project is listed. Nothing was submitted and no account was created; status changed from `candidate` to `badge-required` because badges need owner consent, and no payment is made without approval.
+
+Other candidates reviewed in the same step (status stays `candidate`):
+- [StarredProducts](https://starredproducts.com/pricing): Free Launch requires their badge on your website for dofollow link support; Pro Launch is $29 one-time with no badge. Sign-in needed. The guidelines list "token schemes" under "What we skip", so UnicornsMap ($UM token) may be turned down.
+- [todays.tools](https://todays.tools): the homepage/submit page says "Free dofollow link ... Just add our badge." Sign-in by emailed link comes before the form. The free listing itself may be possible without the badge, but the dofollow depends on it.
+- [ShipNLaunch](https://shipnlaunch.com): /submit redirects to the login page. The FAQ says free launch products with a verified ShipNLaunch badge qualify for a followed dofollow link.
+- [L'Agora](https://lagora.dev): the directory search for unicornsmap still shows 0 results; the submission is still waiting for the site's manual check.
+
 ## 2026-12-09 — L'Agora: UM submitted (in review)
 
 Submitted UnicornsMap to [L'Agora](https://lagora.dev/en/submit) on 2026-12-09 as an MCP server, after an email sign-in link (no password). The site is waiting for a manual check (median ~26h). The site MCP test reported: Responds (lists tools). Fields: type, name (2-80), short description (20-600, no web addresses allowed: use the dedicated fields), repo, website, remote MCP URL (tested at once with initialize and tools/list). No captcha, payment or badge required; the verified-author badge is optional and was not used. The UM description is the kit long text with domain-style names shortened (UnicornsMap, Bankr) plus "Collaborations: @alexdolbun". That wording is recorded in submission-kit.md section 6. ArcticTradeLanes was not submitted. Status set to `in review`.
