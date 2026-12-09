@@ -234,6 +234,8 @@ INTERNAL_PHRASES = [
     "um entered with the kit name",
     "optional readme badge only for claimed",
     "um entered with mcp endpoint",
+    "um entered with category research",
+    "newsletter box left unchecked",
 ]
 
 
