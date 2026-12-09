@@ -6,7 +6,7 @@ Full ranked list of startup launch and backlink directories for
 Source of truth for the table is [`data/directories.csv`](data/directories.csv).
 Regenerate this file with `python3 render_tracker.py`.
 
-**201 directories** in the current ranked list.
+**215 directories** in the current ranked list.
 
 | Status | Count |
 | --- | ---: |
@@ -17,10 +17,10 @@ Regenerate this file with `python3 render_tracker.py`.
 | paid-only | 13 |
 | dead | 1 |
 | not started | 99 |
-| candidate | 6 |
+| candidate | 20 |
 | blocked-site | 3 |
 | skipped | 2 |
-| **Total** | **201** |
+| **Total** | **215** |
 
 ## Legend
 
@@ -244,3 +244,17 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 199 | [x402dash](https://x402dash.com) | x402 directory | Free, instant, no account; endpoint must return 402 with valid x402 spec, USDC on Base (eip155:8453) | unknown | no | yes / no | candidate |  |  | UM high only with a live x402 endpoint. Added 2026-12-08 from daily directory discovery after a live-page check. Nothing submitted. |
 | 200 | [x402-list](https://x402-list.com) | x402 directory | Free web form for services on your own domain; free-compute hosts (workers.dev, vercel.app) only via API with a $1 non-refundable x402 fee; static hosts/tunnels rejected; 1 submission per email per 7 days | unknown | no | yes / no | candidate |  |  | Use unicornsmap.com, not a workers.dev URL. Needs a live x402 endpoint. Added 2026-12-08 from daily directory discovery after a live-page check. Nothing submitted. |
 | 201 | [Agents Index](https://agentsindex.org) | MCP/agent directory | Free; official MCP Registry servers listed automatically, others via form | no (rel="sponsored") | no | yes / no | in review | submitted 2026-12-09 01:33 Europe/Moscow via the official free form (no account, Free plan; Fast-track $29 not used). Confirmation: "Thanks! Your submission is in the review queue ... Free submissions are reviewed in the order received, with no promised date; we reply by email." Free queue can take up to a month. | not submitted (not a fit; no MCP endpoint). | UM medium if UM-Radar exposes an MCP/agent endpoint. Added 2026-12-08 from daily directory discovery after a live-page check. Nothing submitted. Reviewed 2026-12-09. Free, no account, no captcha; required agent name, website, description (max 500), contact email; optional MCP endpoint, A2A card URL, repo. Fast-track $29 (1 business day, 7 days Sponsored slot). Sponsored links are rel="sponsored". Optional README badge only for claimed listings (Partner); not added. UM entered with MCP endpoint https://mcp.unicornsmap.com/mcp (answers initialize), A2A card https://unicornsmap.com/.well-known/agent-card.json, repo https://github.com/UnicornsMap-com/UM-Radar, kit short description plus "Collaborations: @alexdolbun", category Travel, Maps & Places. No hidden AI-agent text. |
+| 202 | [LaunchFree.io](https://launchfree.io) | Launch directory | Free; human review ~24h, email confirmation | dofollow claimed (not confirmed) | no account seen | yes / yes | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. |
+| 203 | [ShipDesk.dev](https://shipdesk.dev) | Launch directory | Free; login needed; free launches reportedly must upvote 5 other launches first (consent needed for upvotes) | followed link seen on a featured listing only | yes | yes / yes | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. UM medium, ATL low-medium. |
+| 204 | [todays.tools](https://todays.tools) | Daily launch board | Free; sign-in | dofollow only with their badge | yes | yes / yes | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. Submit via "Launch a tool" on https://todays.tools. Dofollow depends on their badge; badges need owner consent. |
+| 205 | [CapyLaunch](https://capylaunch.com) | Launch directory | Free; sign-in; community step before free launch; paid from $80/month | standard link with badge, basic without | yes | yes / yes | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. Submit via "Launch your tool". UM medium, ATL low. |
+| 206 | [ShipNLaunch](https://shipnlaunch.com) | Launch directory | Free; paid Starter $10 ($5 with code until 12 Dec) | dofollow with verified badge | unknown | yes / yes | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. Submit via "Submit Product". UM medium, ATL low. |
+| 207 | [StarredProducts](https://starredproducts.com) | Weekly launch board | Free upcoming queue; sign-in; sponsor $9/week | unknown | yes | yes / yes | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. Submit via "Launch". UM medium, ATL low. |
+| 208 | [LotsDirectory](https://lots.directory) | Startup directory | Free path; LotsTech account (email/password or Google) | outbound links on lists are nofollow | yes | yes / yes | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. Its list of 206 launch directories (https://lots.directory/launch-directories) is a discovery source. |
+| 209 | [ALLAGENTS](https://allagents.app) | AI/agent directory | Free, instant, no account; optional badge | unknown | no | yes / yes | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. UM high (agentic and x402; already lists x402 agents), ATL low. |
+| 210 | [AI Agents Listing](https://aiagentslisting.com) | AI/agent directory | Basic listing free; sign-in; also offers an MCP submit (do not use; visible form only) | unknown | yes | yes / yes | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. UM high if the UM-Radar agent or MCP is listed, ATL low. |
+| 211 | [L'Agora](https://lagora.dev) | MCP/agent directory | Free; email sign-in; median wait ~26h | unknown | yes | yes / yes | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. UM high, ATL low-medium if ATL exposes an API or MCP. |
+| 212 | [xpaysh/awesome-x402](https://github.com/xpaysh/awesome-x402) | x402 directory | Free; added by GitHub PR, one change per PR, format `[Name](link) - Description.`, follow their PR template; PR needs owner consent | nofollow (GitHub) | GitHub account | yes / no | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. UM high (x402). Related list: Haustorium12/gold-402. |
+| 213 | [DappScore](https://dappscore.io) | Crypto/web3 | Standard listing free; Premium 100 USDC for 7 days featured (never pay without approval) | unknown | Web3 wallet connect | yes / no | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. UM high ($UM on Base; supports Base and contract addresses). |
+| 214 | [VesselPDA](https://vesselpda.com) | Logistics/maritime/Arctic | Free, published after review, listed by port and category; aimed at ship agency and supply services | no (nofollow seen) | unknown | no / yes | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. ATL low-medium. |
+| 215 | [PressLiftoff Product Launches](https://pressliftoff.com/launches) | Launch directory | Free, instant, no account; $9 Boost for followed link and 10 days featured | no (nofollow on free) | no | yes / yes | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. |
