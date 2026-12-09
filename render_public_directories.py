@@ -240,6 +240,7 @@ INTERNAL_PHRASES = [
     "resubmit after the site serves a standard x402",
     "needs owner ok before any email",
     "optional domain-ownership proof file not added",
+    "um description is the kit long text",
 ]
 
 

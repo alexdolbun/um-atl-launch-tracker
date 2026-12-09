@@ -86,3 +86,14 @@ The 10words form allows a project name and a description of 10 words or less. Ex
 - **UnicornsMap (10 words):** Agentic GIS radar mapping unicorns and events in multiple currencies
 - **ArcticTradeLanes (10 words):** Arctic GIS OSINT atlas for Northern Sea Route trade lanes
 
+---
+
+## 6. L'Agora description (used 2026-12-09)
+
+L'Agora rejects web addresses in the description and asks for them in the dedicated website, repo and remote MCP fields. The UnicornsMap text used there is the kit long description with domain-style names shortened:
+
+- UnicornsMap.com -> UnicornsMap
+- Bankr.bot -> Bankr
+- (api.bankr.bot · Doppler) -> (Bankr · Doppler)
+
+- **UnicornsMap (538 characters):** UnicornsMap $UM Radar is an agentic GIS radar for unicorns, taking OSINT to GIS for multi-currency, real-time mapping of unicorns and events. The live site presents a Real-Time GIS Unicorn Radar with 133K+ commercial pages, 30+ languages and 49 currencies, plus live OSINT and non-USD unicorn tracking (JPY, CNY, EUR, GBP, KRW, SGD, AED, INR and others). It describes x402 micro-payments via Bankr, a multi-currency HNWI intelligence network, and a $UM token with a live cost display on Base (Bankr · Doppler). Collaborations: @alexdolbun
