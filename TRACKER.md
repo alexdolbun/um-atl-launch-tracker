@@ -6,7 +6,7 @@ Full ranked list of startup launch and backlink directories for
 Source of truth for the table is [`data/directories.csv`](data/directories.csv).
 Regenerate this file with `python3 render_tracker.py`.
 
-**216 directories** in the current ranked list.
+**217 directories** in the current ranked list.
 
 | Status | Count |
 | --- | ---: |
@@ -19,9 +19,9 @@ Regenerate this file with `python3 render_tracker.py`.
 | dead | 1 |
 | not started | 99 |
 | candidate | 17 |
-| blocked-site | 3 |
+| blocked-site | 4 |
 | skipped | 2 |
-| **Total** | **216** |
+| **Total** | **217** |
 
 ## Legend
 
@@ -261,3 +261,4 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 214 | [VesselPDA](https://vesselpda.com) | Logistics/maritime/Arctic | Free, published after review, listed by port and category; aimed at ship agency and supply services | no (nofollow seen) | unknown | no / yes | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. ATL low-medium. |
 | 215 | [PressLiftoff Product Launches](https://pressliftoff.com/launches) | Launch directory | Free, instant, no account; $9 Boost for followed link and 10 days featured | no (nofollow on free) | no | yes / yes | candidate |  |  | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. |
 | 216 | [Dofollow.Tools](https://dofollow.tools) | AI/tools directory | Free listing $0 (7-day review queue, 5 free slots a day site-wide, dofollow only while their badge stays on your site); One-Time Pro $19, Dual Directory $25.90, Featured $99, all lifetime | free: only while their badge stays up; paid: permanent | yes (sign-in by email or Discord) | yes / yes | badge-required |  |  | Added 2026-12-09 from the LotsDirectory list of launch directories. Checked 2026-12-09 19:31 MSK (paced): official pricing page says free listings wait 7 days, compete for 5 slots a day, and stay dofollow only while our badge is on your site; the free path asks you to select a badge to display. Paid plans are permanent dofollow with no badge (never pay without approval). Required fields: Tool URL, Tool Name, Tagline (160), Description (500-5000), Logo, Categories (up to 3), Pricing Model (Free/Freemium/Paid), Platforms. Founded Year optional. AI-tool oriented. Site search: no results for either project. Not submitted; badges need owner consent. |
+| 217 | [HUNT0](https://hunt0.com) | Launch directory | Free Launch $0 (weekly community queue, 70 slots per week); Verified Badge Launch $0 (needs their badge, skips free queue); Premium Launch $16.90 one-time | ordinary website link only for the weekly top 20; Premium links default to sponsored, badge links default to nofollow until then | yes (email + password, Google or GitHub) | yes / yes | blocked-site |  |  | Added 2026-12-09 from the LotsDirectory list of launch directories. Checked 2026-12-09 21:32 MSK (paced): the submit page lists 26 free launch weeks from 2026-12-14 to 2027-06-07, all 70/70 reserved with 0 available. Free Launch itself needs no badge. Required: website, product name, pricing (Free/Freemium/Paid), tagline, description, logo, 1-9 gallery screenshots, categories (up to 3), tags (up to 10), launch week, and at least one social link or contact email. Sign-up auto-subscribes to the newsletter (autoSubscribeAfterSignUp), so unsubscribe if an account is ever made. Product pages for unicornsmap and arctictradelanes return 404, so neither project is listed. Nothing submitted, no account created. |
