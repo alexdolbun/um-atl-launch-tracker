@@ -8,7 +8,7 @@ The full submission tracker is at [github.com/alexdolbun/um-atl-launch-tracker](
 
 This file is generated from that tracker's `data/directories.csv`. Costs, account rules and link attributes change, so check the official site before you submit. The list does not authorize payment or badge placement.
 
-**215 directories** are in the table below.
+**216 directories** are in the table below.
 
 | Name | URL | Category | Cost | Dofollow | Account | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -227,3 +227,4 @@ This file is generated from that tracker's `data/directories.csv`. Costs, accoun
 | [DappScore](https://dappscore.io) | https://dappscore.io | Crypto/web3 | Standard listing free; Premium 100 USDC for 7 days featured (never pay without approval) | unknown | Web3 wallet connect | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. UM high ($UM on Base; supports Base and contract addresses). |
 | [VesselPDA](https://vesselpda.com) | https://vesselpda.com | Logistics/maritime/Arctic | Free, published after review, listed by port and category; aimed at ship agency and supply services | no (nofollow seen) | unknown | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. ATL low-medium. |
 | [PressLiftoff Product Launches](https://pressliftoff.com/launches) | https://pressliftoff.com/launches | Launch directory | Free, instant, no account; $9 Boost for followed link and 10 days featured | no (nofollow on free) | no | Added 2026-12-09 from daily directory discovery after a live-page check. Nothing submitted. |
+| [Dofollow.Tools](https://dofollow.tools) | https://dofollow.tools | AI/tools directory | Free listing $0 (7-day review queue, 5 free slots a day site-wide, dofollow only while their badge stays on your site); One-Time Pro $19, Dual Directory $25.90, Featured $99, all lifetime | free: only while their badge stays up; paid: permanent | yes (sign-in by email or Discord) | Added 2026-12-09 from the LotsDirectory list of launch directories. Checked 2026-12-09 19:31 MSK (paced): official pricing page says free listings wait 7 days, compete for 5 slots a day, and stay dofollow only while our badge is on your site; the free path asks you to select a badge to display. Paid plans are permanent dofollow with no badge (never pay without approval). Required fields: Tool URL, Tool Name,… |
