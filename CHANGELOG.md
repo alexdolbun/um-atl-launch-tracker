@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-09 — Dofollow.Tools: free listing needs their badge
+
+Checked [Dofollow.Tools](https://dofollow.tools/submit) in a paced step on 2026-12-09 (19:31 MSK), from the LotsDirectory list of launch directories. Its official [pricing page](https://dofollow.tools/pricing) says free listings wait 7 days in a review queue, compete for 5 free slots a day site-wide, and stay dofollow only while its badge is on your site; the free path asks you to select a badge to display. Paid lifetime plans (One-Time Pro $19, Dual Directory $25.90, Featured $99) give a permanent dofollow link with no badge. The submit form requires Tool URL, Tool Name, Tagline (up to 160), Description (500 to 5000 characters), Logo, Categories (up to 3), Pricing Model (Free, Freemium or Paid) and Platforms, and sign-in by email or Discord. The site is aimed at AI tools. A site search for unicornsmap and arctictradelanes found no results, so neither project is listed. Nothing was submitted and no account was created; the directory was added to the list with status `badge-required` because badges need owner consent, and no payment is made without approval.
+
 ## 2026-12-09 — x402 directories: rechecked against the live UM and ATL manifests
 
 Rechecked the five x402 directories in a paced step on 2026-12-09 (17:35 MSK), reading the live manifests and endpoints. Nothing was submitted, no account was created, and nothing was paid.

@@ -28,7 +28,7 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 ## Status today
 
 <!-- STATUS_COUNTS:START -->
-**215 directories** in the current ranked list.
+**216 directories** in the current ranked list.
 
 | Status | Count |
 | --- | ---: |
@@ -36,14 +36,14 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 | queued | 3 |
 | in review | 27 |
 | pending-user | 28 |
-| badge-required | 21 |
+| badge-required | 22 |
 | paid-only | 13 |
 | dead | 1 |
 | not started | 99 |
 | candidate | 17 |
 | blocked-site | 3 |
 | skipped | 2 |
-| **Total** | **215** |
+| **Total** | **216** |
 <!-- STATUS_COUNTS:END -->
 
 ## How the list is ranked
