@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — LaunchFree.io: origin story and short bio are required
+
+Reviewed the [LaunchFree.io submit form](https://launchfree.io/submit) in a paced step on 2026-12-10 (07:28 MSK). It is a 4-step form with no account. Required fields: Launch Name, Launch URL, Tagline (max 80 characters), Category, Description (100-1,200 characters), the origin story "Why did you build this?" (max 1,000 characters), builder name, email, Short Bio (max 400 characters), "How did you hear about us?", and agreement to the Terms. A Cloudflare Turnstile verification is required before submit, and the newsletter checkbox "Subscribe to The Runway Radar" is ticked by default. The origin story and bio are required, and neither is on record, so they need the owner. The homepage says every listing gets a free dofollow backlink. The sitemap lists no listing for either project. Nothing was submitted. Status changed from `candidate` to `pending-user`.
+
 ## 2026-12-10 — TinyLaunchpad: submit sits behind sign-in, Country required, newsletter by default
 
 Rechecked [TinyLaunchpad](https://tinylaunchpad.com/projects/submit) in a paced step on 2026-12-10 (05:34 MSK). `/projects/submit` now returns a 307 redirect to sign-in (Google, GitHub or an email magic link; disposable emails are rejected). The sign-in page says "By continuing, you agree to our Terms of Service and Privacy Policy". The submit form seen earlier requires Project Name, Website URL, Short Description (50-160 characters), Description (200-2,500 characters), Categories (up to 3), Platforms, Country and Pricing Model. Country is required, and no project country is on record. The [Privacy Policy](https://tinylaunchpad.com/legal/privacy) says the weekly newsletter is sent to all registered users who have not opted out, so a new account would need an opt-out. The sitemap lists no project for either product. Nothing was submitted and no account was created; TinyLaunchpad stays `candidate`.
