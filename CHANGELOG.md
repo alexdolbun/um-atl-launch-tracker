@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-11 — OsintLibrary: UnicornsMap $UM Radar suggested for review
+
+Submitted UnicornsMap $UM Radar to [OsintLibrary](https://osintlibrary.com/suggest) in a paced step on 2026-12-11 (11:28 MSK), through the public "Suggest a Tool" form with no account. The tool name, URL (https://unicornsmap.com) and the submission-kit long description were entered; the optional email was left blank and the hidden spam-trap field was left empty. The form also showed a simple math check and a Cloudflare Turnstile check, which completed on its own. The page confirmed: "Thank you! Your suggestion has been submitted for review." There is no public listing URL yet. No badge, payment, account or newsletter was involved. ArcticTradeLanes $ATL was not submitted in this step and is planned for a later paced step. OsintLibrary moves from `candidate` to `in review`.
+
 ## 2026-12-11 — Daily discovery: 10 new directories added
 
 Added 10 directories from the 2026-12-11 daily discovery (10:10 MSK), after checking each proposed site with a static page check and confirming that none were already in the tracker under another name or domain. Nothing was submitted and no account was created. All 10 are recorded as `candidate`.
