@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-11 — Paggu: submissions still closed
+
+Rechecked [Paggu](https://www.paggu.com/submit-your-startup/) in a paced step on 2026-12-11 (21:34 MSK). Nothing was submitted. The page still says "Startup Submissions Are Temporarily Closed" and "I've paused new submissions for now because I don't have enough time to review them." Paggu stays `not started` until submissions reopen.
+
 ## 2026-12-11 — StarredProducts: rechecked, stays a candidate
 
 Rechecked [StarredProducts](https://starredproducts.com/launch) in a paced step on 2026-12-11 (19:26 MSK). Nothing was submitted and no account was created. Launching needs sign-in with Google or an email magic link. The [Pricing](https://starredproducts.com/pricing) comparison lists "Website badge: Required on your website" for the free launch, while the site's [dofollow blog post](https://starredproducts.com/blog/dofollow-backlinks-for-early-stage-saas) says free listings "unlock Dofollow support" when the badge is verified. Either way, the badge is tied to the followed link, and no badge goes up without the owner's agreement. Pro Launch is $29 one-time with no badge.
