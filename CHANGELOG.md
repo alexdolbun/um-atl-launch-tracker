@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-11 — StarredProducts: rechecked, stays a candidate
+
+Rechecked [StarredProducts](https://starredproducts.com/launch) in a paced step on 2026-12-11 (19:26 MSK). Nothing was submitted and no account was created. Launching needs sign-in with Google or an email magic link. The [Pricing](https://starredproducts.com/pricing) comparison lists "Website badge: Required on your website" for the free launch, while the site's [dofollow blog post](https://starredproducts.com/blog/dofollow-backlinks-for-early-stage-saas) says free listings "unlock Dofollow support" when the badge is verified. Either way, the badge is tied to the followed link, and no badge goes up without the owner's agreement. Pro Launch is $29 one-time with no badge.
+
+The [Guidelines](https://starredproducts.com/guidelines) still list "token schemes" under "What we skip", so UnicornsMap $UM Radar may be turned down. They also ask for 3–5 screenshots, a square icon and a "clear tagline & price". Neither project has a product page there. StarredProducts stays `candidate`.
+
 ## 2026-12-11 — base.eco: UnicornsMap $UM Radar submitted for review
 
 Submitted UnicornsMap $UM Radar to [base.eco](https://base.eco/list), an independent Base ecosystem directory, in a paced step on 2026-12-11 (17:32 MSK). The public "Get listed" Project form was used with no account and no wallet connection. The entries were the project name, https://unicornsmap.com, the public $UM token contract on Base, the X handle @alexdolbun, the category AI, and a short description from the submission kit. No captcha, badge, payment or newsletter was involved. The page confirmed: "Got it - thanks. We review submissions and add the ones that fit." There is no public listing URL yet. ArcticTradeLanes $ATL does not apply here because it is not a Base project. base.eco moves from `candidate` to `in review`.
