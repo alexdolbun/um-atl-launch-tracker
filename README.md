@@ -40,9 +40,9 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 | paid-only | 13 |
 | dead | 1 |
 | not started | 99 |
-| candidate | 17 |
+| candidate | 16 |
 | blocked-site | 4 |
-| skipped | 2 |
+| skipped | 3 |
 | **Total** | **219** |
 <!-- STATUS_COUNTS:END -->
 
