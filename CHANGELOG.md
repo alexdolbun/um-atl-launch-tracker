@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-11 — VesselPDA: maritime service-provider directory, not a fit for ATL
+
+Reviewed the [VesselPDA listing form](https://vesselpda.com/directory/submit) in a paced step on 2026-12-11 (03:28 MSK). It is a public form with no sign-in, and the page says "Free. Your submission is published after review — get found by shipowners and agents via port and category." Required fields are Company name, Category and Email. The categories are maritime service trades such as Ship Agency, Husbandry Agency, Ship Chandler, Provisions, Bunker Supply, Ship Repair, Customs Clearance and Freight Forwarding, plus Other. A consent box covers publishing the company details publicly. ArcticTradeLanes is an Arctic GIS OSINT atlas, not a maritime service provider, so it does not fit this directory. Nothing was submitted. Status changed from `candidate` to `skipped`.
+
 ## 2026-12-11 — LotsDirectory: free listing behind LotsTech sign-in, badge only for Verified
 
 Reviewed [LotsDirectory](https://lots.directory/submit) in a paced step on 2026-12-11 (01:28 MSK). `/submit` redirects to the LotsTech sign-in, which offers Continue with Email, password, or Google; the page says "By signing in, you agree to our Terms of Service and Privacy Policy". The [pricing page](https://lots.directory/pricing) says "LotsDirectory is free and there is nothing to buy" and "Paste your URL and your listing publishes. Add the LotsDirectory badge to your site and it becomes Verified: a followed link to your site while the badge is live, and a place on the launch board." Without the badge a listing stays published with a nofollow link, so the badge is not required to be listed. The connected Gmail has no LotsDirectory or LotsTech emails. Product pages for both projects return 404. Nothing was submitted and no account was created; LotsDirectory stays `candidate`.
