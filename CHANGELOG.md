@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-12
+
+- MaritimeNews.ai: checked for ArcticTradeLanes $ATL. Held as paid-only, because the site says directory listing is an annual paid publication and the form needs a country not on record. Nothing submitted.
+
 ## 2026-12-11 — cyql.io: UnicornsMap $UM Radar submitted and confirmed for review
 
 Submitted UnicornsMap $UM Radar to [cyql.io](https://cyql.io/submit), a curated Web3 project directory, in a paced step on 2026-12-11 (23:34 MSK). The public "Submit a project" form was used on the Free tier with no account and no payment. The entries were the chain Base, the categories AI, Analytics and Tools, the submission-kit tagline and long description, the public $UM contract on Base, the X handle @alexdolbun and the UM-Radar GitHub repo. No captcha, badge or newsletter was involved. The submission was confirmed through the emailed link the same evening, and the page said: "Submission confirmed. Thanks. UnicornsMap $UM Radar is now in the review queue." Free listings appear in Community, marked Unverified, with the listing page hidden from search engines. There is no public listing URL yet. ArcticTradeLanes $ATL does not apply here because it is not a Web3 project. cyql.io moves from `candidate` to `in review`.
