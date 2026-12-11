@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-11 — OsintLibrary: ArcticTradeLanes $ATL suggested for review
+
+Submitted ArcticTradeLanes $ATL to [OsintLibrary](https://osintlibrary.com/suggest) in a paced step on 2026-12-11 (13:27 MSK), through the same public "Suggest a Tool" form with no account. The tool name, URL (https://arctictradelanes.com) and the submission-kit long ATL description were entered; the optional email was left blank and the hidden spam-trap field was left empty. The simple math check was answered, and the Cloudflare Turnstile check first showed "Verification failed" and then passed on its own. The page confirmed: "Thank you! Your suggestion has been submitted for review." There is no public listing URL yet. No badge, payment, account or newsletter was involved. Both projects are now in review at OsintLibrary.
+
 ## 2026-12-11 — OsintLibrary: UnicornsMap $UM Radar suggested for review
 
 Submitted UnicornsMap $UM Radar to [OsintLibrary](https://osintlibrary.com/suggest) in a paced step on 2026-12-11 (11:28 MSK), through the public "Suggest a Tool" form with no account. The tool name, URL (https://unicornsmap.com) and the submission-kit long description were entered; the optional email was left blank and the hidden spam-trap field was left empty. The form also showed a simple math check and a Cloudflare Turnstile check, which completed on its own. The page confirmed: "Thank you! Your suggestion has been submitted for review." There is no public listing URL yet. No badge, payment, account or newsletter was involved. ArcticTradeLanes $ATL was not submitted in this step and is planned for a later paced step. OsintLibrary moves from `candidate` to `in review`.
