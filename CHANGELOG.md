@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-11 — base.eco: UnicornsMap $UM Radar submitted for review
+
+Submitted UnicornsMap $UM Radar to [base.eco](https://base.eco/list), an independent Base ecosystem directory, in a paced step on 2026-12-11 (17:32 MSK). The public "Get listed" Project form was used with no account and no wallet connection. The entries were the project name, https://unicornsmap.com, the public $UM token contract on Base, the X handle @alexdolbun, the category AI, and a short description from the submission kit. No captcha, badge, payment or newsletter was involved. The page confirmed: "Got it - thanks. We review submissions and add the ones that fit." There is no public listing URL yet. ArcticTradeLanes $ATL does not apply here because it is not a Base project. base.eco moves from `candidate` to `in review`.
+
 ## 2026-12-11 — shipalt: held for the owner's "alternative to" names and pricing choice
 
 Reviewed [shipalt](https://shipalt.com/submit) in a paced step on 2026-12-11 (15:27 MSK). Nothing was submitted. `/submit` still returns 200 with no redirect, and the [Terms](https://shipalt.com/terms) still say "Listing on shipalt is free." The [badge page](https://shipalt.com/badge) only invites makers to show the badge. The sitemap (494 product pages) lists neither project.
