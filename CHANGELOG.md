@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-11 — shipalt: held for the owner's "alternative to" names and pricing choice
+
+Reviewed [shipalt](https://shipalt.com/submit) in a paced step on 2026-12-11 (15:27 MSK). Nothing was submitted. `/submit` still returns 200 with no redirect, and the [Terms](https://shipalt.com/terms) still say "Listing on shipalt is free." The [badge page](https://shipalt.com/badge) only invites makers to show the badge. The sitemap (494 product pages) lists neither project.
+
+The form requires "Alternative to" (comma-separated product names), and the field note says "this decides which pages you appear on". No competitor names are on record for either project, so filling it would mean inventing them. The Pricing choice (Free, Freemium, Paid, Open source) defaults to Free, and neither project has a recorded pricing model. "Your email" is also required. The site's submit script notes that the step after submit can be "Stripe Checkout or status page", so a payment screen may appear; nothing would be paid without approval. shipalt moves from `candidate` to `pending-user`.
+
 ## 2026-12-11 — OsintLibrary: ArcticTradeLanes $ATL suggested for review
 
 Submitted ArcticTradeLanes $ATL to [OsintLibrary](https://osintlibrary.com/suggest) in a paced step on 2026-12-11 (13:27 MSK), through the same public "Suggest a Tool" form with no account. The tool name, URL (https://arctictradelanes.com) and the submission-kit long ATL description were entered; the optional email was left blank and the hidden spam-trap field was left empty. The simple math check was answered, and the Cloudflare Turnstile check first showed "Verification failed" and then passed on its own. The page confirmed: "Thank you! Your suggestion has been submitted for review." There is no public listing URL yet. No badge, payment, account or newsletter was involved. Both projects are now in review at OsintLibrary.
