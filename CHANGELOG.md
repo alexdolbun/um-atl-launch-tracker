@@ -2,6 +2,7 @@
 
 ## 2026-12-12
 
+- Agents.NET: UnicornsMap $UM Radar submitted through the free public form and approved instantly; live at https://agents.net/directory/2479 (category Research). No account, payment or badge; the optional $99/mo feature upsell was declined. Moved to listed.
 - Agents.NET: checked read-only for UnicornsMap $UM Radar. Free form with five required fields, no account, captcha or badge; listing links are dofollow. The description is recommended at 150-300 words, while the approved UM text is 82 words. UM is not listed. Nothing submitted.
 - Daily discovery: added 10 directories found on 2026-12-12, none of them duplicates by domain: LetsLaunch, mpp.best, Ask402 directory, Agents.NET, AI Agents Info, Official MCP Registry, Awesome MCP Servers (mcpservers.org), Brick Launch, Indie Clash and ShipRanked. Each homepage or submit page was checked read-only. Brick Launch is badge-required. mpp.best, Ask402 directory, Official MCP Registry and Awesome MCP Servers are candidates (x402 challenge rule, or MCP publishing by CLI with GitHub sign-in). The other five are not started. Nothing submitted, no accounts created.
 - OpenHunts: email sign-up needs an invitation code (Turnstile passed); no account created; moved to pending-user.
