@@ -2,6 +2,7 @@
 
 ## 2026-12-12
 
+- cyql.io: UnicornsMap $UM Radar passed review and is live in Community submissions at https://cyql.io/community/unicornsmap-um-radar, marked Unverified. The listing page is hidden from search engines and its website links are nofollow. The $4.99 Pro verification was not bought. Moved from in review to listed.
 - Awesome MCP Servers (mcpservers.org): UM submitted on the free plan (category Search, remote MCP endpoint); in review, up to 2 weeks. ATL not submitted.
 - Awesome MCP Servers (mcpservers.org): read-only pre-check for UM. Free plan, no account, badge or newsletter; review within 2 weeks. Neither project listed. Nothing submitted.
 - AI Agents Info: UnicornsMap $UM Radar submitted through the free public form and listed instantly at https://www.aiagentsinfo.com/directory/unicornsmap-um-radar (category Research, pricing Freemium). No account, payment or newsletter; the badge was offered and not added. Moved to listed.
