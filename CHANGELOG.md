@@ -2,6 +2,7 @@
 
 ## 2026-12-12
 
+- Awesome MCP Servers (mcpservers.org): read-only pre-check for UM. Free plan, no account, badge or newsletter; review within 2 weeks. Neither project listed. Nothing submitted.
 - AI Agents Info: UnicornsMap $UM Radar submitted through the free public form and listed instantly at https://www.aiagentsinfo.com/directory/unicornsmap-um-radar (category Research, pricing Freemium). No account, payment or newsletter; the badge was offered and not added. Moved to listed.
 - AI Agents Info: checked read-only for UnicornsMap $UM Radar. Free form, no account, badge or newsletter. Required fields are name, URL, tagline, description, category, pricing model, email and an accuracy confirmation, plus an ALTCHA human check. Neither project is listed. The UM price list says the dossier prose, GIS pin and sources are public and the machine pack is payable, so Freemium fits the required pricing model. Nothing submitted.
 - Agents.NET: UnicornsMap $UM Radar submitted through the free public form and approved instantly; live at https://agents.net/directory/2479 (category Research). No account, payment or badge; the optional $99/mo feature upsell was declined. Moved to listed.
