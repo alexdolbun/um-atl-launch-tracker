@@ -2,6 +2,7 @@
 
 ## 2026-12-12
 
+- The Hack Stack: free account created. No product added yet; the add-product form is next.
 - MaritimeNews.ai: checked for ArcticTradeLanes $ATL. Held as paid-only, because the site says directory listing is an annual paid publication and the form needs a country not on record. Nothing submitted.
 
 ## 2026-12-11 — cyql.io: UnicornsMap $UM Radar submitted and confirmed for review
