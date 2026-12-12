@@ -2,6 +2,7 @@
 
 ## 2026-12-12
 
+- The Hack Stack: add-product form reviewed for UnicornsMap $UM Radar and held. It needs a screenshot and a 250-500 word description. Nothing submitted.
 - The Hack Stack: free account created. No product added yet; the add-product form is next.
 - MaritimeNews.ai: checked for ArcticTradeLanes $ATL. Held as paid-only, because the site says directory listing is an annual paid publication and the form needs a country not on record. Nothing submitted.
 
