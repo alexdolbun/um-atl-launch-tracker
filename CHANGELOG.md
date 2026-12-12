@@ -2,6 +2,7 @@
 
 ## 2026-12-12
 
+- OpenHunts: checked read-only for UnicornsMap $UM Radar and ArcticTradeLanes $ATL. A free launch exists without a badge, but the free queue is about 60 weeks; the badge only schedules it sooner. Free launches get a dofollow backlink only if they finish top 3. Submitting needs an account. Neither project is listed. Set to candidate. Nothing submitted.
 - The Hack Stack: add-product form reviewed for UnicornsMap $UM Radar and held. It needs a screenshot and a 250-500 word description. Nothing submitted.
 - The Hack Stack: free account created. No product added yet; the add-product form is next.
 - MaritimeNews.ai: checked for ArcticTradeLanes $ATL. Held as paid-only, because the site says directory listing is an annual paid publication and the form needs a country not on record. Nothing submitted.

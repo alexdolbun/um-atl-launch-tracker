@@ -39,8 +39,8 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 | badge-required | 23 |
 | paid-only | 14 |
 | dead | 1 |
-| not started | 98 |
-| candidate | 20 |
+| not started | 97 |
+| candidate | 21 |
 | blocked-site | 4 |
 | skipped | 3 |
 | **Total** | **229** |
