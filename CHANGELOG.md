@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-13
+
+- Indie Clash: checked read-only. The free product listing needs Google or GitHub sign-in (no email option), so it waits on consent for that sign-in. Listing links to product sites are nofollow. Neither project is listed. Nothing submitted. Moved to pending-user.
+
 ## 2026-12-12
 
 - cyql.io: UnicornsMap $UM Radar passed review and is live in Community submissions at https://cyql.io/community/unicornsmap-um-radar, marked Unverified. The listing page is hidden from search engines and its website links are nofollow. The $4.99 Pro verification was not bought. Moved from in review to listed.
