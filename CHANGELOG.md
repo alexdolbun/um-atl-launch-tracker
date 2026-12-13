@@ -2,6 +2,7 @@
 
 ## 2026-12-13
 
+- Glama MCP Registry: submitted UnicornsMap $UM Radar as a hosted endpoint for review (23:30 MSK).
 - Glama MCP Registry: account created by email code; Add Server form reviewed (hosted endpoint tab fits UM; free, manual review). Queued for UM submission.
 - Glama MCP Registry pre-checked: UM not listed; adding a server needs an account (email sign-up available); no fee or badge seen.
 - MCP.so: checked read-only for UM. The live form offers only the $69 paid submission ("Pay and submit automatically"); no free review option is visible. UM is not listed. Nothing submitted or paid. Moved to paid-only.
