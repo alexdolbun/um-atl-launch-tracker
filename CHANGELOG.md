@@ -2,6 +2,7 @@
 
 ## 2026-12-13
 
+- Glama MCP Registry pre-checked: UM not listed; adding a server needs an account (email sign-up available); no fee or badge seen.
 - MCP.so: checked read-only for UM. The live form offers only the $69 paid submission ("Pay and submit automatically"); no free review option is visible. UM is not listed. Nothing submitted or paid. Moved to paid-only.
 - LibHunt: ArcticTradeLanes $ATL submitted through the free public form and approved automatically; live at https://www.libhunt.com/r/International-Arctic/Arctic-Trade-Lanes with followed links to arctictradelanes.com and the repo. No account, fee, badge or newsletter. UM not submitted (repo has no licence file). Moved to listed.
 - LibHunt: checked read-only. Free form with no account, captcha, badge or fee; fields are name, description, topics, website, docs, language, license and a self-hosted box, none marked required. Sampled project links are followed. Neither repo is listed. The ATL repo is Apache-2.0; the UM-Radar repo has no license file and calls itself proprietary, so ATL is the better fit. Nothing submitted. Moved to not started.
