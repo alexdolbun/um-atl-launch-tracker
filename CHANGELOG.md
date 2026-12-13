@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-14
+
+- Curlie: read-only pre-check; neither site listed, free suggest form found for a GIS category (UM) and Arctic Maps and Views (ATL).
+
 ## 2026-12-13
 
 - Glama MCP Registry: submitted UnicornsMap $UM Radar as a hosted endpoint for review (23:30 MSK).
