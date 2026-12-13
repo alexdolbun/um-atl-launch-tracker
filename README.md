@@ -37,10 +37,10 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 | in review | 29 |
 | pending-user | 35 |
 | badge-required | 26 |
-| paid-only | 14 |
+| paid-only | 15 |
 | dead | 1 |
 | not started | 98 |
-| candidate | 30 |
+| candidate | 29 |
 | blocked-site | 4 |
 | skipped | 3 |
 | **Total** | **249** |
