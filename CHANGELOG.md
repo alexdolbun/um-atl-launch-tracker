@@ -2,6 +2,7 @@
 
 ## 2026-12-13
 
+- ShipNLaunch: account created by email magic link and the signed-in submit form reviewed without typing anything. Step 1 asks for name, URL, tagline (120), description (30-2,000), a logo, 1-3 categories and a pricing model; screenshots are optional. Steps 2-3 (launch week and "Community upvotes") were not opened. Free links are nofollow without their badge. Nothing submitted, nothing bought. Stays candidate.
 - LetsLaunch: account created and email verified. The signed-in submit form shows the free launch now requires their badge on our site before a launch week can be booked; Premium ($9) and Premium+ ($29) skip it and were not bought. Next free week shown is Jun 28. Nothing submitted. Moved to badge-required.
 - LetsLaunch: checked read-only. Submitting needs an account; sign-up takes a name, email and password, or Google, with no captcha or newsletter box seen. This week's 20 free spots are taken, so a free launch would book next week. The free link stays nofollow until their badge is on our site. Neither project is listed. Nothing submitted, no account created. Stays not started.
 - Awesome MCP Servers (mcpservers.org): UnicornsMap $UM Radar was approved and is live at https://mcpservers.org/servers/unicornsmap-com (category Search). The listing page can be indexed by search engines, but its links to unicornsmap.com are nofollow. The sponsorship offer was not bought. Moved from in review to listed.
