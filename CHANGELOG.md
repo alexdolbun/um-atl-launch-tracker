@@ -2,6 +2,7 @@
 
 ## 2026-12-13
 
+- LibHunt: ArcticTradeLanes $ATL submitted through the free public form and approved automatically; live at https://www.libhunt.com/r/International-Arctic/Arctic-Trade-Lanes with followed links to arctictradelanes.com and the repo. No account, fee, badge or newsletter. UM not submitted (repo has no licence file). Moved to listed.
 - LibHunt: checked read-only. Free form with no account, captcha, badge or fee; fields are name, description, topics, website, docs, language, license and a self-hosted box, none marked required. Sampled project links are followed. Neither repo is listed. The ATL repo is Apache-2.0; the UM-Radar repo has no license file and calls itself proprietary, so ATL is the better fit. Nothing submitted. Moved to not started.
 - Euro-Maritime: checked read-only. The form requires city, country and contact position, which are not on record. Nothing submitted. Moved to pending-user.
 - ShipNLaunch: step 1 filled for UnicornsMap $UM Radar and the launch step read; nothing submitted. The free launch (earliest week Jul 5-12, 2027) needs their badge verified on our site and 3 community upvotes before it can be submitted; the $10 Starter launch skips both and was not bought. The draft is saved unsubmitted. Moved to badge-required.
