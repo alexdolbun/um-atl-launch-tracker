@@ -2,6 +2,7 @@
 
 ## 2026-12-13
 
+- LetsLaunch: account created and email verified. The signed-in submit form shows the free launch now requires their badge on our site before a launch week can be booked; Premium ($9) and Premium+ ($29) skip it and were not bought. Next free week shown is Jun 28. Nothing submitted. Moved to badge-required.
 - LetsLaunch: checked read-only. Submitting needs an account; sign-up takes a name, email and password, or Google, with no captcha or newsletter box seen. This week's 20 free spots are taken, so a free launch would book next week. The free link stays nofollow until their badge is on our site. Neither project is listed. Nothing submitted, no account created. Stays not started.
 - Awesome MCP Servers (mcpservers.org): UnicornsMap $UM Radar was approved and is live at https://mcpservers.org/servers/unicornsmap-com (category Search). The listing page can be indexed by search engines, but its links to unicornsmap.com are nofollow. The sponsorship offer was not bought. Moved from in review to listed.
 - Indie Clash: checked read-only. The free product listing needs Google or GitHub sign-in (no email option), so it waits on consent for that sign-in. Listing links to product sites are nofollow. Neither project is listed. Nothing submitted. Moved to pending-user.
