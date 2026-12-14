@@ -2,6 +2,7 @@
 
 ## 2026-12-14
 
+- AgentLocker: free account created and verified for UM; submit form reviewed (mandatory AI autofill, 200-word description minimum, no fee or badge). Nothing submitted yet.
 - Curlie: UnicornsMap suggested to Science/Social_Sciences/Geography/Geographic_Information_Systems (05:29 MSK); "Suggestion Received", editor review pending. Both sites now suggested once.
 - Curlie: suggested ArcticTradeLanes to Regional > Polar Regions > Arctic > Maps and Views; suggestion received, awaiting editor review.
 - Curlie: read-only pre-check; neither site listed, free suggest form found for a GIS category (UM) and Arctic Maps and Views (ATL).
