@@ -13,12 +13,12 @@ Regenerate this file with `python3 render_tracker.py`.
 | listed | 6 |
 | queued | 3 |
 | in review | 32 |
-| pending-user | 38 |
+| pending-user | 39 |
 | badge-required | 28 |
 | paid-only | 15 |
 | dead | 1 |
 | not started | 98 |
-| candidate | 32 |
+| candidate | 31 |
 | blocked-site | 4 |
 | skipped | 3 |
 | **Total** | **260** |
@@ -297,7 +297,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 250 | [Toolfound](https://toolfound.com) | Tool directory / launch board | Free (45 launches a day); priority launch $23.20, Plus $99/year. Never pay without approval. | not checked | no account; email verification, plus a meta tag or DNS TXT record if the email is not on the product domain | yes / yes | candidate |  |  | Added 2026-12-14 from daily directory discovery after a live-page check (submit page returned 200). Nothing submitted. LaunchVotes says the link is followed once the site is verified; not checked on a live listing. Forms only; the MCP submission route is not used. UM high, ATL medium. |
 | 251 | [Altern](https://altern.ai) | AI/agent directory | Free; curated, human review | not checked | yes (GitHub or Google sign-in) | yes / no | pending-user |  |  | Added 2026-12-14 from daily directory discovery after a live-page check (submit page returned 200). Nothing submitted. LaunchGrill measured a followed link; not checked here. Sign-in is only via GitHub or Google. UM high (agentic AI), ATL low. |
 | 252 | [awesome-web-geospatial](https://github.com/naranyala/awesome-web-geospatial) | GIS/maps | Free (pull request) | not checked | yes (GitHub) | yes / yes | pending-user |  |  | Added 2026-12-14 from daily directory discovery after a live-page check. Nothing submitted. Curated list of web geospatial libraries and tools; the Web-Based Map Tools section lists ready-to-use web apps. 0 stars, last push April 2026. No AI-contribution ban found. |
-| 253 | [Indie Hustles](https://indiehustles.com) | Startup directory | Free queue stated as 5 days to 10 weeks; $9 priority for review within 48 hours. Never pay without approval. | not checked | yes (email magic link) | yes / yes | candidate |  |  | Added 2026-12-14 from daily directory discovery after a live-page check (submit page returned 200). Nothing submitted. LaunchGrill measured a followed link with no link back required; not checked here. UM medium, ATL low-medium. |
+| 253 | [Indie Hustles](https://indiehustles.com) | Startup directory | Free queue stated as 5 days to 10 weeks; $9 priority for review within 48 hours. Never pay without approval. | yes (stated on submit page) | yes (email magic link, created) | yes / yes | pending-user |  |  | Added 2026-12-14 from daily directory discovery. Account signed in on 2026-12-14; submit form reviewed, nothing submitted. Form requires naming up to 6 products it replaces, a category (no GIS option), and submitter name; no image upload; publishes 10 products a day. |
 | 254 | [ShipYard HQ](https://shipyardhq.dev) | Launch directory | Free listing; featured $9.99. Never pay without approval. | not checked | yes (sign-in) | yes / yes | candidate |  |  | Added 2026-12-14 from daily directory discovery after a live-page check (site returned 200). Nothing submitted. LaunchGrill says the Visit button was a direct followed link on 13 Dec; not checked here. UM medium, ATL low-medium. |
 | 255 | [Submit Your Startup](https://submityourstartup.now) | Startup directory | Free, 50 spots a week, oldest first; $9 optional and only changes timing. Never pay without approval. | not checked | not confirmed | yes / yes | candidate |  |  | Added 2026-12-14 from daily directory discovery after a live-page check (site returned 200). Nothing submitted. Its own page states no badge rule. UM medium, ATL low-medium. |
 | 256 | [JustHunt](https://justhunt.co) | Launch directory | Free launch, 50 slots a week; paid boosts $19-39. Never pay without approval. | claimed dofollow, DR 28+ (own page) | not confirmed | yes / yes | candidate |  |  | Added 2026-12-14 from daily directory discovery after a live-page check (site returned 200). Nothing submitted. UM medium, ATL low. |
