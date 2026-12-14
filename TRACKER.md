@@ -6,22 +6,22 @@ Full ranked list of startup launch and backlink directories for
 Source of truth for the table is [`data/directories.csv`](data/directories.csv).
 Regenerate this file with `python3 render_tracker.py`.
 
-**249 directories** in the current ranked list.
+**260 directories** in the current ranked list.
 
 | Status | Count |
 | --- | ---: |
 | listed | 6 |
 | queued | 3 |
 | in review | 31 |
-| pending-user | 35 |
-| badge-required | 26 |
+| pending-user | 38 |
+| badge-required | 28 |
 | paid-only | 15 |
 | dead | 1 |
 | not started | 98 |
-| candidate | 27 |
+| candidate | 33 |
 | blocked-site | 4 |
 | skipped | 3 |
-| **Total** | **249** |
+| **Total** | **260** |
 
 ## Legend
 
@@ -294,3 +294,14 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 247 | [GeoAtlas MEA](https://risegeouae.ae) | Middle East & Africa geospatial/GIS directory | Free | not checked | none required, judging from the page | yes / yes | candidate |  |  | Added 2026-12-13 from daily directory discovery after a live-page check (submit page returned 200). Nothing submitted. Looks related to GeoAtlas (geoatlas.net), already in the tracker and on hold for a country. Company location may be asked; no country is on record. UM medium, ATL low-medium. |
 | 248 | [Euro-Maritime](https://www.euro-maritime.com) | Maritime and shipping directory | Free form | not checked | no | no / yes | pending-user |  |  | Added 2026-12-13 from daily directory discovery after a live-page check (submit page returned 200). Nothing submitted. ATL high, UM low. Categories include Marine Informations and Maritime Services. Fields: company, contact, email, URL, category, descriptions, logo. May ask for contact facts; use only recorded facts. Check 2026-12-13 13:35 MSK (read-only): the form requires COMPANY NAME, CITY, COUNTRY, CONTACT PERSON, POSITION, EMAIL, WEBSITE / URL, CATEGORY, SUBCATEGORY / CATEGORIES and SHORT DESCRPTION; ACTIVITY, FULL DESCRIPTION and LOGO are optional. CITY, COUNTRY and POSITION are not on record, so it waits on the user for those. Cookie banner has Ok/Decline. |
 | 249 | [ShippingSail](https://www.shippingsail.com) | Shipping business directory | Free; checked by hand | not checked | no (form) | no / yes | candidate |  |  | Added 2026-12-13 from daily directory discovery after a live-page check (submit page returned 200). Nothing submitted. ATL medium-low (aimed at shipping companies), UM low. |
+| 250 | [Toolfound](https://toolfound.com) | Tool directory / launch board | Free (45 launches a day); priority launch $23.20, Plus $99/year. Never pay without approval. | not checked | no account; email verification, plus a meta tag or DNS TXT record if the email is not on the product domain | yes / yes | candidate |  |  | Added 2026-12-14 from daily directory discovery after a live-page check (submit page returned 200). Nothing submitted. LaunchVotes says the link is followed once the site is verified; not checked on a live listing. Forms only; the MCP submission route is not used. UM high, ATL medium. |
+| 251 | [Altern](https://altern.ai) | AI/agent directory | Free; curated, human review | not checked | yes (GitHub or Google sign-in) | yes / no | pending-user |  |  | Added 2026-12-14 from daily directory discovery after a live-page check (submit page returned 200). Nothing submitted. LaunchGrill measured a followed link; not checked here. Sign-in is only via GitHub or Google. UM high (agentic AI), ATL low. |
+| 252 | [awesome-web-geospatial](https://github.com/naranyala/awesome-web-geospatial) | GIS/maps | Free (pull request) | not checked | yes (GitHub) | yes / yes | pending-user |  |  | Added 2026-12-14 from daily directory discovery after a live-page check. Nothing submitted. Curated list of web geospatial libraries and tools; the Web-Based Map Tools section lists ready-to-use web apps. 0 stars, last push April 2026. No AI-contribution ban found. |
+| 253 | [Indie Hustles](https://indiehustles.com) | Startup directory | Free queue stated as 5 days to 10 weeks; $9 priority for review within 48 hours. Never pay without approval. | not checked | yes (email magic link) | yes / yes | candidate |  |  | Added 2026-12-14 from daily directory discovery after a live-page check (submit page returned 200). Nothing submitted. LaunchGrill measured a followed link with no link back required; not checked here. UM medium, ATL low-medium. |
+| 254 | [ShipYard HQ](https://shipyardhq.dev) | Launch directory | Free listing; featured $9.99. Never pay without approval. | not checked | yes (sign-in) | yes / yes | candidate |  |  | Added 2026-12-14 from daily directory discovery after a live-page check (site returned 200). Nothing submitted. LaunchGrill says the Visit button was a direct followed link on 13 Dec; not checked here. UM medium, ATL low-medium. |
+| 255 | [Submit Your Startup](https://submityourstartup.now) | Startup directory | Free, 50 spots a week, oldest first; $9 optional and only changes timing. Never pay without approval. | not checked | not confirmed | yes / yes | candidate |  |  | Added 2026-12-14 from daily directory discovery after a live-page check (site returned 200). Nothing submitted. Its own page states no badge rule. UM medium, ATL low-medium. |
+| 256 | [JustHunt](https://justhunt.co) | Launch directory | Free launch, 50 slots a week; paid boosts $19-39. Never pay without approval. | claimed dofollow, DR 28+ (own page) | not confirmed | yes / yes | candidate |  |  | Added 2026-12-14 from daily directory discovery after a live-page check (site returned 200). Nothing submitted. UM medium, ATL low. |
+| 257 | [Tool Journey](https://tooljourney.com) | Tool directory | Free submission, reviewed before listing | not checked | yes (Google or email, per LaunchWren) | yes / yes | candidate |  |  | Added 2026-12-14 from daily directory discovery after a live-page check (site returned 200). Nothing submitted. LaunchWren says the link is dofollow with no badge; not checked here. UM medium, ATL low. |
+| 258 | [SemiLaunch](https://semilaunch.com) | Launch directory | First launch free but gated by their badge on the site or an X post, plus a follow of @semilaunch; Pro launch $15 with no gate. Never pay without approval. | not checked | yes (Google, per LaunchVotes) | yes / yes | badge-required |  |  | Added 2026-12-14 from daily directory discovery after a live-page check (site returned 200). Nothing submitted. LaunchVotes says the link is followed. No badge promised. UM medium, ATL low. |
+| 259 | [Go Publicly](https://go-publicly.com) | Startup directory | Free tier is badge-gated: dofollow only while their badge is on the site, free queue several weeks; $19 for a guaranteed dofollow link. Never pay without approval. | not checked | yes (Google, per LaunchWren) | yes / yes | badge-required |  |  | Added 2026-12-14 from daily directory discovery after a live-page check (site returned 200). Nothing submitted. No badge promised. UM medium, ATL low. |
+| 260 | [Docker MCP Registry](https://github.com/docker/mcp-registry) | MCP server registry | Free (pull request); accepts remote hosted HTTP servers | not checked | yes (GitHub) | yes / no | pending-user |  |  | Added 2026-12-14 from daily directory discovery. Nothing submitted. UM has a public remote MCP endpoint. Contributing is by fork and pull request. UM only; ATL has no MCP endpoint. |
