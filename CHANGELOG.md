@@ -2,6 +2,7 @@
 
 ## 2026-12-14
 
+- AgentLocker: UM form filled and submitted once, rejected because a screenshot upload is required; retry next paced run with a screenshot.
 - AgentLocker: free account created and verified for UM; submit form reviewed (mandatory AI autofill, 200-word description minimum, no fee or badge). Nothing submitted yet.
 - Curlie: UnicornsMap suggested to Science/Social_Sciences/Geography/Geographic_Information_Systems (05:29 MSK); "Suggestion Received", editor review pending. Both sites now suggested once.
 - Curlie: suggested ArcticTradeLanes to Regional > Polar Regions > Arctic > Maps and Views; suggestion received, awaiting editor review.
