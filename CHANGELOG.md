@@ -2,6 +2,7 @@
 
 ## 2026-12-14
 
+- Submit Your Startup: signed in and reviewed the submit form. Nothing submitted; moved to badge-required (free queue goes out once the badge is on your site; all links nofollow).
 - Indie Hustles: signed in and reviewed the submit form (do-follow stated, free). Nothing submitted; moved to pending-user because the form needs the products UM/ATL replace and auto-subscribes submitters to a newsletter.
 - AgentLocker: UnicornsMap $UM Radar submitted with logo and screenshot (11:32 MSK); in the review queue, listing pending.
 - Daily discovery: added 11 new directories (Toolfound, Altern, awesome-web-geospatial, Indie Hustles, ShipYard HQ, Submit Your Startup, JustHunt, Tool Journey, SemiLaunch, Go Publicly, Docker MCP Registry). Nothing submitted. Altern, awesome-web-geospatial and Docker MCP Registry need a GitHub/Google sign-in or a pull request, so they wait for consent; SemiLaunch and Go Publicly are badge-gated.
