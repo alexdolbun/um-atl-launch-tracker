@@ -13,12 +13,12 @@ Regenerate this file with `python3 render_tracker.py`.
 | listed | 7 |
 | queued | 3 |
 | in review | 32 |
-| pending-user | 39 |
+| pending-user | 40 |
 | badge-required | 29 |
 | paid-only | 15 |
 | dead | 1 |
 | not started | 98 |
-| candidate | 29 |
+| candidate | 28 |
 | blocked-site | 4 |
 | skipped | 3 |
 | **Total** | **260** |
@@ -300,7 +300,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 253 | [Indie Hustles](https://indiehustles.com) | Startup directory | Free queue stated as 5 days to 10 weeks; $9 priority for review within 48 hours. Never pay without approval. | yes (stated on submit page) | yes (email magic link, created) | yes / yes | pending-user |  |  | Added 2026-12-14 from daily directory discovery. Account signed in on 2026-12-14; submit form reviewed, nothing submitted. Form requires naming up to 6 products it replaces, a category (no GIS option), and submitter name; no image upload; publishes 10 products a day. |
 | 254 | [ShipYard HQ](https://shipyardhq.dev) | Launch directory | Free Starter listing; Featured $99 (14 days); Pro $199 (30 days). Never pay without approval. | likely nofollow on free (do-follow is a Featured perk) | yes (email + password, created) | yes / yes | listed | 2026-12-14 | 2026-12-14 | UM live (free Starter plan): https://shipyardhq.dev/products/unicornsmap-dollarum-radar. ATL live (free plan): https://shipyardhq.dev/products/arctictradelanes-dollaratl. No badge placed. |
 | 255 | [Submit Your Startup](https://submityourstartup.now) | Startup directory | Free weekly queue (50 spots a week); $9 launch now; $29 featured week. Never pay without approval. | no (nofollow for all listings, stated on pricing page) | yes (email magic link, created) | yes / yes | badge-required |  |  | Added 2026-12-14 from daily directory discovery. Account signed in on 2026-12-14; submit form reviewed, nothing submitted. Submit page says the free queue goes out once the badge is on your site (pricing page calls the badge optional). All listing links are nofollow. Next free week shown: 15-21 Feb 2027. |
-| 256 | [JustHunt](https://justhunt.co) | Launch directory | Free launch, 50 slots a week; paid boosts $19-39. Never pay without approval. | claimed dofollow, DR 28+ (own page) | not confirmed | yes / yes | candidate |  |  | Added 2026-12-14 from daily directory discovery after a live-page check (site returned 200). Nothing submitted. UM medium, ATL low. |
+| 256 | [JustHunt](https://justhunt.co) | Launch directory | Free launch, 50 slots a week; paid boosts $19-39. Never pay without approval. | DR 45+ backlink claimed; link type not stated | yes (Google sign-in only) | yes / yes | pending-user |  |  | Reviewed 2026-12-14. Free 3-step launch wizard (URL, details, launch) with weekly launch cycles; account required before details. Nothing submitted. UM medium, ATL low. |
 | 257 | [Tool Journey](https://tooljourney.com) | Tool directory | Free submission, reviewed before listing | not checked | yes (Google or email, per LaunchWren) | yes / yes | candidate |  |  | Added 2026-12-14 from daily directory discovery after a live-page check (site returned 200). Nothing submitted. LaunchWren says the link is dofollow with no badge; not checked here. UM medium, ATL low. |
 | 258 | [SemiLaunch](https://semilaunch.com) | Launch directory | First launch free but gated by their badge on the site or an X post, plus a follow of @semilaunch; Pro launch $15 with no gate. Never pay without approval. | not checked | yes (Google, per LaunchVotes) | yes / yes | badge-required |  |  | Added 2026-12-14 from daily directory discovery after a live-page check (site returned 200). Nothing submitted. LaunchVotes says the link is followed. No badge promised. UM medium, ATL low. |
 | 259 | [Go Publicly](https://go-publicly.com) | Startup directory | Free tier is badge-gated: dofollow only while their badge is on the site, free queue several weeks; $19 for a guaranteed dofollow link. Never pay without approval. | not checked | yes (Google, per LaunchWren) | yes / yes | badge-required |  |  | Added 2026-12-14 from daily directory discovery after a live-page check (site returned 200). Nothing submitted. No badge promised. UM medium, ATL low. |

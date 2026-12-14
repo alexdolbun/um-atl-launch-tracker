@@ -35,12 +35,12 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 | listed | 7 |
 | queued | 3 |
 | in review | 32 |
-| pending-user | 39 |
+| pending-user | 40 |
 | badge-required | 29 |
 | paid-only | 15 |
 | dead | 1 |
 | not started | 98 |
-| candidate | 29 |
+| candidate | 28 |
 | blocked-site | 4 |
 | skipped | 3 |
 | **Total** | **260** |
