@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-15
+
+- Tool Journey: reviewed; submission needs a Google sign-in first. Waiting on the owner.
+
 ## 2026-12-14
 
 - JustHunt: reviewed; free launch needs a Google sign-in first. Waiting on the owner.
