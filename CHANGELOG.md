@@ -2,6 +2,7 @@
 
 ## 2026-12-14
 
+- AgentLocker: UnicornsMap $UM Radar submitted with logo and screenshot (11:32 MSK); in the review queue, listing pending.
 - Daily discovery: added 11 new directories (Toolfound, Altern, awesome-web-geospatial, Indie Hustles, ShipYard HQ, Submit Your Startup, JustHunt, Tool Journey, SemiLaunch, Go Publicly, Docker MCP Registry). Nothing submitted. Altern, awesome-web-geospatial and Docker MCP Registry need a GitHub/Google sign-in or a pull request, so they wait for consent; SemiLaunch and Go Publicly are badge-gated.
 - AgentLocker: UM form filled and submitted once, rejected because a screenshot upload is required; retry next paced run with a screenshot.
 - AgentLocker: free account created and verified for UM; submit form reviewed (mandatory AI autofill, 200-word description minimum, no fee or badge). Nothing submitted yet.
