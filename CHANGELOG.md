@@ -2,6 +2,7 @@
 
 ## 2026-12-14
 
+- ShipYard HQ: ArcticTradeLanes $ATL published on the free plan (https://shipyardhq.dev/products/arctictradelanes-dollaratl).
 - ShipYard HQ: UnicornsMap $UM Radar published on the free plan (https://shipyardhq.dev/products/unicornsmap-dollarum-radar).
 - ShipYard HQ: account created (vault-generated password, email code verified) and the 5-step submit form reviewed. Nothing submitted; the form has a DNS TXT domain-verification step.
 - Submit Your Startup: signed in and reviewed the submit form. Nothing submitted; moved to badge-required (free queue goes out once the badge is on your site; all links nofollow).
