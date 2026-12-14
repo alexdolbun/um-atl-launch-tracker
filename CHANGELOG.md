@@ -2,6 +2,7 @@
 
 ## 2026-12-14
 
+- Curlie: UnicornsMap suggested to Science/Social_Sciences/Geography/Geographic_Information_Systems (05:29 MSK); "Suggestion Received", editor review pending. Both sites now suggested once.
 - Curlie: suggested ArcticTradeLanes to Regional > Polar Regions > Arctic > Maps and Views; suggestion received, awaiting editor review.
 - Curlie: read-only pre-check; neither site listed, free suggest form found for a GIS category (UM) and Arctic Maps and Views (ATL).
 
