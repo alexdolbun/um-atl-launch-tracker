@@ -2,6 +2,7 @@
 
 ## 2026-12-14
 
+- Curlie: suggested ArcticTradeLanes to Regional > Polar Regions > Arctic > Maps and Views; suggestion received, awaiting editor review.
 - Curlie: read-only pre-check; neither site listed, free suggest form found for a GIS category (UM) and Arctic Maps and Views (ATL).
 
 ## 2026-12-13
