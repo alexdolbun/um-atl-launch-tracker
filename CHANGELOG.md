@@ -2,6 +2,7 @@
 
 ## 2026-12-15
 
+- Product Watch: account created with an emailed login code; a required profile pop-up (how you heard about the site, and a headline) appears before submitting. Nothing submitted.
 - Product Watch: reviewed read-only; free listing launches after a 60-day queue without a badge, the badge only skips the queue, and the backlink is followed. Submitting needs an account (email login code). Nothing submitted, no account created.
 - VibeRank: ArcticTradeLanes $ATL listed free (https://viberank.dev/apps/ArcticTradeLanes%20%24ATL); Visit Website link followed, no sponsorship, no badge.
 - VibeRank: UnicornsMap $UM Radar listed free (https://viberank.dev/apps/UnicornsMap%20%24UM%20Radar); Visit Website link followed, no sponsorship, no badge.
