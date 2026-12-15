@@ -2,6 +2,8 @@
 
 ## 2026-12-15
 
+- LotsDirectory: UnicornsMap $UM Radar listed on the Free option (https://lots.directory/products/unicornsmap-um-radar); website link nofollow, no badge, no Pro.
+- AgentLocker: UnicornsMap $UM Radar approved and live (https://agentlocker.ai/agent/unicornsmap-um-radar).
 - LotsDirectory: rechecked; free listing still available, new accounts sign up by email code. A $9 Pro option now exists (not bought). Nothing submitted.
 - Foundr.ai: UnicornsMap $UM Radar submitted as a free listing (few weeks processing).
 - Tool Journey: reviewed; submission needs a Google sign-in first. Waiting on the owner.
