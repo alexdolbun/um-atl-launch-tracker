@@ -2,6 +2,7 @@
 
 ## 2026-12-15
 
+- Foundr.ai: UnicornsMap $UM Radar submitted as a free listing (few weeks processing).
 - Tool Journey: reviewed; submission needs a Google sign-in first. Waiting on the owner.
 
 ## 2026-12-14
