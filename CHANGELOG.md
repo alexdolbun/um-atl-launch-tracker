@@ -2,6 +2,7 @@
 
 ## 2026-12-15
 
+- VibeRank: ArcticTradeLanes $ATL listed free (https://viberank.dev/apps/ArcticTradeLanes%20%24ATL); Visit Website link followed, no sponsorship, no badge.
 - VibeRank: UnicornsMap $UM Radar listed free (https://viberank.dev/apps/UnicornsMap%20%24UM%20Radar); Visit Website link followed, no sponsorship, no badge.
 - VibeRank: reviewed read-only; free and listed right away, but the submit form needs an account first (email + password, Google or GitHub). Nothing submitted, no account created.
 - Daily discovery: added 10 new directories, none dead or duplicates: Product Watch, VibeRank, AlterBase, Productivity Directory, Startup Alternatives, kis.tools, aiagents.org, B2B Agents, CtrlAlt.CC and The Captain's Table. AlterBase is badge-required because its free listing needs their badge. CtrlAlt.CC says new product launches are paused. Product Watch /submit and CtrlAlt.CC /submit returned 404; VibeRank has no separate submit page. Nothing submitted, no accounts created.
