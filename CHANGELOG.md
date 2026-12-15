@@ -2,6 +2,7 @@
 
 ## 2026-12-15
 
+- LotsDirectory: rechecked; free listing still available, new accounts sign up by email code. A $9 Pro option now exists (not bought). Nothing submitted.
 - Foundr.ai: UnicornsMap $UM Radar submitted as a free listing (few weeks processing).
 - Tool Journey: reviewed; submission needs a Google sign-in first. Waiting on the owner.
 
