@@ -32,7 +32,7 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 
 | Status | Count |
 | --- | ---: |
-| listed | 9 |
+| listed | 10 |
 | queued | 3 |
 | in review | 32 |
 | pending-user | 41 |
@@ -40,7 +40,7 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 | paid-only | 15 |
 | dead | 1 |
 | not started | 97 |
-| candidate | 35 |
+| candidate | 34 |
 | blocked-site | 4 |
 | skipped | 3 |
 | **Total** | **270** |
