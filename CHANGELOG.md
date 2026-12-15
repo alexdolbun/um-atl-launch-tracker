@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-16
+
+- aiagents.org: reviewed read-only; free web form with no account, editorial review, and the sample listing's website link is followed. Optional $20 verified add-on. Neither project listed. Nothing submitted.
+
 ## 2026-12-15
 
 - Product Watch: ArcticTradeLanes $ATL submitted on the free option and scheduled to publish on 2027-02-13 (https://productwatch.io/products/arctictradelanes-atl); website link followed, no badge, no Priority Pass.
