@@ -2,6 +2,7 @@
 
 ## 2026-12-15
 
+- LotsDirectory: ArcticTradeLanes $ATL listed on the Free option (https://lots.directory/products/arctictradelanes-atl); website link nofollow, no badge, no Pro.
 - LotsDirectory: UnicornsMap $UM Radar listed on the Free option (https://lots.directory/products/unicornsmap-um-radar); website link nofollow, no badge, no Pro.
 - AgentLocker: UnicornsMap $UM Radar approved and live (https://agentlocker.ai/agent/unicornsmap-um-radar).
 - LotsDirectory: rechecked; free listing still available, new accounts sign up by email code. A $9 Pro option now exists (not bought). Nothing submitted.
