@@ -2,6 +2,7 @@
 
 ## 2026-12-15
 
+- Product Watch: ArcticTradeLanes $ATL submitted on the free option and scheduled to publish on 2027-02-13 (https://productwatch.io/products/arctictradelanes-atl); website link followed, no badge, no Priority Pass.
 - Product Watch: UnicornsMap $UM Radar submitted on the free option and scheduled to publish on 2027-02-15 (https://productwatch.io/products/unicornsmap-um-radar); website link followed, no badge, no Priority Pass.
 - Product Watch: account created with an emailed login code; a required profile pop-up (how you heard about the site, and a headline) appears before submitting. Nothing submitted.
 - Product Watch: reviewed read-only; free listing launches after a 60-day queue without a badge, the badge only skips the queue, and the backlink is followed. Submitting needs an account (email login code). Nothing submitted, no account created.
