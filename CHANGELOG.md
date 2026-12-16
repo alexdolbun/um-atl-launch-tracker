@@ -2,6 +2,7 @@
 
 ## 2026-12-16
 
+- kis.tools: ArcticTradeLanes submitted on the free form. The site says it will review within 3 business days and email only if approved. No fee, no badge.
 - kis.tools: UnicornsMap submitted on the free form. The site says it will review within 3 business days and email only if approved. No fee, no badge. ArcticTradeLanes not submitted.
 - AI Tool Seekers: UnicornsMap $UM Radar submitted on the free form and is pending review. Marketing emails unticked. Fast Track not bought. No badge. ArcticTradeLanes not submitted.
 - AI Tool Seekers: reviewed read-only; free form with human review, logo and at least one screenshot required, and a password to create an account. Optional Fast Track $19. Sample listing link is followed. Neither project listed. Nothing submitted.
