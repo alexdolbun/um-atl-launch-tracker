@@ -2,6 +2,7 @@
 
 ## 2026-12-16
 
+- AI Tool Seekers: UnicornsMap $UM Radar submitted on the free form and is pending review. Marketing emails unticked. Fast Track not bought. No badge. ArcticTradeLanes not submitted.
 - AI Tool Seekers: reviewed read-only; free form with human review, logo and at least one screenshot required, and a password to create an account. Optional Fast Track $19. Sample listing link is followed. Neither project listed. Nothing submitted.
 - Daily discovery: added 12 directories after a live-page check: AI Tool Seekers, directree, GreatestStartups, ProductPerch, DeepLaunch, Uno Directory, Ftify, DodoDirectory, SubmitMySaaS, Freight Agent Index, Freight AI Stack and OSINT Radar. DeepLaunch, Uno Directory and DodoDirectory are badge-required. OSINT Radar says submissions are paused. Nothing submitted.
 - kis.tools: reviewed read-only; free public form asks for the tool URL and an email, no account, no badge. Sample listing link is followed. Neither project listed. Nothing submitted.
