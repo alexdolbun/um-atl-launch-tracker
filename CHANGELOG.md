@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-17
+
+- directree: reviewed read-only. Free listing ($0, up to 35-day review queue); account required (email and password, or Google). Badge is optional (unlocks dofollow). Sign-up has two marketing/survey email checkboxes checked by default. Neither project listed. Nothing submitted.
+
 ## 2026-12-16
 
 - GreatestStartups: UnicornsMap $UM Radar submitted on the free $0 launch and scheduled for 2026-12-18 UTC (https://greateststartups.com/products/unicornsmap-um-radar). Website link is nofollow; no badge, no Premium $19. Free launch required visiting and upvoting 3 other launches. ArcticTradeLanes not submitted.
