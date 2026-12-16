@@ -2,6 +2,7 @@
 
 ## 2026-12-16
 
+- GreatestStartups: UnicornsMap $UM Radar submitted on the free $0 launch and scheduled for 2026-12-18 UTC (https://greateststartups.com/products/unicornsmap-um-radar). Website link is nofollow; no badge, no Premium $19. Free launch required visiting and upvoting 3 other launches. ArcticTradeLanes not submitted.
 - GreatestStartups: account created with email and password, email verified, and /submit form reviewed read-only. Next open free launch date is 2026-12-18; country is optional (Prefer not to say) and no newsletter checkbox on the form. Nothing submitted yet.
 - GreatestStartups: reviewed read-only. Free launch, account required (email and password, or Google). Badge is optional. Sample listing website link is nofollow until ownership is verified. Neither project listed. Nothing submitted.
 - kis.tools: ArcticTradeLanes submitted on the free form. The site says it will review within 3 business days and email only if approved. No fee, no badge.
