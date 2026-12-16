@@ -2,6 +2,7 @@
 
 ## 2026-12-16
 
+- GreatestStartups: reviewed read-only. Free launch, account required (email and password, or Google). Badge is optional. Sample listing website link is nofollow until ownership is verified. Neither project listed. Nothing submitted.
 - kis.tools: ArcticTradeLanes submitted on the free form. The site says it will review within 3 business days and email only if approved. No fee, no badge.
 - kis.tools: UnicornsMap submitted on the free form. The site says it will review within 3 business days and email only if approved. No fee, no badge. ArcticTradeLanes not submitted.
 - AI Tool Seekers: UnicornsMap $UM Radar submitted on the free form and is pending review. Marketing emails unticked. Fast Track not bought. No badge. ArcticTradeLanes not submitted.
