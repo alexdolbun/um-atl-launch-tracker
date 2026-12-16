@@ -2,6 +2,7 @@
 
 ## 2026-12-16
 
+- Daily discovery: added 12 directories after a live-page check: AI Tool Seekers, directree, GreatestStartups, ProductPerch, DeepLaunch, Uno Directory, Ftify, DodoDirectory, SubmitMySaaS, Freight Agent Index, Freight AI Stack and OSINT Radar. DeepLaunch, Uno Directory and DodoDirectory are badge-required. OSINT Radar says submissions are paused. Nothing submitted.
 - kis.tools: reviewed read-only; free public form asks for the tool URL and an email, no account, no badge. Sample listing link is followed. Neither project listed. Nothing submitted.
 - The Captain's Table: reviewed read-only. No public listing form; the only route is a contact enquiry that asks for a phone number and location, so it waits for the owner. Neither project listed. Nothing submitted.
 - StarredProducts: reviewed after signing in with an emailed magic link. Free Launch is locked behind a maker checklist (visit 5 launches, cast 5 stars, finish the maker profile), so it waits for the owner. Nothing submitted.
