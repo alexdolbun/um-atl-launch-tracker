@@ -2,6 +2,7 @@
 
 ## 2026-12-16
 
+- StarredProducts: reviewed after signing in with an emailed magic link. Free Launch is locked behind a maker checklist (visit 5 launches, cast 5 stars, finish the maker profile), so it waits for the owner. Nothing submitted.
 - aiagents.org: UnicornsMap $UM Radar submitted on the free form and queued for editorial review; no payment, no badge, newsletter left unchecked.
 - aiagents.org: reviewed read-only; free web form with no account, editorial review, and the sample listing's website link is followed. Optional $20 verified add-on. Neither project listed. Nothing submitted.
 
