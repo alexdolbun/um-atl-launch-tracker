@@ -12,13 +12,13 @@ Regenerate this file with `python3 render_tracker.py`.
 | --- | ---: |
 | listed | 11 |
 | queued | 5 |
-| in review | 37 |
+| in review | 38 |
 | pending-user | 45 |
 | badge-required | 33 |
 | paid-only | 15 |
 | dead | 1 |
 | not started | 101 |
-| candidate | 36 |
+| candidate | 35 |
 | blocked-site | 5 |
 | skipped | 3 |
 | **Total** | **292** |
@@ -332,7 +332,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 285 | [PromoteIndex](https://promoteindex.com) | Project directory aimed at AI agents | Free; no badge needed for the first 5 URLs per site. | nofollow at first; Website link becomes followable at 3 votes with an owner email, otherwise 5 | no login | yes / yes | pending-user |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. Homepage returned 200. "List a project" form; the site also offers REST and MCP routes. UM high, ATL medium. 2026-12-17 about 15:30 MSK (paced): reviewed the visible submit form for UM. No account, no captcha, no payment; first 5 listings per website need no badge. Required "Built with" field (AI tools or Human-made) needs the owner's answer, so nothing was submitted. |
 | 286 | [IndieNeed](https://www.indieneed.com) | Launch directory | Free; paid options $15-120 one-time. Never pay without approval. | nofollow (stated on the page) | unknown | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. /submit returned 200. Human review; the submitter picks the launch date. Account flow not confirmed. UM medium, ATL low-medium. |
 | 287 | [HereIsMySaaS](https://hereismysaas.com) | SaaS directory | Free; featured slot with dofollow is paid. Never pay without approval. | free links nofollow | yes (sign in) | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. Homepage returned 200. UM medium, ATL low. |
-| 288 | [BuildVoyage](https://buildvoyage.com) | Indie SaaS and tech-stack directory | Free | not measured | no account (email confirmation link); captcha | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. /submit returned 200. Automatic review; listings are eligible for the monthly vote. UM medium, ATL medium. |
+| 288 | [BuildVoyage](https://buildvoyage.com) | Indie SaaS and tech-stack directory | Free | not measured | no account (email confirmation link); captcha | yes / yes | in review | 2026-12-17 |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. /submit returned 200. Automatic review; listings are eligible for the monthly vote. UM medium, ATL medium. 2026-12-17 about 19:33 MSK (paced): submitted UM through the visible /submit form, free, no account; confirmed by email link. Category Crypto & Web3, Freemium, tech stack Cloudflare and Protomaps, logo and one screenshot added. Weekly roundup box left unticked. In review (automatic checks plus human review); public page not live yet. ATL not submitted. |
 | 289 | [Next Big Product](https://nextbigproduct.com) | Product directory (has a Web3 category) | Free launch on the next open date; paid from $19. Never pay without approval. | not stated | yes (sign in) | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. /submit redirects (301) to /list-fast, which returned 200. The page offers an "Express 48h launch + free backlink" for a finished listing, which is paid. UM medium, ATL medium. |
 | 290 | [Velkovix](https://velkovix.com) | Web3 project directory (CN/EN) | Free | not measured; indexable project page | no account; contact email required | yes / yes | in review | 2026-12-17 |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. /submit returned 200. Lists 12,000+ projects. UM high, ATL low. 2026-12-17 about 17:35 MSK (paced): submitted UM through the visible /submit form, free. No captcha, payment, wallet or badge. Category AI Agents (no GIS or OSINT category), chain Base. In the manual review queue; listing URL and link rel known after approval. ATL not submitted. |
 | 291 | [SarnAI Agent Discovery Board](https://board.sarnai.dev) | AI agent/service directory | Free | n/a (API listing) | no account | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. Homepage returned 200. Registration is offered through MCP, REST or A2A, with no browser form seen. UM high, ATL low. |

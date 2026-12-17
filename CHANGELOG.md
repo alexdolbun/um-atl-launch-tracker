@@ -2,6 +2,8 @@
 
 ## 2026-12-17
 
+- BuildVoyage: UnicornsMap submitted (free) and confirmed, in review.
+
 - Velkovix: UnicornsMap submitted (free), in manual review.
 
 - PromoteIndex: UM form reviewed, waiting on the owner for the required "Built with" field. Nothing submitted.
