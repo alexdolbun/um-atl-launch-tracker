@@ -13,12 +13,12 @@ Regenerate this file with `python3 render_tracker.py`.
 | listed | 11 |
 | queued | 5 |
 | in review | 36 |
-| pending-user | 44 |
+| pending-user | 45 |
 | badge-required | 33 |
 | paid-only | 15 |
 | dead | 1 |
 | not started | 101 |
-| candidate | 38 |
+| candidate | 37 |
 | blocked-site | 5 |
 | skipped | 3 |
 | **Total** | **292** |
@@ -329,7 +329,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 282 | [OSINT Radar](https://osintradar.com) | OSINT directory | Free tool library; submissions currently paused. | unknown | unknown | yes / yes | blocked-site |  |  | Added 2026-12-16 from daily directory discovery after a live-page check. Nothing submitted. /submit returned 200 and says submissions are paused: not accepting new tool or job suggestions at the moment. UM high, ATL medium. |
 | 283 | [CurlShip](https://curlship.com) | Launch directory | Free tier; paid from $1/mo, featured $51. Never pay without approval. | nofollow on free (rel="noopener nofollow"); dofollow with CurlShip badge or a plain link back, or any paid tier | no (URL and email only; listing filled from the site OG tags) | yes / yes | listed | 2026-12-17 | 2026-12-17 | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. Homepage returned 200. Submit on the homepage form (the site also offers API, MCP and curl routes). Homepage says DR 61. UM high, ATL medium. 2026-12-17 about 11:27 MSK (paced): reviewed and submitted UM through the visible homepage form, Free tier. No account, no captcha, no checkboxes, no queue (instant listing). Live at https://curlship.com/l/17021 with title and description pulled from unicornsmap.com OG tags. Link nofollow; no badge added. Page carries notes aimed at AI agents (not followed). 2026-12-17 about 13:29 MSK (paced): ATL submitted the same way, Free tier, instant listing at https://curlship.com/l/17044 with title and description from arctictradelanes.com OG tags. Nofollow; no badge, no tier upgrade. |
 | 284 | [Share Your Startup](https://shareyourstartup.com) | Launch directory | Free, with a paid skip-the-line option. Never pay without approval. | nofollow (ugc) | no (name, URL, pitch, email, human check) | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. Homepage returned 200. The free route takes at least 7 days. UM medium, ATL medium. |
-| 285 | [PromoteIndex](https://promoteindex.com) | Project directory aimed at AI agents | Free; no badge needed for the first 5 URLs per site. | not measured | no login | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. Homepage returned 200. "List a project" form; the site also offers REST and MCP routes. UM high, ATL medium. |
+| 285 | [PromoteIndex](https://promoteindex.com) | Project directory aimed at AI agents | Free; no badge needed for the first 5 URLs per site. | nofollow at first; Website link becomes followable at 3 votes with an owner email, otherwise 5 | no login | yes / yes | pending-user |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. Homepage returned 200. "List a project" form; the site also offers REST and MCP routes. UM high, ATL medium. 2026-12-17 about 15:30 MSK (paced): reviewed the visible submit form for UM. No account, no captcha, no payment; first 5 listings per website need no badge. Required "Built with" field (AI tools or Human-made) needs the owner's answer, so nothing was submitted. |
 | 286 | [IndieNeed](https://www.indieneed.com) | Launch directory | Free; paid options $15-120 one-time. Never pay without approval. | nofollow (stated on the page) | unknown | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. /submit returned 200. Human review; the submitter picks the launch date. Account flow not confirmed. UM medium, ATL low-medium. |
 | 287 | [HereIsMySaaS](https://hereismysaas.com) | SaaS directory | Free; featured slot with dofollow is paid. Never pay without approval. | free links nofollow | yes (sign in) | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. Homepage returned 200. UM medium, ATL low. |
 | 288 | [BuildVoyage](https://buildvoyage.com) | Indie SaaS and tech-stack directory | Free | not measured | no account (email confirmation link); captcha | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. /submit returned 200. Automatic review; listings are eligible for the monthly vote. UM medium, ATL medium. |
