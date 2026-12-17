@@ -2,6 +2,7 @@
 
 ## 2026-12-17
 
+- ProductPerch: reviewed read-only. Free launch with a date assigned (free slots full until about Jan 20); email-code or Google sign-in; badge optional (unlocks dofollow); manual form available. Neither project listed. Nothing submitted.
 - directree: UnicornsMap not published. The only publish route posts an AI-generated listing first and allows edits only after domain verification; waiting on the owner.
 - directree: account created and email verified; marketing emails unticked. Submit form reviewed read-only: tool URL plus a choice of two free paths (AI-generated quick listing, or founder-built listing with domain verification afterwards). Nothing submitted.
 - directree: reviewed read-only. Free listing ($0, up to 35-day review queue); account required (email and password, or Google). Badge is optional (unlocks dofollow). Sign-up has two marketing/survey email checkboxes checked by default. Neither project listed. Nothing submitted.
