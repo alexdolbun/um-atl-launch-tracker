@@ -4,6 +4,8 @@
 
 - CurlShip: UnicornsMap listed (free tier, nofollow, no badge): https://curlship.com/l/17021
 
+- CurlShip: ArcticTradeLanes listed (free tier, nofollow, no badge): https://curlship.com/l/17044
+
 - Daily discovery: added 10 candidates (CurlShip, Share Your Startup, PromoteIndex, IndieNeed, HereIsMySaaS, BuildVoyage, Next Big Product, Velkovix, SarnAI Agent Discovery Board, Geoawesome Global Top 100 Geo 2026). Nothing submitted.
 
 - ProductPerch: account created with an emailed code; UnicornsMap free launch booked for 2027-04-06 and in review (nofollow, no badge).
