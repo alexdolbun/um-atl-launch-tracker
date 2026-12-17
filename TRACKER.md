@@ -12,13 +12,13 @@ Regenerate this file with `python3 render_tracker.py`.
 | --- | ---: |
 | listed | 11 |
 | queued | 5 |
-| in review | 36 |
+| in review | 37 |
 | pending-user | 45 |
 | badge-required | 33 |
 | paid-only | 15 |
 | dead | 1 |
 | not started | 101 |
-| candidate | 37 |
+| candidate | 36 |
 | blocked-site | 5 |
 | skipped | 3 |
 | **Total** | **292** |
@@ -334,6 +334,6 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 287 | [HereIsMySaaS](https://hereismysaas.com) | SaaS directory | Free; featured slot with dofollow is paid. Never pay without approval. | free links nofollow | yes (sign in) | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. Homepage returned 200. UM medium, ATL low. |
 | 288 | [BuildVoyage](https://buildvoyage.com) | Indie SaaS and tech-stack directory | Free | not measured | no account (email confirmation link); captcha | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. /submit returned 200. Automatic review; listings are eligible for the monthly vote. UM medium, ATL medium. |
 | 289 | [Next Big Product](https://nextbigproduct.com) | Product directory (has a Web3 category) | Free launch on the next open date; paid from $19. Never pay without approval. | not stated | yes (sign in) | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. /submit redirects (301) to /list-fast, which returned 200. The page offers an "Express 48h launch + free backlink" for a finished listing, which is paid. UM medium, ATL medium. |
-| 290 | [Velkovix](https://velkovix.com) | Web3 project directory (CN/EN) | Free | not measured; indexable project page | no account; team email required for verification | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. /submit returned 200. Lists 12,000+ projects. UM high, ATL low. |
+| 290 | [Velkovix](https://velkovix.com) | Web3 project directory (CN/EN) | Free | not measured; indexable project page | no account; contact email required | yes / yes | in review | 2026-12-17 |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. /submit returned 200. Lists 12,000+ projects. UM high, ATL low. 2026-12-17 about 17:35 MSK (paced): submitted UM through the visible /submit form, free. No captcha, payment, wallet or badge. Category AI Agents (no GIS or OSINT category), chain Base. In the manual review queue; listing URL and link rel known after approval. ATL not submitted. |
 | 291 | [SarnAI Agent Discovery Board](https://board.sarnai.dev) | AI agent/service directory | Free | n/a (API listing) | no account | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. Homepage returned 200. Registration is offered through MCP, REST or A2A, with no browser form seen. UM high, ATL low. |
 | 292 | [Geoawesome Global Top 100 Geo 2026](https://geoawesome.com/nominations-open-for-geoawesomes-2026-global-top-100-geospatial-companies/) | GIS industry list with community vote | Free | n/a (recognition and visibility) | no | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. Info page and nomination form returned 200. The announcement is dated 11 Nov 2025; whether nominations are still open is not confirmed. UM high, ATL high. |

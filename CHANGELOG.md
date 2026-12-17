@@ -2,6 +2,8 @@
 
 ## 2026-12-17
 
+- Velkovix: UnicornsMap submitted (free), in manual review.
+
 - PromoteIndex: UM form reviewed, waiting on the owner for the required "Built with" field. Nothing submitted.
 
 - CurlShip: UnicornsMap listed (free tier, nofollow, no badge): https://curlship.com/l/17021
