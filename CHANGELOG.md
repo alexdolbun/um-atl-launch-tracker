@@ -2,6 +2,8 @@
 
 ## 2026-12-17
 
+- Share Your Startup: UM form reviewed and filled (/submit.html, free queue, no account or badge), but blocked by Cloudflare human check (Post it button stayed disabled even after Success). Nothing submitted; marked blocked-site.
+
 - ProductPerch: UnicornsMap was not accepted (reason given: token sales and airdrops are not allowed). Status set to skipped; ATL not submitted.
 
 - BuildVoyage: UnicornsMap submitted (free) and confirmed, in review.

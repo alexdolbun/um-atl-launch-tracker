@@ -40,8 +40,8 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 | paid-only | 15 |
 | dead | 1 |
 | not started | 101 |
-| candidate | 35 |
-| blocked-site | 5 |
+| candidate | 34 |
+| blocked-site | 6 |
 | skipped | 4 |
 | **Total** | **292** |
 <!-- STATUS_COUNTS:END -->
