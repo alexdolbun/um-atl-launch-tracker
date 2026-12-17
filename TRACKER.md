@@ -10,7 +10,7 @@ Regenerate this file with `python3 render_tracker.py`.
 
 | Status | Count |
 | --- | ---: |
-| listed | 10 |
+| listed | 11 |
 | queued | 5 |
 | in review | 36 |
 | pending-user | 44 |
@@ -18,7 +18,7 @@ Regenerate this file with `python3 render_tracker.py`.
 | paid-only | 15 |
 | dead | 1 |
 | not started | 101 |
-| candidate | 39 |
+| candidate | 38 |
 | blocked-site | 5 |
 | skipped | 3 |
 | **Total** | **292** |
@@ -327,7 +327,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 280 | [Freight Agent Index](https://freightagentindex.com) | Logistics/maritime/Arctic | Free basic listing. No ranking by payment. | unknown | no form; submission is by email | no / yes | not started |  |  | Added 2026-12-16 from daily directory discovery after a live-page check. Nothing submitted. /submit returned 200. Basic listings are free and checked against public sources. The page asks for an emailed submission using a template, not a web form. ATL medium-high, UM low. |
 | 281 | [Freight AI Stack](https://freightaistack.com) | Logistics/maritime/Arctic | No payment collected through the form. | unknown | no (enquiry form) | no / yes | not started |  |  | Added 2026-12-16 from daily directory discovery after a live-page check. Nothing submitted. /get-listed/ returned 200. Manual editorial review using official evidence. Form asks for name, work email, company or organisation, official website, and what you need. No payment is collected through the form. ATL medium. |
 | 282 | [OSINT Radar](https://osintradar.com) | OSINT directory | Free tool library; submissions currently paused. | unknown | unknown | yes / yes | blocked-site |  |  | Added 2026-12-16 from daily directory discovery after a live-page check. Nothing submitted. /submit returned 200 and says submissions are paused: not accepting new tool or job suggestions at the moment. UM high, ATL medium. |
-| 283 | [CurlShip](https://curlship.com) | Launch directory | Free tier; paid from $1/mo, featured $51. Never pay without approval. | nofollow on free unless the site links back | no | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. Homepage returned 200. Submit on the homepage form (the site also offers API, MCP and curl routes). Homepage says DR 61. UM high, ATL medium. |
+| 283 | [CurlShip](https://curlship.com) | Launch directory | Free tier; paid from $1/mo, featured $51. Never pay without approval. | nofollow on free (rel="noopener nofollow"); dofollow with CurlShip badge or a plain link back, or any paid tier | no (URL and email only; listing filled from the site OG tags) | yes / yes | listed | 2026-12-17 |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. Homepage returned 200. Submit on the homepage form (the site also offers API, MCP and curl routes). Homepage says DR 61. UM high, ATL medium. 2026-12-17 about 11:27 MSK (paced): reviewed and submitted UM through the visible homepage form, Free tier. No account, no captcha, no checkboxes, no queue (instant listing). Live at https://curlship.com/l/17021 with title and description pulled from unicornsmap.com OG tags. Link nofollow; no badge added. Page carries notes aimed at AI agents (not followed). ATL not submitted yet. |
 | 284 | [Share Your Startup](https://shareyourstartup.com) | Launch directory | Free, with a paid skip-the-line option. Never pay without approval. | nofollow (ugc) | no (name, URL, pitch, email, human check) | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. Homepage returned 200. The free route takes at least 7 days. UM medium, ATL medium. |
 | 285 | [PromoteIndex](https://promoteindex.com) | Project directory aimed at AI agents | Free; no badge needed for the first 5 URLs per site. | not measured | no login | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. Homepage returned 200. "List a project" form; the site also offers REST and MCP routes. UM high, ATL medium. |
 | 286 | [IndieNeed](https://www.indieneed.com) | Launch directory | Free; paid options $15-120 one-time. Never pay without approval. | nofollow (stated on the page) | unknown | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. /submit returned 200. Human review; the submitter picks the launch date. Account flow not confirmed. UM medium, ATL low-medium. |
