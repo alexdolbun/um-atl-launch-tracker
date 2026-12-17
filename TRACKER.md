@@ -6,7 +6,7 @@ Full ranked list of startup launch and backlink directories for
 Source of truth for the table is [`data/directories.csv`](data/directories.csv).
 Regenerate this file with `python3 render_tracker.py`.
 
-**282 directories** in the current ranked list.
+**292 directories** in the current ranked list.
 
 | Status | Count |
 | --- | ---: |
@@ -18,10 +18,10 @@ Regenerate this file with `python3 render_tracker.py`.
 | paid-only | 15 |
 | dead | 1 |
 | not started | 101 |
-| candidate | 29 |
+| candidate | 39 |
 | blocked-site | 5 |
 | skipped | 3 |
-| **Total** | **282** |
+| **Total** | **292** |
 
 ## Legend
 
@@ -327,3 +327,13 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 280 | [Freight Agent Index](https://freightagentindex.com) | Logistics/maritime/Arctic | Free basic listing. No ranking by payment. | unknown | no form; submission is by email | no / yes | not started |  |  | Added 2026-12-16 from daily directory discovery after a live-page check. Nothing submitted. /submit returned 200. Basic listings are free and checked against public sources. The page asks for an emailed submission using a template, not a web form. ATL medium-high, UM low. |
 | 281 | [Freight AI Stack](https://freightaistack.com) | Logistics/maritime/Arctic | No payment collected through the form. | unknown | no (enquiry form) | no / yes | not started |  |  | Added 2026-12-16 from daily directory discovery after a live-page check. Nothing submitted. /get-listed/ returned 200. Manual editorial review using official evidence. Form asks for name, work email, company or organisation, official website, and what you need. No payment is collected through the form. ATL medium. |
 | 282 | [OSINT Radar](https://osintradar.com) | OSINT directory | Free tool library; submissions currently paused. | unknown | unknown | yes / yes | blocked-site |  |  | Added 2026-12-16 from daily directory discovery after a live-page check. Nothing submitted. /submit returned 200 and says submissions are paused: not accepting new tool or job suggestions at the moment. UM high, ATL medium. |
+| 283 | [CurlShip](https://curlship.com) | Launch directory | Free tier; paid from $1/mo, featured $51. Never pay without approval. | nofollow on free unless the site links back | no | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. Homepage returned 200. Submit on the homepage form (the site also offers API, MCP and curl routes). Homepage says DR 61. UM high, ATL medium. |
+| 284 | [Share Your Startup](https://shareyourstartup.com) | Launch directory | Free, with a paid skip-the-line option. Never pay without approval. | nofollow (ugc) | no (name, URL, pitch, email, human check) | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. Homepage returned 200. The free route takes at least 7 days. UM medium, ATL medium. |
+| 285 | [PromoteIndex](https://promoteindex.com) | Project directory aimed at AI agents | Free; no badge needed for the first 5 URLs per site. | not measured | no login | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. Homepage returned 200. "List a project" form; the site also offers REST and MCP routes. UM high, ATL medium. |
+| 286 | [IndieNeed](https://www.indieneed.com) | Launch directory | Free; paid options $15-120 one-time. Never pay without approval. | nofollow (stated on the page) | unknown | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. /submit returned 200. Human review; the submitter picks the launch date. Account flow not confirmed. UM medium, ATL low-medium. |
+| 287 | [HereIsMySaaS](https://hereismysaas.com) | SaaS directory | Free; featured slot with dofollow is paid. Never pay without approval. | free links nofollow | yes (sign in) | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. Homepage returned 200. UM medium, ATL low. |
+| 288 | [BuildVoyage](https://buildvoyage.com) | Indie SaaS and tech-stack directory | Free | not measured | no account (email confirmation link); captcha | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. /submit returned 200. Automatic review; listings are eligible for the monthly vote. UM medium, ATL medium. |
+| 289 | [Next Big Product](https://nextbigproduct.com) | Product directory (has a Web3 category) | Free launch on the next open date; paid from $19. Never pay without approval. | not stated | yes (sign in) | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. /submit redirects (301) to /list-fast, which returned 200. The page offers an "Express 48h launch + free backlink" for a finished listing, which is paid. UM medium, ATL medium. |
+| 290 | [Velkovix](https://velkovix.com) | Web3 project directory (CN/EN) | Free | not measured; indexable project page | no account; team email required for verification | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. /submit returned 200. Lists 12,000+ projects. UM high, ATL low. |
+| 291 | [SarnAI Agent Discovery Board](https://board.sarnai.dev) | AI agent/service directory | Free | n/a (API listing) | no account | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. Homepage returned 200. Registration is offered through MCP, REST or A2A, with no browser form seen. UM high, ATL low. |
+| 292 | [Geoawesome Global Top 100 Geo 2026](https://geoawesome.com/nominations-open-for-geoawesomes-2026-global-top-100-geospatial-companies/) | GIS industry list with community vote | Free | n/a (recognition and visibility) | no | yes / yes | candidate |  |  | Added 2026-12-17 from daily directory discovery after a live-page check. Nothing submitted. Info page and nomination form returned 200. The announcement is dated 11 Nov 2025; whether nominations are still open is not confirmed. UM high, ATL high. |

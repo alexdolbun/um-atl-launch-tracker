@@ -2,6 +2,8 @@
 
 ## 2026-12-17
 
+- Daily discovery: added 10 candidates (CurlShip, Share Your Startup, PromoteIndex, IndieNeed, HereIsMySaaS, BuildVoyage, Next Big Product, Velkovix, SarnAI Agent Discovery Board, Geoawesome Global Top 100 Geo 2026). Nothing submitted.
+
 - ProductPerch: account created with an emailed code; UnicornsMap free launch booked for 2027-04-06 and in review (nofollow, no badge).
 - ProductPerch: reviewed read-only. Free launch with a date assigned (free slots full until about Jan 20); email-code or Google sign-in; badge optional (unlocks dofollow); manual form available. Neither project listed. Nothing submitted.
 - directree: UnicornsMap not published. The only publish route posts an AI-generated listing first and allows edits only after domain verification; waiting on the owner.
