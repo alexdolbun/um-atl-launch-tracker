@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-18
+
+- IndieNeed: account created and confirmed; post-login /submit form reviewed read-only. Free listing (earliest open day Dec 27, 2026 UTC, nofollow, no badge) requires visiting and upvoting 2 other products before submitting (or $7+ to skip). Nothing submitted; marked pending-user.
+
 ## 2026-12-17
 
 - Share Your Startup: UM form reviewed and filled (/submit.html, free queue, no account or badge), but blocked by Cloudflare human check (Post it button stayed disabled even after Success). Nothing submitted; marked blocked-site.
