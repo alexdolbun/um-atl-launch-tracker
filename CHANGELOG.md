@@ -2,6 +2,8 @@
 
 ## 2026-12-17
 
+- ProductPerch: UnicornsMap was not accepted (reason given: token sales and airdrops are not allowed). Status set to skipped; ATL not submitted.
+
 - BuildVoyage: UnicornsMap submitted (free) and confirmed, in review.
 
 - Velkovix: UnicornsMap submitted (free), in manual review.

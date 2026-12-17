@@ -34,7 +34,7 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 | --- | ---: |
 | listed | 11 |
 | queued | 5 |
-| in review | 38 |
+| in review | 37 |
 | pending-user | 45 |
 | badge-required | 33 |
 | paid-only | 15 |
@@ -42,7 +42,7 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 | not started | 101 |
 | candidate | 35 |
 | blocked-site | 5 |
-| skipped | 3 |
+| skipped | 4 |
 | **Total** | **292** |
 <!-- STATUS_COUNTS:END -->
 
