@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-18
+- Submitted `UnicornsMap $UM Radar` to `YourAITools` on the free basic listing (`Financial & Market Data`, `x402`, `Base`, `USDC`, public proof `https://github.com/UnicornsMap-com/UM-Radar`); now in review (typically 3-5 days).
 - Submitted `UnicornsMap $UM Radar` to `HyzenPro AI Agent Directory` on the free Standard listing (optional badge left unticked) and confirmed the submission email; now in editorial review.
 
 - **WeekHack (`badge-required`):** Account created and `/launches/submit` reviewed read-only. Free launch ($0, earliest open week Dec 28) now requires adding the WeekHack badge to the site first (Premium $19 skips the badge). Nothing submitted.
