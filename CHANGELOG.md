@@ -2,6 +2,7 @@
 
 ## 2026-12-18
 
+- **Next Big Product (`in review`):** Submitted UnicornsMap `$UM` Radar via the manual 4-step form (`/list-product`, skipping AI generation) under `AI` with Freemium + Usage based pricing, logo, and 1280×720 screenshot. Standard free listing is pending review; free launch date selection opens once approved. Optional verification badge skipped.
 - BuildVoyage: ArcticTradeLanes submitted (free) and confirmed, in review (second listing from the same maker requires one monthly Shortlist vote starting 1 Jan 2027 to go live).
 - GreatestStartups: UnicornsMap went live on today's launch board: https://greateststartups.com/unicornsmap-um-radar (nofollow).
 

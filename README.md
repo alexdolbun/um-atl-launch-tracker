@@ -34,13 +34,13 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 | --- | ---: |
 | listed | 12 |
 | queued | 4 |
-| in review | 37 |
+| in review | 38 |
 | pending-user | 47 |
 | badge-required | 33 |
 | paid-only | 15 |
 | dead | 1 |
 | not started | 101 |
-| candidate | 32 |
+| candidate | 31 |
 | blocked-site | 6 |
 | skipped | 4 |
 | **Total** | **292** |
