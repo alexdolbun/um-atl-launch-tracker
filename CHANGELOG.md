@@ -2,6 +2,9 @@
 
 ## 2026-12-18
 
+- BuildVoyage: ArcticTradeLanes submitted (free) and confirmed, in review (second listing from the same maker requires one monthly Shortlist vote starting 1 Jan 2027 to go live).
+- GreatestStartups: UnicornsMap went live on today's launch board: https://greateststartups.com/unicornsmap-um-radar (nofollow).
+
 - Geoawesome Global Top 100 Geo 2026: nomination form reviewed read-only and still open. Required questions on revenue sources, DEI and ESG are not on record, so nothing was submitted; marked pending-user.
 
 - IndieNeed: account created and confirmed; post-login /submit form reviewed read-only. Free listing (earliest open day Dec 27, 2026 UTC, nofollow, no badge) requires visiting and upvoting 2 other products before submitting (or $7+ to skip). Nothing submitted; marked pending-user.
