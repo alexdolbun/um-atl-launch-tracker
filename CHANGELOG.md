@@ -2,6 +2,7 @@
 
 ## 2026-12-18
 
+- Daily discovery: added 9 directories after a live-page check: Maritime & Supply Chain OSINT Tools, YourAITools, Awesome Arctic Data, HyzenPro AI Agent Directory, StartupLibrary, ShipOrSleep, OpenAlternative, The Cap Table and The Launch Directory. SarnAI Agent Discovery Board was already in the tracker. ShipOrSleep and The Launch Directory are badge-required. Nothing submitted.
 - **HereIsMySaaS (`in review`):** Submitted UnicornsMap `$UM` Radar on the Free (€0, standard queue, nofollow) tier under `AI Tools` with marketing/stats emails opted out. Express (€2.50) and post-submit sponsorship offers skipped; no badge or upvotes required.
 - **Next Big Product (`in review`):** Submitted UnicornsMap `$UM` Radar via the manual 4-step form (`/list-product`, skipping AI generation) under `AI` with Freemium + Usage based pricing, logo, and 1280×720 screenshot. Standard free listing is pending review; free launch date selection opens once approved. Optional verification badge skipped.
 - BuildVoyage: ArcticTradeLanes submitted (free) and confirmed, in review (second listing from the same maker requires one monthly Shortlist vote starting 1 Jan 2027 to go live).
