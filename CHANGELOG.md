@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-18
+- Checked `SubmitMySaaS` (`/pricing`: Free `$0` launch requires a verified homepage badge plus 3 upvotes and 1 comment -> marked `badge-required`, nothing submitted) and verified `ArcticTradeLanes $ATL` live on `CurlShip` at `https://curlship.com/l/17044` (Free tier, `nofollow`, no badge).
 - Inspected `OpenAlternative` (requires >=50 GitHub stars, OSI licence, and a required proprietary rival -> marked `skipped`, nothing submitted) and `FridayHunt` (signed in via email magic link; Free $0 launch requires Step 3 visit/upvote tasks -> marked `pending-user`, nothing submitted).
 - Signed in to `DailyLaunch` via email code and filled Step 1 for `UnicornsMap $UM Radar`, then paused at Step 2 (`Support a fellow maker`), which requires liking or commenting on one other launch with no skip option; marked `pending-user` with nothing submitted.
 - Submitted `UnicornsMap $UM Radar` to `YourAITools` on the free basic listing (`Financial & Market Data`, `x402`, `Base`, `USDC`, public proof `https://github.com/UnicornsMap-com/UM-Radar`); now in review (typically 3-5 days).
