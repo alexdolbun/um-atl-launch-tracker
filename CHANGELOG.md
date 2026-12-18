@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-19
+- Submitted `ArcticTradeLanes $ATL` to `CLAPSTORM` (free, `Analytics & Data`, this round, no badge required); live immediately at `https://www.clapstorm.com/p/arctictradelanes-atl` (`nofollow ugc` for now; permanent `dofollow` if it finishes the round in the storm).
+
 ## 2026-12-18
 - Submitted `UnicornsMap $UM Radar` to `CLAPSTORM` (free, `Analytics & Data`, this round, no badge required); live immediately at `https://www.clapstorm.com/p/unicornsmap-um-radar` (`nofollow ugc` for now; permanent `dofollow` if it finishes the round in the storm).
 - Checked `SubmitMySaaS` (`/pricing`: Free `$0` launch requires a verified homepage badge plus 3 upvotes and 1 comment -> marked `badge-required`, nothing submitted) and verified `ArcticTradeLanes $ATL` live on `CurlShip` at `https://curlship.com/l/17044` (Free tier, `nofollow`, no badge).
