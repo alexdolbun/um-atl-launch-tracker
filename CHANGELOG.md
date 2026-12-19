@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-19
+- `Spacegraph`: moved to `pending-user` (satellite-data marketplace; requires satellite-data details and DPA at sign-up), nothing submitted.
 - Reviewed Spacegraph (free account, provider profile plus solution review; no badge or upvote gate seen); status set to queued.
 - `OpenHunt.dev`: browser check found OAuth-only sign-in (Google/LinkedIn/GitHub/Facebook/Apple; no email login) -> marked `pending-user`, nothing submitted.
 - Reviewed `OpenHunt.dev` (separate from OpenHunts; AI product launch platform with weekly rankings; `/launch` form is client-rendered so tier, badge and link rules need a browser check) -> marked `queued`, nothing submitted.
