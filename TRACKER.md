@@ -11,13 +11,13 @@ Regenerate this file with `python3 render_tracker.py`.
 | Status | Count |
 | --- | ---: |
 | listed | 13 |
-| queued | 4 |
+| queued | 5 |
 | in review | 43 |
 | pending-user | 52 |
 | badge-required | 40 |
 | paid-only | 16 |
 | dead | 3 |
-| not started | 95 |
+| not started | 94 |
 | candidate | 32 |
 | blocked-site | 6 |
 | skipped | 6 |
@@ -111,7 +111,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 64 | [TrendyStartups](https://trendystartups.com) | Launch directory | Confirm on site. Homepage offers Submit Your Startup and Submit Your Blog Post; a public price was not shown on the homepage. | unknown | unknown (sign-in is mentioned; the submit form was not isolated from the homepage this review) | yes / yes | not started |  |  | Community for makers, early adopters and bloggers. Official homepage includes a Submit Your Startup call to action. Added 2026-12-05 from the Miracle_NNnn 50-directory post (https://x.com/Miracle_NNnn/status/2125099943882871126, 24 Nov 2026) and official pages checked the same day. Nothing submitted. |
 | 65 | [Huzzler](https://huzzler.so) | Launch directory | Free plan: 72-day queue, requires a Huzzler badge (checked daily) and is noindexed; Launch Boost is $29 one-time (checked 2026-12-07). | yes | yes | yes / yes | badge-required |  |  | Ahrefs DR4 64, followed (Launchscaler, 2026-12-01). Submit loaded 200. Checked official pages on 2026-12-07: the free plan has a 72-day queue, requires a Huzzler badge (checked daily) and is noindexed; Launch Boost is $29 one-time. Nothing submitted. |
 | 66 | [Resource.fyi](https://resource.fyi) | Startup directory | Free (signin) | unknown | yes | yes / yes | not started |  |  | Submit redirects to login (loaded 200). DR/traffic unknown in Launchscaler DR columns. |
-| 67 | [OpenHunt.dev](https://www.openhunt.dev) | Launch directory | Free (account; OAuth reported) | unknown | yes | yes / yes | not started |  |  | Distinct from OpenHunts (openhunts.com). Launch path loaded 200. DR/traffic unknown. |
+| 67 | [OpenHunt.dev](https://www.openhunt.dev) | AI product launch platform | Free (account; OAuth reported) | unknown | likely (the launch form is client-rendered; sign-in method to confirm in a browser) | yes / yes | queued |  |  | Reviewed 2026-12-19 (read-only): separate site from OpenHunts (openhunts.com). Korean/English AI product launch and discovery platform with product registration, community reactions, AI review scores and weekly rankings; listings include commercial (non open-source) AI products. The /launch page is set to noindex, nofollow and its form is client-rendered, so pricing, badge rules, link type and captcha could not be read without a browser; no pricing page found. Category fit: AI/agent tools (good for UM, weaker for ATL). Browser review of the launch form next. Nothing submitted. |
 | 68 | [Product Launchify](https://productlaunchify.com) | Launch directory | Free; paid extras reported from $6 | yes | yes | yes / yes | badge-required |  |  | Submit redirects to sign-in (loaded 200). AgentLaunch: ~1K visits/mo, DR 30. Checked 2026-12-09: free launch $0 (5/day, up to 180 days out), Premium $6; official /legal/badges says a visual dofollow badge on ALL pages is MANDATORY for anyone using the site. Sign-in Google, GitHub or email+password (Turnstile). Not submitted: badge needs owner consent. |
 | 69 | [Startups List](https://startups-list.com) | Startup directory | Online submissions are paused; the /submit page suggests contacting the editorial team (checked 2026-12-07). | unknown | no | yes / yes | not started |  |  | Form loaded 200. DR/traffic unknown. Checked the official /submit page on 2026-12-07: it says "Online submissions are paused" and suggests contacting the editorial team. Nothing submitted. |
 | 70 | [Startups.fm](https://startups.fm) | Startup directory | Paid, £49 (AgentLaunch; confirm at checkout) | yes | no | yes / yes | not started |  |  | AgentLaunch: ~3K visits/mo, DR 49, paid, dofollow. Form loaded 200. |

@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-19
+- Reviewed `OpenHunt.dev` (separate from OpenHunts; AI product launch platform with weekly rankings; `/launch` form is client-rendered so tier, badge and link rules need a browser check) -> marked `queued`, nothing submitted.
 - `TrafficDirectory.org`: UM submitted on the free regular listing (Science and Technology) -> `in review`.
 - Reviewed `TrafficDirectory.org` (`/submit.php`: free listing form, no account, reCAPTCHA, no reciprocal/badge/upvote gate seen; general web directory, low topical fit) -> marked `queued` for browser submission, nothing submitted.
 - `ConfettiSaaS` moved to `pending-user`: after sign-in, the listing form requires describing where confetti appears in the product; nothing submitted.
