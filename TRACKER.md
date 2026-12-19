@@ -13,11 +13,11 @@ Regenerate this file with `python3 render_tracker.py`.
 | listed | 13 |
 | queued | 4 |
 | in review | 43 |
-| pending-user | 54 |
+| pending-user | 55 |
 | badge-required | 40 |
 | paid-only | 16 |
 | dead | 3 |
-| not started | 94 |
+| not started | 93 |
 | candidate | 31 |
 | blocked-site | 6 |
 | skipped | 6 |
@@ -110,7 +110,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 63 | [MakerMove](https://www.makermove.com) | Launch directory | Confirm on site. /submit loads as a client-rendered page with almost no server-side form text. | unknown | unknown (account/sign-in is mentioned on site paths; the rendered form was not readable without a browser) | yes / yes | not started |  |  | Maker launch site. Official submit path exists at /submit but needs a browser session to confirm cost, badge rules and account requirements. Added 2026-12-05 from the Miracle_NNnn 50-directory post (https://x.com/Miracle_NNnn/status/2125099943882871126, 24 Nov 2026) and official pages checked the same day. Nothing submitted. |
 | 64 | [TrendyStartups](https://trendystartups.com) | Launch directory | Confirm on site. Homepage offers Submit Your Startup and Submit Your Blog Post; a public price was not shown on the homepage. | unknown | unknown (sign-in is mentioned; the submit form was not isolated from the homepage this review) | yes / yes | not started |  |  | Community for makers, early adopters and bloggers. Official homepage includes a Submit Your Startup call to action. Added 2026-12-05 from the Miracle_NNnn 50-directory post (https://x.com/Miracle_NNnn/status/2125099943882871126, 24 Nov 2026) and official pages checked the same day. Nothing submitted. |
 | 65 | [Huzzler](https://huzzler.so) | Launch directory | Free plan: 72-day queue, requires a Huzzler badge (checked daily) and is noindexed; Launch Boost is $29 one-time (checked 2026-12-07). | yes | yes | yes / yes | badge-required |  |  | Ahrefs DR4 64, followed (Launchscaler, 2026-12-01). Submit loaded 200. Checked official pages on 2026-12-07: the free plan has a 72-day queue, requires a Huzzler badge (checked daily) and is noindexed; Launch Boost is $29 one-time. Nothing submitted. |
-| 66 | [Resource.fyi](https://resource.fyi) | Startup directory | Free (signin) | unknown | yes | yes / yes | not started |  |  | Submit redirects to login (loaded 200). DR/traffic unknown in Launchscaler DR columns. |
+| 66 | [Resource.fyi](https://resource.fyi) | Startup directory | Free $0 (15 launch slots/day); Express $5, Premium $49 one-time | no on Free/Express; yes on Premium $49 | yes (Google or GitHub sign-in only) | yes / yes | pending-user |  |  | Curated app/SaaS launch directory. Free launch on a picked open day, reviewed before going live; free listing is nofollow. Sign-in is Google or GitHub only. Reviewed 2026-12-19. Nothing submitted. |
 | 67 | [OpenHunt.dev](https://www.openhunt.dev) | AI product launch platform | Free (account; OAuth reported) | unknown | yes (OAuth only: Google, LinkedIn, GitHub, Facebook, Apple) | yes / yes | pending-user |  |  | OAuth sign-in only (Google/LinkedIn/GitHub/Facebook/Apple); no email login. |
 | 68 | [Product Launchify](https://productlaunchify.com) | Launch directory | Free; paid extras reported from $6 | yes | yes | yes / yes | badge-required |  |  | Submit redirects to sign-in (loaded 200). AgentLaunch: ~1K visits/mo, DR 30. Checked 2026-12-09: free launch $0 (5/day, up to 180 days out), Premium $6; official /legal/badges says a visual dofollow badge on ALL pages is MANDATORY for anyone using the site. Sign-in Google, GitHub or email+password (Turnstile). Not submitted: badge needs owner consent. |
 | 69 | [Startups List](https://startups-list.com) | Startup directory | Online submissions are paused; the /submit page suggests contacting the editorial team (checked 2026-12-07). | unknown | no | yes / yes | not started |  |  | Form loaded 200. DR/traffic unknown. Checked the official /submit page on 2026-12-07: it says "Online submissions are paused" and suggests contacting the editorial team. Nothing submitted. |

@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-19
+- Resource.fyi reviewed: free tier is nofollow and sign-in is Google/GitHub only; set to pending-user.
 - `Spacegraph`: moved to `pending-user` (satellite-data marketplace; requires satellite-data details and DPA at sign-up), nothing submitted.
 - Reviewed Spacegraph (free account, provider profile plus solution review; no badge or upvote gate seen); status set to queued.
 - `OpenHunt.dev`: browser check found OAuth-only sign-in (Google/LinkedIn/GitHub/Facebook/Apple; no email login) -> marked `pending-user`, nothing submitted.
