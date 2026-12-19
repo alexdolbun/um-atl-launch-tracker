@@ -11,14 +11,14 @@ Regenerate this file with `python3 render_tracker.py`.
 | Status | Count |
 | --- | ---: |
 | listed | 13 |
-| queued | 4 |
+| queued | 5 |
 | in review | 42 |
 | pending-user | 52 |
 | badge-required | 40 |
 | paid-only | 16 |
 | dead | 3 |
 | not started | 95 |
-| candidate | 33 |
+| candidate | 32 |
 | blocked-site | 6 |
 | skipped | 6 |
 | **Total** | **310** |
@@ -353,5 +353,5 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 306 | [Agent Tools Cloud](https://agent-tools.cloud) | AI/agent directory (x402, MCP, A2A) | Free with automated probing and review, no badge. | unconfirmed | contact email | yes / maybe | candidate |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. Probes live x402/MCP endpoints; x402 rule applies. |
 | 307 | [Agent402 Tools](https://agent402.tools) | AI/agent directory (x402) | Free, no badge. | site links use noopener only | no | yes / maybe | candidate |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. Lists x402 seller endpoints; x402 rule applies. |
 | 308 | [Spacegraph](https://spacegraph.com) | GIS/EO marketplace | Free account to claim an organisation profile; adding solution listings needs a paid Partnership plan. Never pay without approval. | unconfirmed | yes (email) | yes / yes | candidate |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. |
-| 309 | [TrafficDirectory.org](https://trafficdirectory.org) | General web directory | Free regular listing; optional paid featured. Never pay without approval. | yes (latest listings have no nofollow) | no | yes / yes | candidate |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. |
+| 309 | [TrafficDirectory.org](https://trafficdirectory.org) | General web directory | Free regular listing; optional paid featured. Never pay without approval. | yes (latest listings have no nofollow) | no (form asks for title, URL, description, name, email and category; reCAPTCHA) | yes / yes | queued |  |  | Reviewed 2026-12-19 (read-only): free regular listing via a single /submit.php form with no account; reCAPTCHA on the form; no reciprocal link, badge or upvote gate seen on the form. Site states placed links stay active for at least one year. General web directory (part of a network of sister directories with paid sponsored links); categories include Science and Technology, Business and Computer. Low topical fit. Free form; browser submission next. Nothing submitted. |
 | 310 | [Infomarine](https://infomarine.eu) | Maritime directory | Paid only, from EUR 25/year. Never pay without approval. | unknown | unknown | no / yes | paid-only |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. |
