@@ -11,14 +11,14 @@ Regenerate this file with `python3 render_tracker.py`.
 | Status | Count |
 | --- | ---: |
 | listed | 13 |
-| queued | 4 |
+| queued | 5 |
 | in review | 42 |
 | pending-user | 51 |
 | badge-required | 40 |
 | paid-only | 16 |
 | dead | 3 |
 | not started | 95 |
-| candidate | 34 |
+| candidate | 33 |
 | blocked-site | 6 |
 | skipped | 6 |
 | **Total** | **310** |
@@ -348,7 +348,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 301 | [The Launch Directory](https://thelaunchdirectory.com) | Launch directory | Free listing joins the free queue once their badge is verified on the site and the founder profile is complete; paid launch from $5. Never pay without approval. | nofollow on free listings unless a top-3 week by community votes; paid launch followed | yes | yes / yes | badge-required |  |  | Added 2026-12-18 from daily directory discovery after a live-page check. Nothing submitted. /submit returned 200. Pricing: a free listing needs the badge verified on the site and a complete founder profile, with an exception for a website proved to be yours. Free queue launches 1-2 weeks out. Badge not promised. |
 | 302 | [LaunchKiwi](https://launchkiwi.com) | Launch directory | Free with required badge verification, queue (next free slot Jan 18, 2027); Premium $19 skips badge. Never pay without approval. | site says dofollow once badge verified or Premium | yes | yes / yes | badge-required |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. Free tier requires badge. |
 | 303 | [StartupTrusted](https://startuptrusted.com) | Startup directory | Free with automatic badge verification and manual review; Pro $11 or Featured $19 skip badge. Never pay without approval. | yes (live listing has no nofollow) | yes (email or Google) | yes / yes | badge-required |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. Free tier requires badge. |
-| 304 | [ConfettiSaaS](https://confettisaas.com) | SaaS directory | Free listing with preview and review; optional paid tiers. Never pay without approval. | yes (live listing has no nofollow) | yes (email code or Google) | yes / yes | candidate |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. |
+| 304 | [ConfettiSaaS](https://confettisaas.com) | SaaS directory | Free listing with preview and review; optional paid tiers. Never pay without approval. | yes (live listing has no nofollow) | yes (email code or Google) | yes / yes | queued |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. Reviewed 2026-12-19 (read-only): /submit starts from a homepage URL and builds a preview for review before anything goes live; every generated field is editable (to be replaced with kit text). An alternative agent submission path also installs a badge; not used. Free form; browser submission next. |
 | 305 | [PayAPI Market](https://payapi.market) | AI/agent directory (x402) | Free to list, no badge; optional Featured. | unconfirmed | no | yes / maybe | candidate |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. Form needs a live paid x402 route; x402 rule applies. |
 | 306 | [Agent Tools Cloud](https://agent-tools.cloud) | AI/agent directory (x402, MCP, A2A) | Free with automated probing and review, no badge. | unconfirmed | contact email | yes / maybe | candidate |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. Probes live x402/MCP endpoints; x402 rule applies. |
 | 307 | [Agent402 Tools](https://agent402.tools) | AI/agent directory (x402) | Free, no badge. | site links use noopener only | no | yes / maybe | candidate |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. Lists x402 seller endpoints; x402 rule applies. |
