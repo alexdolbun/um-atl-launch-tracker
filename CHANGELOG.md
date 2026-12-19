@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-19
+- `ConfettiSaaS` moved to `pending-user`: after sign-in, the listing form requires describing where confetti appears in the product; nothing submitted.
 - Reviewed `ConfettiSaaS` (`/submit`: free listing built from the homepage URL with an editable preview before anything goes live; live listings link without nofollow) -> marked `queued` for browser submission, nothing submitted.
 - Daily discovery: added 9 directories after a live-page check: LaunchKiwi and StartupTrusted (badge-required), ConfettiSaaS, PayAPI Market, Agent Tools Cloud, Agent402 Tools, Spacegraph, TrafficDirectory.org (candidates) and Infomarine (paid-only). YourAITools and SarnAI were already in the tracker. Nothing submitted.
 - Checked `BetterLaunch` (`/submit`): created account and filled Step 1 for `UnicornsMap $UM Radar`, then paused at Step 2 (`Free $0` plan, earliest free Monday shown Feb 8, 2027) because continuing opens a 3-launch upvote prompt (`Which launch would you upvote? 0 of 3`); marked `pending-user` with nothing finalized.
