@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-19
+- Reviewed Spacegraph (free account, provider profile plus solution review; no badge or upvote gate seen); status set to queued.
 - `OpenHunt.dev`: browser check found OAuth-only sign-in (Google/LinkedIn/GitHub/Facebook/Apple; no email login) -> marked `pending-user`, nothing submitted.
 - Reviewed `OpenHunt.dev` (separate from OpenHunts; AI product launch platform with weekly rankings; `/launch` form is client-rendered so tier, badge and link rules need a browser check) -> marked `queued`, nothing submitted.
 - `TrafficDirectory.org`: UM submitted on the free regular listing (Science and Technology) -> `in review`.

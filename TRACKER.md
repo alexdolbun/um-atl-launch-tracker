@@ -11,14 +11,14 @@ Regenerate this file with `python3 render_tracker.py`.
 | Status | Count |
 | --- | ---: |
 | listed | 13 |
-| queued | 4 |
+| queued | 5 |
 | in review | 43 |
 | pending-user | 53 |
 | badge-required | 40 |
 | paid-only | 16 |
 | dead | 3 |
 | not started | 94 |
-| candidate | 32 |
+| candidate | 31 |
 | blocked-site | 6 |
 | skipped | 6 |
 | **Total** | **310** |
@@ -352,6 +352,6 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 305 | [PayAPI Market](https://payapi.market) | AI/agent directory (x402) | Free to list, no badge; optional Featured. | unconfirmed | no | yes / maybe | candidate |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. Form needs a live paid x402 route; x402 rule applies. |
 | 306 | [Agent Tools Cloud](https://agent-tools.cloud) | AI/agent directory (x402, MCP, A2A) | Free with automated probing and review, no badge. | unconfirmed | contact email | yes / maybe | candidate |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. Probes live x402/MCP endpoints; x402 rule applies. |
 | 307 | [Agent402 Tools](https://agent402.tools) | AI/agent directory (x402) | Free, no badge. | site links use noopener only | no | yes / maybe | candidate |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. Lists x402 seller endpoints; x402 rule applies. |
-| 308 | [Spacegraph](https://spacegraph.com) | GIS/EO marketplace | Free account to claim an organisation profile; adding solution listings needs a paid Partnership plan. Never pay without approval. | unconfirmed | yes (email) | yes / yes | candidate |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. |
+| 308 | [Spacegraph](https://spacegraph.com) | GIS/EO marketplace | Free account; FAQ says providers can add a solution for review. Paid plan details not public. | unconfirmed | yes (email/password or Google, Apple, LinkedIn, Microsoft) | yes / yes | queued |  |  | Space-tech solution marketplace. Free account, provider organisation profile, then solution submitted for review. No badge or upvote gate seen. Better fit for ATL. Browser submission next. Added 2026-12-19 from daily directory discovery; reviewed 2026-12-19. Nothing submitted. |
 | 309 | [TrafficDirectory.org](https://trafficdirectory.org) | General web directory | Free regular listing; optional paid featured. Never pay without approval. | yes (latest listings have no nofollow) | no (form asks for title, URL, description, name, email and category; reCAPTCHA) | yes / yes | in review | 2026-12-19 |  | UM submitted 2026-12-19 (Science and Technology, free regular listing, awaiting approval). |
 | 310 | [Infomarine](https://infomarine.eu) | Maritime directory | Paid only, from EUR 25/year. Never pay without approval. | unknown | unknown | no / yes | paid-only |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. |
