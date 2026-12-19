@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-19
+- Daily discovery: added 9 directories after a live-page check: LaunchKiwi and StartupTrusted (badge-required), ConfettiSaaS, PayAPI Market, Agent Tools Cloud, Agent402 Tools, Spacegraph, TrafficDirectory.org (candidates) and Infomarine (paid-only). YourAITools and SarnAI were already in the tracker. Nothing submitted.
 - Checked `BetterLaunch` (`/submit`): created account and filled Step 1 for `UnicornsMap $UM Radar`, then paused at Step 2 (`Free $0` plan, earliest free Monday shown Feb 8, 2027) because continuing opens a 3-launch upvote prompt (`Which launch would you upvote? 0 of 3`); marked `pending-user` with nothing finalized.
 - Submitted `UnicornsMap $UM Radar` to `Ftify` (`/submit`, Free `$0`, `Finance`, `Freemium`, no badge required); now `in review` (~24h review, earliest free launch day selected for `2027-04-09` at 12:00 AM PT, held on approval; `nofollow` without optional badge; one free listing per account).
 - Reviewed `Toolfound` (`/submit`: Free `$0` permanent `dofollow` listing, no badge/upvotes, requires product-domain email or meta tag / DNS TXT verification -> marked `pending-user`, nothing submitted) and `ShipRanked` (`/submit` returns 404; site is now an ATS resume-template store -> marked `dead`, nothing submitted).

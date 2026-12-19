@@ -6,7 +6,7 @@ Full ranked list of startup launch and backlink directories for
 Source of truth for the table is [`data/directories.csv`](data/directories.csv).
 Regenerate this file with `python3 render_tracker.py`.
 
-**301 directories** in the current ranked list.
+**310 directories** in the current ranked list.
 
 | Status | Count |
 | --- | ---: |
@@ -14,14 +14,14 @@ Regenerate this file with `python3 render_tracker.py`.
 | queued | 4 |
 | in review | 42 |
 | pending-user | 51 |
-| badge-required | 38 |
-| paid-only | 15 |
+| badge-required | 40 |
+| paid-only | 16 |
 | dead | 3 |
 | not started | 95 |
-| candidate | 28 |
+| candidate | 34 |
 | blocked-site | 6 |
 | skipped | 6 |
-| **Total** | **301** |
+| **Total** | **310** |
 
 ## Legend
 
@@ -346,3 +346,12 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 299 | [OpenAlternative](https://openalternative.co) | Open-source alternatives directory | Free community submission for open-source alternatives; optional paid expedited or featured spots. Never pay without approval. | nofollow (sample listing rel="noopener nofollow") | yes (email magic link, Google, or GitHub) | no / yes | skipped |  |  | Checked 2026-12-18 after email magic-link sign-in. Guidelines require >=50 GitHub stars (>=250 if repo <6 months old), an OSI-approved licence, and a required Proprietary alternative field. UM-Radar has no licence and Arctic-Trade-Lanes currently has 1 star. Nothing submitted. |
 | 300 | [The Cap Table](https://captablenews.com) | VC newsletter and startup spotlight | Free, no badge. Free VC feedback on the first submission; editorial Friday Startup Spotlight if chosen. | editorial feature; no static directory link observed | no (public form) | yes / medium | candidate |  |  | Added 2026-12-18 from daily directory discovery after a live-page check. Nothing submitted. /submit returned 200. Form is linked from the page and asks what you are building, team, traction and what you are looking for. Spotlights are chosen by the team. Sharing with investors happens only with the founder OK. UM medium-high for investor visibility; ATL medium. Team and traction answers are not all on record. |
 | 301 | [The Launch Directory](https://thelaunchdirectory.com) | Launch directory | Free listing joins the free queue once their badge is verified on the site and the founder profile is complete; paid launch from $5. Never pay without approval. | nofollow on free listings unless a top-3 week by community votes; paid launch followed | yes | yes / yes | badge-required |  |  | Added 2026-12-18 from daily directory discovery after a live-page check. Nothing submitted. /submit returned 200. Pricing: a free listing needs the badge verified on the site and a complete founder profile, with an exception for a website proved to be yours. Free queue launches 1-2 weeks out. Badge not promised. |
+| 302 | [LaunchKiwi](https://launchkiwi.com) | Launch directory | Free with required badge verification, queue (next free slot Jan 18, 2027); Premium $19 skips badge. Never pay without approval. | site says dofollow once badge verified or Premium | yes | yes / yes | badge-required |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. Free tier requires badge. |
+| 303 | [StartupTrusted](https://startuptrusted.com) | Startup directory | Free with automatic badge verification and manual review; Pro $11 or Featured $19 skip badge. Never pay without approval. | yes (live listing has no nofollow) | yes (email or Google) | yes / yes | badge-required |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. Free tier requires badge. |
+| 304 | [ConfettiSaaS](https://confettisaas.com) | SaaS directory | Free listing with preview and review; optional paid tiers. Never pay without approval. | yes (live listing has no nofollow) | yes (email code or Google) | yes / yes | candidate |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. |
+| 305 | [PayAPI Market](https://payapi.market) | AI/agent directory (x402) | Free to list, no badge; optional Featured. | unconfirmed | no | yes / maybe | candidate |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. Form needs a live paid x402 route; x402 rule applies. |
+| 306 | [Agent Tools Cloud](https://agent-tools.cloud) | AI/agent directory (x402, MCP, A2A) | Free with automated probing and review, no badge. | unconfirmed | contact email | yes / maybe | candidate |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. Probes live x402/MCP endpoints; x402 rule applies. |
+| 307 | [Agent402 Tools](https://agent402.tools) | AI/agent directory (x402) | Free, no badge. | site links use noopener only | no | yes / maybe | candidate |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. Lists x402 seller endpoints; x402 rule applies. |
+| 308 | [Spacegraph](https://spacegraph.com) | GIS/EO marketplace | Free account to claim an organisation profile; adding solution listings needs a paid Partnership plan. Never pay without approval. | unconfirmed | yes (email) | yes / yes | candidate |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. |
+| 309 | [TrafficDirectory.org](https://trafficdirectory.org) | General web directory | Free regular listing; optional paid featured. Never pay without approval. | yes (latest listings have no nofollow) | no | yes / yes | candidate |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. |
+| 310 | [Infomarine](https://infomarine.eu) | Maritime directory | Paid only, from EUR 25/year. Never pay without approval. | unknown | unknown | no / yes | paid-only |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. |
