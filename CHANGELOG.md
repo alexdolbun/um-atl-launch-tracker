@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-19
+- `OpenHunt.dev`: browser check found OAuth-only sign-in (Google/LinkedIn/GitHub/Facebook/Apple; no email login) -> marked `pending-user`, nothing submitted.
 - Reviewed `OpenHunt.dev` (separate from OpenHunts; AI product launch platform with weekly rankings; `/launch` form is client-rendered so tier, badge and link rules need a browser check) -> marked `queued`, nothing submitted.
 - `TrafficDirectory.org`: UM submitted on the free regular listing (Science and Technology) -> `in review`.
 - Reviewed `TrafficDirectory.org` (`/submit.php`: free listing form, no account, reCAPTCHA, no reciprocal/badge/upvote gate seen; general web directory, low topical fit) -> marked `queued` for browser submission, nothing submitted.
