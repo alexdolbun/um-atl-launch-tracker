@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-19
+- TinyLaunchpad signed in via email magic link and marked `pending-user` (Step 1 requires Country).
 - MakerMove moved to `paid-only` (from $10 at `/tools/form`).
 - MakerMove reviewed: tool form with email/password sign-up; queued for browser submission.
 - Resource.fyi reviewed: free tier is nofollow and sign-in is Google/GitHub only; set to pending-user.
