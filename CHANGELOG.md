@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-20
+- SuperPublic marked `pending-user` (requires domain ownership verification).
+
 ## 2026-12-19
 - TinyLaunchpad signed in via email magic link and marked `pending-user` (Step 1 requires Country).
 - MakerMove moved to `paid-only` (from $10 at `/tools/form`).
