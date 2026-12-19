@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-19
+- Reviewed `Freight AI Stack` (`/get-listed/`: targets commercial freight/logistics execution SaaS and asks for work email, buyer profile, pricing, and integrations -> marked `skipped`, nothing submitted) and `Findly.tools` (`/pricing`: Free `$0` DR 83 dofollow listing requires a site badge, unpublished if removed; Premium `$29` skips badge -> marked `badge-required`, nothing submitted).
 - Submitted `ArcticTradeLanes $ATL` to `CLAPSTORM` (free, `Analytics & Data`, this round, no badge required); live immediately at `https://www.clapstorm.com/p/arctictradelanes-atl` (`nofollow ugc` for now; permanent `dofollow` if it finishes the round in the storm).
 
 ## 2026-12-18
