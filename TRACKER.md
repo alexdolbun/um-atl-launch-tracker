@@ -14,11 +14,11 @@ Regenerate this file with `python3 render_tracker.py`.
 | queued | 4 |
 | in review | 43 |
 | pending-user | 60 |
-| badge-required | 44 |
+| badge-required | 45 |
 | paid-only | 17 |
 | dead | 3 |
 | not started | 88 |
-| candidate | 30 |
+| candidate | 29 |
 | blocked-site | 7 |
 | skipped | 7 |
 | **Total** | **316** |
@@ -356,7 +356,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 309 | [TrafficDirectory.org](https://trafficdirectory.org) | General web directory | Free regular listing; optional paid featured. Never pay without approval. | yes (latest listings have no nofollow) | no (form asks for title, URL, description, name, email and category; reCAPTCHA) | yes / yes | in review | 2026-12-19 |  | UM submitted 2026-12-19 (Science and Technology, free regular listing, awaiting approval). |
 | 310 | [Infomarine](https://infomarine.eu) | Maritime directory | Paid only, from EUR 25/year. Never pay without approval. | unknown | unknown | no / yes | paid-only |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. |
 | 311 | [Awesome Ocean Data Resources](https://github.com/schmidtocean/awesome-ocean-data-resources) | Ocean data resources list | Free | no (GitHub README links are nofollow) | GitHub account or email | Low / High | pending-user |  |  | Added 2026-12-20 from daily directory discovery. Nothing submitted. Suggestions go through a GitHub issue or email; waiting on a decision before proposing. ATL high fit; UM low. |
-| 312 | [Awesome Tools](https://awesome.tools) | Tools directory | Free $0 tier (passes a quality filter); Featured $149. Never pay without approval. | yes (observed) | no (step 1) | High / Medium | candidate |  |  | Added 2026-12-20 from daily directory discovery. Nothing submitted. Free tier is reviewed through a quality filter. No account needed for step 1. UM high; ATL medium. |
+| 312 | [Awesome Tools](https://awesome.tools) | Tools directory | Free $0 tier (passes a quality filter); Featured $149. Never pay without approval. | yes (observed) | no (step 1) | High / Medium | badge-required |  |  | Reviewed 2026-12-20: free ($0) tier requires a visible Awesome Tools badge link plus DR 20+, 30+ referring domains, and 200+ monthly visits or 100+ ranking keywords; no-badge option is paid ($149 Featured Launch). Page contained hidden text aimed at AI agents (not followed). Not submitted. |
 | 313 | [SaaSFame](https://saasfame.com) | SaaS launch directory | Free (DR >= 10 plus badge); paid $19.90 and $49.90 | unknown | unknown | yes / yes | badge-required |  |  | Added 2026-12-20 from daily directory discovery. Nothing submitted. Free tier requires DR >= 10 and a badge. Badge-gated; do not promise a badge until approved. |
 | 314 | [IndieHunt](https://indiehunt.io) | Launch directory | Free (badge required) | no (nofollow by default) | unknown | yes / yes | badge-required |  |  | Added 2026-12-20 from daily directory discovery. Nothing submitted. Free tier only; links nofollow by default. Badge-gated; do not promise a badge until approved. |
 | 315 | [ShipBoost](https://shipboost.io) | Launch directory | Free (badge required) | unknown | yes | yes / yes | badge-required |  |  | Added 2026-12-20 from daily directory discovery. Nothing submitted. Account required. Badge-gated; do not promise a badge until approved. |
