@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-20
+- Reviewed EU-Startups and marked it `pending-user` (Add Listing is behind a login wall on the paid CLUB membership path; listings show European country, city and founding-year fields).
 - DappRadar reviewed and marked `blocked-site` (`/developers` redirects to homepage and `/submit-a-project` has an empty form container).
 - Freight Agent Index reviewed and marked `skipped`: email-only submission and narrow freight-forwarding AI tool categories that do not fit ATL.
 - Reviewed Slashdot Software and marked it `pending-user`: its Add Your Software link uses SourceForge's shared vendor request form, which syndicates free listings to Slashdot.
