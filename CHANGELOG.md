@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-20
+- Reviewed SaaS AI Tools and marked it `pending-user`: listing tiers sit behind login and registration requires a mandatory marketing/newsletter opt-in checkbox.
 - Reviewed Awesome Tools and marked it `badge-required`: free tier requires a visible badge link plus DR 20+/traffic thresholds; no-badge option is $149.
 - Added 6 discovery entries: Awesome Ocean Data Resources (`pending-user`), Awesome Tools (`candidate`), and SaaSFame, IndieHunt, ShipBoost and ufind.best (`badge-required`). AB//LABS Maritime & Supply Chain OSINT Tools was already listed.
 - Reviewed EU-Startups and marked it `pending-user` (Add Listing is behind a login wall on the paid CLUB membership path; listings show European country, city and founding-year fields).
