@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-21
+- Reviewed StartupRanking and marked it `pending-user`: add-startup path redirects to OAuth-only login (Google, Facebook, LinkedIn, X), free tier has an 80+ day review queue with no website reference link, and paid Basic ($49) / Premium ($99) listing links are `nofollow`.
+
 ## 2026-12-20
 - Reviewed StartupTracker and marked it `blocked-site`: `/discover` search is behind login and email/password sign-up fails with `403 Forbidden`.
 - Rechecked Paggu and moved it to `blocked-site`: `/submit-your-startup/` still says Startup Submissions Are Temporarily Closed with no submit form.
