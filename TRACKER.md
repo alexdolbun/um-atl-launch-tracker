@@ -17,9 +17,9 @@ Regenerate this file with `python3 render_tracker.py`.
 | badge-required | 40 |
 | paid-only | 17 |
 | dead | 3 |
-| not started | 90 |
+| not started | 89 |
 | candidate | 29 |
-| blocked-site | 6 |
+| blocked-site | 7 |
 | skipped | 7 |
 | **Total** | **310** |
 
@@ -180,7 +180,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 133 | [Geospatial Intelligence Library](https://github.com/neonpangolin/geospatial-intelligence-library) | OSINT | Free (GitHub issue or PR) | yes | yes | yes / yes | not started |  |  | Curated geospatial-intelligence / geolocation OSINT list (repo loaded 200). Read the README for how they accept additions. Strong topical overlap with both products. |
 | 134 | [CoinMarketCap](https://coinmarketcap.com) | Crypto/web3 | Free tier (slow, no SLA); paid/priority options may exist — read current listings criteria | unknown | yes | yes / yes | not started |  |  | Official request form loaded 200. Criteria require a functional website, block explorer, and active trading on at least one CMC-tracked exchange with material volume. Do not submit until $UM / $ATL actually meet that bar. Free-tier timing can be days to much longer. Read https://support.coinmarketcap.com/hc/en-us/articles/360043659351-Listings-Criteria first. |
 | 135 | [CoinGecko](https://www.coingecko.com) | Crypto/web3 | Regular review free (up to about 5 days stated); Fast Pass is paid (confirm current price) | unknown | yes | yes / yes | not started |  |  | Partner form loaded 200. Must be tradable on a CoinGecko-tracked exchange (or use Preview Listing if unlaunched). Requires a public verification post from an official social account. Guide: https://support.coingecko.com/articles/9489827481-how-to-list-a-new-cryptocurrency-on-coingecko. $UM appears on the UnicornsMap homepage with a Base / Bankr.bot / Doppler cost display — still confirm exchange eligibility before filing. |
-| 136 | [DappRadar](https://dappradar.com) | Crypto/web3 | Free | unknown | yes | yes / yes | not started |  |  | Official: create a Developer Dashboard account, then submit a dapp or other Web3 project. Logo 250x250 PNG/JPG, short description <=160 chars, full description, optional 3 screenshots and a YouTube link. Non-dapps skip contract fields. |
+| 136 | [DappRadar](https://dappradar.com) | Crypto/web3 | Free | unknown | yes | yes / yes | blocked-site |  |  | Reviewed 2026-12-20: /developers and /dashboard redirect to homepage; /submit-a-project renders an empty form container with no submission fields or sign-in flow. Not submitted. |
 | 137 | [DefiLlama](https://defillama.com) | Crypto/web3 | Free (must meet their listing rules) | unknown | unknown | yes / yes | not started |  |  | Docs submit page loaded 200. DefiLlama lists TVL/fees-style DeFi and related protocols — only submit if $UM or $ATL has on-chain activity that fits their categories. Read the docs before filing. |
 | 138 | [DexScreener](https://dexscreener.com) | Crypto/web3 | Free / often automatic once a pool exists; paid profile upgrades may exist | unknown | no | yes / yes | not started |  |  | Homepage loaded 200. If $UM already has a Base liquidity pool, a pair page may already exist — search before submitting. Update socials/logo via their official update flow if needed. Not useful until there is a tradable pool. |
 | 139 | [GeckoTerminal](https://www.geckoterminal.com) | Crypto/web3 | No public submit form found. Pools typically appear automatically once on-chain liquidity exists, similar to DexScreener. Paid profile upgrades were not confirmed on the homepage. | unknown | no for a basic pool page (automatic); sign-in exists for other features | yes / no | not started |  |  | DEX tracker. Relevant for the $UM token once a public pool exists. Added 2026-12-05 from 2026 directory research and official pages checked the same day. Nothing submitted. |
