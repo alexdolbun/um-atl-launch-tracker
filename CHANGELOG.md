@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-20
+- Reviewed Slashdot Software and marked it `pending-user`: its Add Your Software link uses SourceForge's shared vendor request form, which syndicates free listings to Slashdot.
 - SuperPublic marked `pending-user` (requires domain ownership verification).
 
 ## 2026-12-19
