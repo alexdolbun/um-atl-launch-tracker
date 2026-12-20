@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-20
+- Freight Agent Index reviewed and marked `skipped`: email-only submission and narrow freight-forwarding AI tool categories that do not fit ATL.
 - Reviewed Slashdot Software and marked it `pending-user`: its Add Your Software link uses SourceForge's shared vendor request form, which syndicates free listings to Slashdot.
 - SuperPublic marked `pending-user` (requires domain ownership verification).
 
