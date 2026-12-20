@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-20
+- Reviewed SideProjectors and marked it `pending-user` (account created; `/submit/type` is gated behind email confirmation; sampled project links are `nofollow ugc`).
 - Reviewed 1000 Tools and marked it `paid-only` ($1 first month then $5.99/month, or $59.99/year; no free tier).
 - Reviewed TrendyStartups and marked it `pending-user` (submit form requires an HQ country with no Global/Worldwide option).
 - Reviewed SaaS AI Tools and marked it `pending-user`: listing tiers sit behind login and registration requires a mandatory marketing/newsletter opt-in checkbox.
