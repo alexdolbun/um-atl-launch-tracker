@@ -8,7 +8,7 @@ The full submission tracker is at [github.com/alexdolbun/um-atl-launch-tracker](
 
 This file is generated from that tracker's `data/directories.csv`. Costs, account rules and link attributes change, so check the official site before you submit. The list does not authorize payment or badge placement.
 
-**310 directories** are in the table below.
+**316 directories** are in the table below.
 
 | Name | URL | Category | Cost | Dofollow | Account | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -322,3 +322,9 @@ This file is generated from that tracker's `data/directories.csv`. Costs, accoun
 | [Spacegraph](https://spacegraph.com) | https://spacegraph.com | GIS/EO marketplace | Free account; FAQ says providers can add a solution for review. Paid plan details not public. | unconfirmed | yes (email/password or Google, Apple, LinkedIn, Microsoft) | Space-tech/satellite-data marketplace; requires provider org profile, satellite-data details, and DPA at sign-up. |
 | [TrafficDirectory.org](https://trafficdirectory.org) | https://trafficdirectory.org | General web directory | Free regular listing; optional paid featured. Never pay without approval. | yes (latest listings have no nofollow) | no (form asks for title, URL, description, name, email and category; reCAPTCHA) |  |
 | [Infomarine](https://infomarine.eu) | https://infomarine.eu | Maritime directory | Paid only, from EUR 25/year. Never pay without approval. | unknown | unknown | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. |
+| [Awesome Ocean Data Resources](https://github.com/schmidtocean/awesome-ocean-data-resources) | https://github.com/schmidtocean/awesome-ocean-data-resources | Ocean data resources list | Free | no (GitHub README links are nofollow) | GitHub account or email | Added 2026-12-20 from daily directory discovery. Nothing submitted. ATL high fit; UM low. |
+| [Awesome Tools](https://awesome.tools) | https://awesome.tools | Tools directory | Free $0 tier (passes a quality filter); Featured $149. Never pay without approval. | yes (observed) | no (step 1) | Added 2026-12-20 from daily directory discovery. Nothing submitted. Free tier is reviewed through a quality filter. No account needed for step 1. UM high; ATL medium. |
+| [SaaSFame](https://saasfame.com) | https://saasfame.com | SaaS launch directory | Free (DR >= 10 plus badge); paid $19.90 and $49.90 | unknown | unknown | Added 2026-12-20 from daily directory discovery. Nothing submitted. Free tier requires DR >= 10 and a badge. Badge-gated; do not promise a badge until approved. |
+| [IndieHunt](https://indiehunt.io) | https://indiehunt.io | Launch directory | Free (badge required) | no (nofollow by default) | unknown | Added 2026-12-20 from daily directory discovery. Nothing submitted. Free tier only; links nofollow by default. Badge-gated; do not promise a badge until approved. |
+| [ShipBoost](https://shipboost.io) | https://shipboost.io | Launch directory | Free (badge required) | unknown | yes | Added 2026-12-20 from daily directory discovery. Nothing submitted. Account required. Badge-gated; do not promise a badge until approved. |
+| [ufind.best](https://ufind.best) | https://ufind.best | Product directory | Free requires a verified badge | unknown | unknown | Added 2026-12-20 from daily directory discovery. Nothing submitted. Free listing requires a verified badge. Badge-gated; do not promise a badge until approved. |
