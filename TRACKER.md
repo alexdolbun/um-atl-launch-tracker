@@ -6,22 +6,22 @@ Full ranked list of startup launch and backlink directories for
 Source of truth for the table is [`data/directories.csv`](data/directories.csv).
 Regenerate this file with `python3 render_tracker.py`.
 
-**310 directories** in the current ranked list.
+**316 directories** in the current ranked list.
 
 | Status | Count |
 | --- | ---: |
 | listed | 13 |
 | queued | 4 |
 | in review | 43 |
-| pending-user | 59 |
-| badge-required | 40 |
+| pending-user | 60 |
+| badge-required | 44 |
 | paid-only | 17 |
 | dead | 3 |
 | not started | 88 |
-| candidate | 29 |
+| candidate | 30 |
 | blocked-site | 7 |
 | skipped | 7 |
-| **Total** | **310** |
+| **Total** | **316** |
 
 ## Legend
 
@@ -355,3 +355,9 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 308 | [Spacegraph](https://spacegraph.com) | GIS/EO marketplace | Free account; FAQ says providers can add a solution for review. Paid plan details not public. | unconfirmed | yes (email/password or Google, Apple, LinkedIn, Microsoft) | yes / yes | pending-user |  |  | Space-tech/satellite-data marketplace; requires provider org profile, satellite-data details, and DPA at sign-up. |
 | 309 | [TrafficDirectory.org](https://trafficdirectory.org) | General web directory | Free regular listing; optional paid featured. Never pay without approval. | yes (latest listings have no nofollow) | no (form asks for title, URL, description, name, email and category; reCAPTCHA) | yes / yes | in review | 2026-12-19 |  | UM submitted 2026-12-19 (Science and Technology, free regular listing, awaiting approval). |
 | 310 | [Infomarine](https://infomarine.eu) | Maritime directory | Paid only, from EUR 25/year. Never pay without approval. | unknown | unknown | no / yes | paid-only |  |  | Added 2026-12-19 from daily directory discovery after a live-page check. Nothing submitted. |
+| 311 | [Awesome Ocean Data Resources](https://github.com/schmidtocean/awesome-ocean-data-resources) | Ocean data resources list | Free | no (GitHub README links are nofollow) | GitHub account or email | Low / High | pending-user |  |  | Added 2026-12-20 from daily directory discovery. Nothing submitted. Suggestions go through a GitHub issue or email; waiting on a decision before proposing. ATL high fit; UM low. |
+| 312 | [Awesome Tools](https://awesome.tools) | Tools directory | Free $0 tier (passes a quality filter); Featured $149. Never pay without approval. | yes (observed) | no (step 1) | High / Medium | candidate |  |  | Added 2026-12-20 from daily directory discovery. Nothing submitted. Free tier is reviewed through a quality filter. No account needed for step 1. UM high; ATL medium. |
+| 313 | [SaaSFame](https://saasfame.com) | SaaS launch directory | Free (DR >= 10 plus badge); paid $19.90 and $49.90 | unknown | unknown | yes / yes | badge-required |  |  | Added 2026-12-20 from daily directory discovery. Nothing submitted. Free tier requires DR >= 10 and a badge. Badge-gated; do not promise a badge until approved. |
+| 314 | [IndieHunt](https://indiehunt.io) | Launch directory | Free (badge required) | no (nofollow by default) | unknown | yes / yes | badge-required |  |  | Added 2026-12-20 from daily directory discovery. Nothing submitted. Free tier only; links nofollow by default. Badge-gated; do not promise a badge until approved. |
+| 315 | [ShipBoost](https://shipboost.io) | Launch directory | Free (badge required) | unknown | yes | yes / yes | badge-required |  |  | Added 2026-12-20 from daily directory discovery. Nothing submitted. Account required. Badge-gated; do not promise a badge until approved. |
+| 316 | [ufind.best](https://ufind.best) | Product directory | Free requires a verified badge | unknown | unknown | yes / yes | badge-required |  |  | Added 2026-12-20 from daily directory discovery. Nothing submitted. Free listing requires a verified badge. Badge-gated; do not promise a badge until approved. |
