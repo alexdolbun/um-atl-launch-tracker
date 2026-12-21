@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-21
+- Marked FOSS4G Observatory `skipped`: open-source-only observatory, and UM-Radar has no open-source licence.
 - Reviewed Open Launch and marked it `paid-only`: Free Launch ($0) is marked "Fully booked" into 2027 (and its dofollow link requires top-3 + badge), leaving only paid slots ($12 Premium Launch, $59 SEO Growth Package).
 - Reviewed Indie Hacker Stacks and marked it `paid-only`: `/pricing` lists only Pro at $9 USD (was $25) for 1 product lifetime placement with no free tier; "Add your product stack" opens a Clerk sign-in modal.
 - Reviewed StartupRanking and marked it `pending-user`: add-startup path redirects to OAuth-only login (Google, Facebook, LinkedIn, X), free tier has an 80+ day review queue with no website reference link, and paid Basic ($49) / Premium ($99) listing links are `nofollow`.
