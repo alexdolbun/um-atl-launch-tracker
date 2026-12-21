@@ -8,7 +8,7 @@ The full submission tracker is at [github.com/alexdolbun/um-atl-launch-tracker](
 
 This file is generated from that tracker's `data/directories.csv`. Costs, account rules and link attributes change, so check the official site before you submit. The list does not authorize payment or badge placement.
 
-**316 directories** are in the table below.
+**324 directories** are in the table below.
 
 | Name | URL | Category | Cost | Dofollow | Account | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -328,3 +328,11 @@ This file is generated from that tracker's `data/directories.csv`. Costs, accoun
 | [IndieHunt](https://indiehunt.io) | https://indiehunt.io | Launch directory | Free (badge required) | no (nofollow by default) | unknown | Added 2026-12-20 from daily directory discovery. Nothing submitted. Free tier only; links nofollow by default. Badge-gated; do not promise a badge until approved. |
 | [ShipBoost](https://shipboost.io) | https://shipboost.io | Launch directory | Free (badge required) | unknown | yes | Added 2026-12-20 from daily directory discovery. Nothing submitted. Account required. Badge-gated; do not promise a badge until approved. |
 | [ufind.best](https://ufind.best) | https://ufind.best | Product directory | Free requires a verified badge | unknown | unknown | Added 2026-12-20 from daily directory discovery. Nothing submitted. Free listing requires a verified badge. Badge-gated; do not promise a badge until approved. |
+| [AZN8](https://azn8.com) | https://azn8.com | Launch directory | Free | unknown | yes | Added 2026-12-21 from directory discovery. Nothing submitted. Email or Google account. |
+| [Wever Labs Agent Directory](https://weverlabs.com/directory/) | https://weverlabs.com/directory/ | AI agent directory | Free | unknown | no | Added 2026-12-21 from directory discovery. Nothing submitted. No account needed. UM fit only. |
+| [Listmaro](https://listmaro.com) | https://listmaro.com | Launch directory | Free weekly; $9 featured | only with badge | yes | Added 2026-12-21 from directory discovery. Nothing submitted. Free tier needs badge for dofollow. |
+| [Startup Planet](https://startupplanet.site) | https://startupplanet.site | Startup directory | Free | unknown | unknown | Added 2026-12-21 from directory discovery. Nothing submitted. |
+| [BAiSED Agent Directory](https://baised.dev/agents) | https://baised.dev/agents | AI agent directory | Free | unknown | unknown | Added 2026-12-21 from directory discovery. Nothing submitted. API-only submission. UM fit only. |
+| [clawde.co](https://clawde.co) | https://clawde.co | AI agent registry | Gas only | unknown | wallet | Added 2026-12-21 from directory discovery. Nothing submitted. Wallet registration on Base. UM fit only. |
+| [TheSaaSDir](https://thesaasdir.com) | https://thesaasdir.com | SaaS directory | Free (badge required) or $19/year | unknown | no | Added 2026-12-21 from directory discovery. Nothing submitted. Free tier needs badge. |
+| [Awesome Earth Observation Code](https://github.com/acgeospatial/awesome-earthobservation-code) | https://github.com/acgeospatial/awesome-earthobservation-code | GitHub awesome list | Free | unknown | GitHub | Added 2026-12-21 from directory discovery. Nothing submitted. GitHub PR list. |
