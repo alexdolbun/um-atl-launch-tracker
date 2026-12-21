@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-21
+- Reviewed Dang.ai and marked it `badge-required`: the free listing needs a crawlable backlink to dang.ai plus an email-sign-in account (up to 4 weeks review); otherwise Basic $49 or Pro $30 setup then $19/mo.
 - Marked FOSS4G Observatory `skipped`: open-source-only observatory, and UM-Radar has no open-source licence.
 - Reviewed Open Launch and marked it `paid-only`: Free Launch ($0) is marked "Fully booked" into 2027 (and its dofollow link requires top-3 + badge), leaving only paid slots ($12 Premium Launch, $59 SEO Growth Package).
 - Reviewed Indie Hacker Stacks and marked it `paid-only`: `/pricing` lists only Pro at $9 USD (was $25) for 1 product lifetime placement with no free tier; "Add your product stack" opens a Clerk sign-in modal.
