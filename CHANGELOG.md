@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-21
+- Reviewed AZN8 and marked it "queued" for UM and ATL: free listing (one per domain), email account, no badge or captcha, followed link; required fields are name, URL and tagline.
 - Reviewed Startup Planet and marked it "pending-user": free form with no account or badge, but country, state/region and city are required.
 - Reviewed Wever Labs Agent Directory and marked it `queued` for UM: free visible form with no account, badge or payment; MCP endpoint is optional.
 - Added 8 new `candidate` directories from discovery (nothing submitted): AZN8, Wever Labs Agent Directory, Listmaro, Startup Planet, BAiSED Agent Directory, clawde.co, TheSaaSDir, Awesome Earth Observation Code. Launch Llama was already tracked.
