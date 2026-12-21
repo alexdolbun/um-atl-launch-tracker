@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-21
+- Reviewed Wever Labs Agent Directory and marked it `queued` for UM: free visible form with no account, badge or payment; MCP endpoint is optional.
 - Added 8 new `candidate` directories from discovery (nothing submitted): AZN8, Wever Labs Agent Directory, Listmaro, Startup Planet, BAiSED Agent Directory, clawde.co, TheSaaSDir, Awesome Earth Observation Code. Launch Llama was already tracked.
 - Reviewed Dang.ai and marked it `badge-required`: the free listing needs a crawlable backlink to dang.ai plus an email-sign-in account (up to 4 weeks review); otherwise Basic $49 or Pro $30 setup then $19/mo.
 - Marked FOSS4G Observatory `skipped`: open-source-only observatory, and UM-Radar has no open-source licence.

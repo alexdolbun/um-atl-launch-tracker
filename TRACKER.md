@@ -11,14 +11,14 @@ Regenerate this file with `python3 render_tracker.py`.
 | Status | Count |
 | --- | ---: |
 | listed | 13 |
-| queued | 4 |
+| queued | 5 |
 | in review | 43 |
 | pending-user | 64 |
 | badge-required | 46 |
 | paid-only | 20 |
 | dead | 3 |
 | not started | 77 |
-| candidate | 37 |
+| candidate | 36 |
 | blocked-site | 9 |
 | skipped | 8 |
 | **Total** | **324** |
@@ -362,7 +362,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 315 | [ShipBoost](https://shipboost.io) | Launch directory | Free (badge required) | unknown | yes | yes / yes | badge-required |  |  | Added 2026-12-20 from daily directory discovery. Nothing submitted. Account required. Badge-gated; do not promise a badge until approved. |
 | 316 | [ufind.best](https://ufind.best) | Product directory | Free requires a verified badge | unknown | unknown | yes / yes | badge-required |  |  | Added 2026-12-20 from daily directory discovery. Nothing submitted. Free listing requires a verified badge. Badge-gated; do not promise a badge until approved. |
 | 317 | [AZN8](https://azn8.com) | Launch directory | Free | unknown | yes | yes / yes | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. Email or Google account. |
-| 318 | [Wever Labs Agent Directory](https://weverlabs.com/directory/) | AI agent directory | Free | unknown | no | yes / no | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. No account needed. UM fit only. |
+| 318 | [Wever Labs Agent Directory](https://weverlabs.com/directory/) | AI agent directory | Free | unknown | no | yes / no | queued |  |  | Reviewed 2026-12-21. Free visible form, no account, badge or payment. Fields: name, website, one-line description (300 chars), category, service access, contact email; MCP endpoint optional. UM fit only. |
 | 319 | [Listmaro](https://listmaro.com) | Launch directory | Free weekly; $9 featured | only with badge | yes | yes / yes | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. Free tier needs badge for dofollow. |
 | 320 | [Startup Planet](https://startupplanet.site) | Startup directory | Free | unknown | unknown | yes / yes | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. |
 | 321 | [BAiSED Agent Directory](https://baised.dev/agents) | AI agent directory | Free | unknown | unknown | yes / no | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. API-only submission. UM fit only. |
