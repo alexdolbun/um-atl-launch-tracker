@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-21
+- AZN8: ArcticTradeLanes $ATL live at https://azn8.com/listing/arctictradelanes-atl (free, followed link, no badge); both projects now listed.
 - AZN8: UnicornsMap $UM Radar live at https://azn8.com/listing/unicornsmap-um-radar (free, followed link, no badge); status set to "listed", ATL queued next.
 - Reviewed AZN8 and marked it "queued" for UM and ATL: free listing (one per domain), email account, no badge or captcha, followed link; required fields are name, URL and tagline.
 - Reviewed Startup Planet and marked it "pending-user": free form with no account or badge, but country, state/region and city are required.
