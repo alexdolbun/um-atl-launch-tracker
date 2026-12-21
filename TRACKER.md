@@ -10,8 +10,8 @@ Regenerate this file with `python3 render_tracker.py`.
 
 | Status | Count |
 | --- | ---: |
-| listed | 13 |
-| queued | 6 |
+| listed | 14 |
+| queued | 5 |
 | in review | 43 |
 | pending-user | 65 |
 | badge-required | 46 |
@@ -361,7 +361,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 314 | [IndieHunt](https://indiehunt.io) | Launch directory | Free (badge required) | no (nofollow by default) | unknown | yes / yes | badge-required |  |  | Added 2026-12-20 from daily directory discovery. Nothing submitted. Free tier only; links nofollow by default. Badge-gated; do not promise a badge until approved. |
 | 315 | [ShipBoost](https://shipboost.io) | Launch directory | Free (badge required) | unknown | yes | yes / yes | badge-required |  |  | Added 2026-12-20 from daily directory discovery. Nothing submitted. Account required. Badge-gated; do not promise a badge until approved. |
 | 316 | [ufind.best](https://ufind.best) | Product directory | Free requires a verified badge | unknown | unknown | yes / yes | badge-required |  |  | Added 2026-12-20 from daily directory discovery. Nothing submitted. Free listing requires a verified badge. Badge-gated; do not promise a badge until approved. |
-| 317 | [AZN8](https://azn8.com) | Launch directory | Free | yes | yes | yes / yes | queued |  |  | Reviewed 2026-12-21. Free listing, one per domain; email account; no badge, no captcha; followed link. Required: name, URL, tagline. Nothing submitted yet. |
+| 317 | [AZN8](https://azn8.com) | Launch directory | Free | yes (no rel attribute on outbound link) | yes | yes / yes | listed | 2026-12-21 |  | UM live at https://azn8.com/listing/unicornsmap-um-radar (2026-12-21); free, no badge, followed link (no rel on outbound link). ATL queued next (one listing per domain). |
 | 318 | [Wever Labs Agent Directory](https://weverlabs.com/directory/) | AI agent directory | Free | unknown | no | yes / no | queued |  |  | Reviewed 2026-12-21. Free visible form, no account, badge or payment. Fields: name, website, one-line description (300 chars), category, service access, contact email; MCP endpoint optional. UM fit only. |
 | 319 | [Listmaro](https://listmaro.com) | Launch directory | Free weekly; $9 featured | only with badge | yes | yes / yes | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. Free tier needs badge for dofollow. |
 | 320 | [Startup Planet](https://startupplanet.site) | Startup directory | Free | yes | no | yes / yes | pending-user |  |  | Reviewed 2026-12-21. Free listing form: website, name, description, sector, founder email, plus required country, state/region and city. No account, captcha or badge seen. Free listing links appear followed; sponsored spots are nofollow. Nothing submitted. |
