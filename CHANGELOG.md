@@ -1,6 +1,8 @@
 # Changelog
 
 ## 2026-12-21
+
+- GeoAtlas MEA (risegeouae.ae) marked dead: the domain now redirects to an equipment supplier site with no directory or submission form.
 - AZN8: ArcticTradeLanes $ATL live at https://azn8.com/listing/arctictradelanes-atl (free, followed link, no badge); both projects now listed.
 - AZN8: UnicornsMap $UM Radar live at https://azn8.com/listing/unicornsmap-um-radar (free, followed link, no badge); status set to "listed", ATL queued next.
 - Reviewed AZN8 and marked it "queued" for UM and ATL: free listing (one per domain), email account, no badge or captcha, followed link; required fields are name, URL and tagline.
