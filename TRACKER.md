@@ -13,12 +13,12 @@ Regenerate this file with `python3 render_tracker.py`.
 | listed | 13 |
 | queued | 5 |
 | in review | 43 |
-| pending-user | 64 |
+| pending-user | 65 |
 | badge-required | 46 |
 | paid-only | 20 |
 | dead | 3 |
 | not started | 77 |
-| candidate | 36 |
+| candidate | 35 |
 | blocked-site | 9 |
 | skipped | 8 |
 | **Total** | **324** |
@@ -364,7 +364,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 317 | [AZN8](https://azn8.com) | Launch directory | Free | unknown | yes | yes / yes | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. Email or Google account. |
 | 318 | [Wever Labs Agent Directory](https://weverlabs.com/directory/) | AI agent directory | Free | unknown | no | yes / no | queued |  |  | Reviewed 2026-12-21. Free visible form, no account, badge or payment. Fields: name, website, one-line description (300 chars), category, service access, contact email; MCP endpoint optional. UM fit only. |
 | 319 | [Listmaro](https://listmaro.com) | Launch directory | Free weekly; $9 featured | only with badge | yes | yes / yes | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. Free tier needs badge for dofollow. |
-| 320 | [Startup Planet](https://startupplanet.site) | Startup directory | Free | unknown | unknown | yes / yes | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. |
+| 320 | [Startup Planet](https://startupplanet.site) | Startup directory | Free | yes | no | yes / yes | pending-user |  |  | Reviewed 2026-12-21. Free listing form: website, name, description, sector, founder email, plus required country, state/region and city. No account, captcha or badge seen. Free listing links appear followed; sponsored spots are nofollow. Nothing submitted. |
 | 321 | [BAiSED Agent Directory](https://baised.dev/agents) | AI agent directory | Free | unknown | unknown | yes / no | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. API-only submission. UM fit only. |
 | 322 | [clawde.co](https://clawde.co) | AI agent registry | Gas only | unknown | wallet | yes / no | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. Wallet registration on Base. UM fit only. |
 | 323 | [TheSaaSDir](https://thesaasdir.com) | SaaS directory | Free (badge required) or $19/year | unknown | no | yes / yes | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. Free tier needs badge. |
