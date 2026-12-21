@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-21
+- Added 8 new `candidate` directories from discovery (nothing submitted): AZN8, Wever Labs Agent Directory, Listmaro, Startup Planet, BAiSED Agent Directory, clawde.co, TheSaaSDir, Awesome Earth Observation Code. Launch Llama was already tracked.
 - Reviewed Dang.ai and marked it `badge-required`: the free listing needs a crawlable backlink to dang.ai plus an email-sign-in account (up to 4 weeks review); otherwise Basic $49 or Pro $30 setup then $19/mo.
 - Marked FOSS4G Observatory `skipped`: open-source-only observatory, and UM-Radar has no open-source licence.
 - Reviewed Open Launch and marked it `paid-only`: Free Launch ($0) is marked "Fully booked" into 2027 (and its dofollow link requires top-3 + badge), leaving only paid slots ($12 Premium Launch, $59 SEO Growth Package).
