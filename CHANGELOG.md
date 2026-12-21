@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-21
+- Reviewed Indie Hacker Stacks and marked it `paid-only`: `/pricing` lists only Pro at $9 USD (was $25) for 1 product lifetime placement with no free tier; "Add your product stack" opens a Clerk sign-in modal.
 - Reviewed StartupRanking and marked it `pending-user`: add-startup path redirects to OAuth-only login (Google, Facebook, LinkedIn, X), free tier has an 80+ day review queue with no website reference link, and paid Basic ($49) / Premium ($99) listing links are `nofollow`.
 
 ## 2026-12-20
