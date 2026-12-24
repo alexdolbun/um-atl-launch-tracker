@@ -15,9 +15,9 @@ Regenerate this file with `python3 render_tracker.py`.
 | in review | 43 |
 | pending-user | 65 |
 | badge-required | 46 |
-| paid-only | 20 |
+| paid-only | 21 |
 | dead | 4 |
-| not started | 77 |
+| not started | 76 |
 | candidate | 33 |
 | blocked-site | 9 |
 | skipped | 8 |
@@ -116,7 +116,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 69 | [Startups List](https://startups-list.com) | Startup directory | Online submissions are paused; the /submit page suggests contacting the editorial team (checked 2026-12-07). | unknown | no | yes / yes | not started |  |  | Form loaded 200. DR/traffic unknown. Checked the official /submit page on 2026-12-07: it says "Online submissions are paused" and suggests contacting the editorial team. Nothing submitted. |
 | 70 | [Startups.fm](https://startups.fm) | Startup directory | Paid, £49 (AgentLaunch; confirm at checkout) | yes | no | yes / yes | not started |  |  | AgentLaunch: ~3K visits/mo, DR 49, paid, dofollow. Form loaded 200. |
 | 71 | [DailyPings](https://dailypings.com) | Launch directory | Free with badge (often same-day) | yes | unknown | yes / yes | not started |  |  | Submitium listed DailyPings as free dofollow with badge, same-day. Homepage loaded 200. Confirm current submit path. |
-| 72 | [Indie Page](https://indiepa.ge) | Community | Free / freemium profile page (confirm on site) | unknown | yes | yes / yes | not started |  |  | Showcase page for indie products, not a classic launch board. Homepage loaded 200. |
+| 72 | [Indie Page](https://indiepa.ge) | Community | Free to build; going live needs a paid plan: 1-Year Pass $25 USD or Lifetime Deal $45 USD (one-time, no subscription) | paid pages: followed startup links; non-premium pages: startup links rel="nofollow noopener" | yes (email sign-in link, Google or Twitter/X) | yes / yes | paid-only |  |  | Showcase page for indie products, not a classic launch board. Homepage loaded 200. Checked 2026-12-25 (paced, read-only): maker profile page (indiepa.ge/username) with a Startups Directory at /discover. Homepage pricing says "Build your Indie Page for free. Get the lifetime deal when you're ready to show it to the world!" and lists 1-Year Pass $25 USD (was $55) and Lifetime Deal $45 USD (was $75), both one-time with no subscription. The public profile code shows non-premium pages an "Upgrade your account to deploy your Indie Page" screen (owner preview: "Preview of your Indie Page. Deploy to go live"), and non-premium startup links use rel="nofollow noopener". Sign-in offers email link, Google or Twitter/X. Claim box asks only for a username (2-20 characters). No badge or backlink requirement seen. Nothing submitted or paid. Marked paid-only. |
 | 73 | [1000 Tools](https://1000.tools) | Startup directory | Paid only ($1 first month then $5.99/mo, or $59.99/yr; charged after acceptance) | unknown | yes (email-only passwordless login/signup) | yes / yes | paid-only |  |  | Reviewed 2026-12-20: Submit redirects to /signup with paid plans only ($1 first month then $5.99/month, or $59.99/year; charged once reviewed and accepted). No free listing tier. Nothing submitted. |
 | 74 | [Toolify](https://www.toolify.ai) | AI/agent directory | Paid (commonly cited $99 one-time; confirm at checkout — FAQ price is not always in static HTML) | conditional | unknown | yes / no | not started |  |  | Official submit page (often bot-walled, 403 here) claims listing in the main list and Just Launched within 48 hours, and 'no less than 6 quality dofollow links' — their claim, not re-audited here. No confirmed free route. AI-tool fit for $UM Radar. |
 | 75 | [Futurepedia](https://www.futurepedia.io) | AI/agent directory | No public listing price or submit form as of 2026-12-02 | unknown | unknown | yes / no | not started |  |  | Homepage loaded 200. /submit-tool returned 404 (also reported 404 in mid/late Nov 2026 guides). Update-a-tool may exist for already-listed products. Do not pay a third party for access to a submit page the site does not publish. |

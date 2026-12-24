@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-25
+
+- Reviewed Indie Page (indiepa.ge) and marked it `paid-only`: the page can be built for free, but going live needs a paid plan (1-Year Pass $25 USD or Lifetime Deal $45 USD, one-time); non-premium startup links are `nofollow`. Nothing submitted or paid.
+
 ## 2026-12-21
 
 - GeoAtlas MEA (risegeouae.ae) marked dead: the domain now redirects to an equipment supplier site with no directory or submission form.
