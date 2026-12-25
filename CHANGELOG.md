@@ -2,6 +2,7 @@
 
 ## 2026-12-25
 
+- Reviewed Startup Benchmarks (startupbenchmarks.com) and marked it `pending-user`: /get-started and /submit lead to a login page that offers only Google sign-in, so the submission form is not visible before sign-in. FAQ says submitted products are reviewed before being added; no listing price, badge or backlink requirement, captcha or upvote requirement shown publicly; sampled product links are not marked nofollow. Neither project is listed. Nothing submitted.
 - VybeLabs (vybelabs.online): ArcticTradeLanes $ATL submitted 2026-12-25 for free editorial review; free, dofollow, no account or badge; UM and ATL both now in review.
 - VybeLabs (vybelabs.online): UnicornsMap $UM Radar submitted 2026-12-25 for free editorial review (AI agents and automation / AI Tool); free, dofollow, no account or badge; status set to "in review", ATL queued next.
 - Reviewed VybeLabs (vybelabs.online) and marked it `queued` for UM and ATL: free visible form, no account, captcha, badge or backlink; required fields are tool name, website/repo URL, category, type (AI Tool, Open API or GitHub Repo), short description and contact email; optional Featured listing is $49/mo. Neither project is listed. Nothing submitted.

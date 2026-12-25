@@ -13,12 +13,12 @@ Regenerate this file with `python3 render_tracker.py`.
 | listed | 14 |
 | queued | 5 |
 | in review | 44 |
-| pending-user | 65 |
+| pending-user | 66 |
 | badge-required | 47 |
 | paid-only | 23 |
 | dead | 4 |
 | not started | 72 |
-| candidate | 41 |
+| candidate | 40 |
 | blocked-site | 9 |
 | skipped | 9 |
 | **Total** | **333** |
@@ -370,7 +370,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 323 | [TheSaaSDir](https://thesaasdir.com) | SaaS directory | Free (badge required) or $19/year | unknown | no | yes / yes | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. Free tier needs badge. |
 | 324 | [Awesome Earth Observation Code](https://github.com/acgeospatial/awesome-earthobservation-code) | GitHub awesome list | Free | unknown | GitHub | yes / yes | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. GitHub PR list. |
 | 325 | [VybeLabs](https://vybelabs.online) | AI/tools directory | Free; optional Featured listing $49/mo | yes (sample official outbound links use rel="noopener noreferrer" only) | no | yes / yes | in review | 2026-12-25 | 2026-12-25 | UM and ATL in free editorial review (2026-12-25); free, dofollow, no account or badge. |
-| 326 | [Startup Benchmarks](https://startupbenchmarks.com) | SaaS/software directory | Free | unknown | yes (Google or email account) | yes / yes | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. Get-started page redirects to login. |
+| 326 | [Startup Benchmarks](https://startupbenchmarks.com) | SaaS/software directory | No listing fee shown publicly; no pricing page (/pricing returns 404) | likely yes (sampled product Visit links use rel="noopener noreferrer" only) | yes (Google sign-in only) | yes / yes | pending-user |  |  | Reviewed 2026-12-25 (paced, read-only): /get-started redirects to the login page and /submit shows the login page; login and sign-up offer only "Log in with Google" / "Sign up with Google", with no email or magic-link option. The submission form is behind sign-in, so its fields are not visible. FAQ: submitted products are reviewed before being added. Homepage invites submitters to "earn a quality backlink". No listing price, badge or backlink requirement, captcha or upvote requirement shown publicly. Neither UnicornsMap nor ArcticTradeLanes is listed (site search returns 0 results; not in the 643-product sitemap). Nothing submitted. Marked pending-user. |
 | 327 | [Crozdesk](https://crozdesk.com) | SaaS/software directory | Free vendor listing | unknown | yes (vendor account) | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. Homepage links "Apply to list your software" to a vendor signup. |
 | 328 | [OMR Reviews](https://omr.com/en/reviews) | SaaS/software directory | Free | nofollow | no | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. Suggestion form for software or services. |
 | 329 | [FinancesOnline](https://financesonline.com) | SaaS/software directory | Free basic listing | unknown | vendor form | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. |
