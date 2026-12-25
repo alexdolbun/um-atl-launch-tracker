@@ -6,6 +6,7 @@
 - Reviewed ToolPilot (toolpilot.ai) and marked it `badge-required`: the submit page says a link back to ToolPilot is now mandatory for all free listings (add one of its badges or logos); listing types are Free With Backlink $0 (form: up to 60 days; pricing chart: up to 90 days), Priority $99 one-time and Premium $199 first month then $39/month (both within seven days). Nothing submitted or paid.
 - Reviewed aitools.fyi and marked it `paid-only`: `/submit` and the "Submit a tool" buttons lead to the third-party "Boost My Tool Submission" form, which has a required $37 USD submission fee (submission to 1 AI tools directory, plus up to 2 complimentary directory submissions); the older `/submit-a-tool` form says it is currently disabled. No free listing path found. Nothing submitted or paid.
 - Reviewed Tekpon (tekpon.com) and marked it `paid-only`: the Get Listed form shows a $249 one-time fee and ends at payment, and the pricing FAQ says free listings are no longer offered (seller plans $3,000, $5,000 and $12,000 per year). Nothing submitted or paid.
+- Reviewed Futurepedia (futurepedia.io) and marked it `skipped`: no public form for submitting a new tool was found (`/submit-tool`, `/submit`, `/get-listed`, `/advertise`, `/pricing` and similar paths return 404, and the sitemap lists no submit page); `/update-a-tool` is only for changing a tool already listed, and `/contact` is a general enquiry form. Neither project is listed. Nothing submitted.
 
 
 ## 2026-12-21
