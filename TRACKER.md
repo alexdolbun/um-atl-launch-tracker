@@ -11,8 +11,8 @@ Regenerate this file with `python3 render_tracker.py`.
 | Status | Count |
 | --- | ---: |
 | listed | 14 |
-| queued | 6 |
-| in review | 43 |
+| queued | 5 |
+| in review | 44 |
 | pending-user | 65 |
 | badge-required | 47 |
 | paid-only | 23 |
@@ -369,7 +369,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 322 | [clawde.co](https://clawde.co) | AI agent registry | Gas only | unknown | wallet | yes / no | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. Wallet registration on Base. UM fit only. |
 | 323 | [TheSaaSDir](https://thesaasdir.com) | SaaS directory | Free (badge required) or $19/year | unknown | no | yes / yes | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. Free tier needs badge. |
 | 324 | [Awesome Earth Observation Code](https://github.com/acgeospatial/awesome-earthobservation-code) | GitHub awesome list | Free | unknown | GitHub | yes / yes | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. GitHub PR list. |
-| 325 | [VybeLabs](https://vybelabs.online) | AI/tools directory | Free; optional Featured listing $49/mo | yes (sample official outbound links use rel="noopener noreferrer" only) | no | yes / yes | queued |  |  | Added 2026-12-25 from directory discovery. Reviewed 2026-12-25 (read-only). Free visible form, no account, captcha, badge or backlink; free submissions are reviewed before publication. Required: tool name, website/repo URL, category, type (AI Tool, Open API or GitHub Repo), short description (min 20 characters), contact email. Optional: GitHub URL, pricing, and a featured-listing checkbox (featured is $49/mo). About page says free and open-source tools are prioritized, not required. Neither project is listed (sitemap lists 120 tool pages). Nothing submitted. |
+| 325 | [VybeLabs](https://vybelabs.online) | AI/tools directory | Free; optional Featured listing $49/mo | yes (sample official outbound links use rel="noopener noreferrer" only) | no | yes / yes | in review | 2026-12-25 |  | UM submitted 2026-12-25 for free editorial review (AI agents and automation / AI Tool); free, dofollow, no account or badge. ATL queued next. |
 | 326 | [Startup Benchmarks](https://startupbenchmarks.com) | SaaS/software directory | Free | unknown | yes (Google or email account) | yes / yes | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. Get-started page redirects to login. |
 | 327 | [Crozdesk](https://crozdesk.com) | SaaS/software directory | Free vendor listing | unknown | yes (vendor account) | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. Homepage links "Apply to list your software" to a vendor signup. |
 | 328 | [OMR Reviews](https://omr.com/en/reviews) | SaaS/software directory | Free | nofollow | no | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. Suggestion form for software or services. |
