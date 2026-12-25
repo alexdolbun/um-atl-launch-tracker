@@ -8,7 +8,7 @@ The full submission tracker is at [github.com/alexdolbun/um-atl-launch-tracker](
 
 This file is generated from that tracker's `data/directories.csv`. Costs, account rules and link attributes change, so check the official site before you submit. The list does not authorize payment or badge placement.
 
-**324 directories** are in the table below.
+**333 directories** are in the table below.
 
 | Name | URL | Category | Cost | Dofollow | Account | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -336,3 +336,12 @@ This file is generated from that tracker's `data/directories.csv`. Costs, accoun
 | [clawde.co](https://clawde.co) | https://clawde.co | AI agent registry | Gas only | unknown | wallet | Added 2026-12-21 from directory discovery. Nothing submitted. Wallet registration on Base. UM fit only. |
 | [TheSaaSDir](https://thesaasdir.com) | https://thesaasdir.com | SaaS directory | Free (badge required) or $19/year | unknown | no | Added 2026-12-21 from directory discovery. Nothing submitted. Free tier needs badge. |
 | [Awesome Earth Observation Code](https://github.com/acgeospatial/awesome-earthobservation-code) | https://github.com/acgeospatial/awesome-earthobservation-code | GitHub awesome list | Free | unknown | GitHub | Added 2026-12-21 from directory discovery. Nothing submitted. GitHub PR list. |
+| [VybeLabs](https://vybelabs.online) | https://vybelabs.online | AI/tools directory | Free; optional Featured listing $49/mo | unknown | no | Added 2026-12-25 from directory discovery. Nothing submitted. Submit form accepts an AI tool, Open API or GitHub repo; open source is not stated as required. |
+| [Startup Benchmarks](https://startupbenchmarks.com) | https://startupbenchmarks.com | SaaS/software directory | Free | unknown | yes (Google or email account) | Added 2026-12-25 from directory discovery. Nothing submitted. Get-started page redirects to login. |
+| [Crozdesk](https://crozdesk.com) | https://crozdesk.com | SaaS/software directory | Free vendor listing | unknown | yes (vendor account) | Added 2026-12-25 from directory discovery. Nothing submitted. Homepage links "Apply to list your software" to a vendor signup. |
+| [OMR Reviews](https://omr.com/en/reviews) | https://omr.com/en/reviews | SaaS/software directory | Free | nofollow | no | Added 2026-12-25 from directory discovery. Nothing submitted. Suggestion form for software or services. |
+| [FinancesOnline](https://financesonline.com) | https://financesonline.com | SaaS/software directory | Free basic listing | unknown | vendor form | Added 2026-12-25 from directory discovery. Nothing submitted. |
+| [Stactora](https://stactora.com) | https://stactora.com | AI/agent directory | Free standard listing | unknown | yes (sign-in required) | Added 2026-12-25 from directory discovery. Nothing submitted. |
+| [Stackboo](https://stackboo.com) | https://stackboo.com | Weekly launch board | Free; optional $6.99 fast track | unknown | yes (Google, GitHub or email) | Added 2026-12-25 from directory discovery. Nothing submitted. Submit page redirects to sign-in. |
+| [Toolfio](https://toolfio.com) | https://toolfio.com | Launch directory | Free (badge and DR 20+ required) or $18.99 Premium one-time | unknown | yes (Google or email) | Added 2026-12-25 from directory discovery. Nothing submitted. Free tier needs badge. |
+| [ProductsFarm](https://productsfarm.com) | https://productsfarm.com | Weekly launch board | Free spots booked; Premium $4.99/$14.99 | unknown | yes (sign-in) | Added 2026-12-25 from directory discovery. Nothing submitted. |
