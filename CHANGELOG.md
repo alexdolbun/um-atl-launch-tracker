@@ -2,6 +2,7 @@
 
 ## 2026-12-25
 
+- VybeLabs (vybelabs.online): ArcticTradeLanes $ATL submitted 2026-12-25 for free editorial review; free, dofollow, no account or badge; UM and ATL both now in review.
 - VybeLabs (vybelabs.online): UnicornsMap $UM Radar submitted 2026-12-25 for free editorial review (AI agents and automation / AI Tool); free, dofollow, no account or badge; status set to "in review", ATL queued next.
 - Reviewed VybeLabs (vybelabs.online) and marked it `queued` for UM and ATL: free visible form, no account, captcha, badge or backlink; required fields are tool name, website/repo URL, category, type (AI Tool, Open API or GitHub Repo), short description and contact email; optional Featured listing is $49/mo. Neither project is listed. Nothing submitted.
 - Reviewed Indie Page (indiepa.ge) and marked it `paid-only`: the page can be built for free, but going live needs a paid plan (1-Year Pass $25 USD or Lifetime Deal $45 USD, one-time); non-premium startup links are `nofollow`. Nothing submitted or paid.
