@@ -7,6 +7,7 @@
 - Reviewed aitools.fyi and marked it `paid-only`: `/submit` and the "Submit a tool" buttons lead to the third-party "Boost My Tool Submission" form, which has a required $37 USD submission fee (submission to 1 AI tools directory, plus up to 2 complimentary directory submissions); the older `/submit-a-tool` form says it is currently disabled. No free listing path found. Nothing submitted or paid.
 - Reviewed Tekpon (tekpon.com) and marked it `paid-only`: the Get Listed form shows a $249 one-time fee and ends at payment, and the pricing FAQ says free listings are no longer offered (seller plans $3,000, $5,000 and $12,000 per year). Nothing submitted or paid.
 - Reviewed Futurepedia (futurepedia.io) and marked it `skipped`: no public form for submitting a new tool was found (`/submit-tool`, `/submit`, `/get-listed`, `/advertise`, `/pricing` and similar paths return 404, and the sitemap lists no submit page); `/update-a-tool` is only for changing a tool already listed, and `/contact` is a general enquiry form. Neither project is listed. Nothing submitted.
+- Added 9 new `candidate` directories from discovery (nothing submitted): VybeLabs, Startup Benchmarks, Crozdesk, OMR Reviews, FinancesOnline, Stactora, Stackboo, Toolfio (free tier needs badge) and ProductsFarm. TheSaaSDir was already tracked. Total is now 333.
 
 
 ## 2026-12-21

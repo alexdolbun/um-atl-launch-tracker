@@ -6,7 +6,7 @@ Full ranked list of startup launch and backlink directories for
 Source of truth for the table is [`data/directories.csv`](data/directories.csv).
 Regenerate this file with `python3 render_tracker.py`.
 
-**324 directories** in the current ranked list.
+**333 directories** in the current ranked list.
 
 | Status | Count |
 | --- | ---: |
@@ -18,10 +18,10 @@ Regenerate this file with `python3 render_tracker.py`.
 | paid-only | 23 |
 | dead | 4 |
 | not started | 72 |
-| candidate | 33 |
+| candidate | 42 |
 | blocked-site | 9 |
 | skipped | 9 |
-| **Total** | **324** |
+| **Total** | **333** |
 
 ## Legend
 
@@ -369,3 +369,12 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 322 | [clawde.co](https://clawde.co) | AI agent registry | Gas only | unknown | wallet | yes / no | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. Wallet registration on Base. UM fit only. |
 | 323 | [TheSaaSDir](https://thesaasdir.com) | SaaS directory | Free (badge required) or $19/year | unknown | no | yes / yes | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. Free tier needs badge. |
 | 324 | [Awesome Earth Observation Code](https://github.com/acgeospatial/awesome-earthobservation-code) | GitHub awesome list | Free | unknown | GitHub | yes / yes | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. GitHub PR list. |
+| 325 | [VybeLabs](https://vybelabs.online) | AI/tools directory | Free; optional Featured listing $49/mo | unknown | no | yes / yes | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. Submit form accepts an AI tool, Open API or GitHub repo; open source is not stated as required. |
+| 326 | [Startup Benchmarks](https://startupbenchmarks.com) | SaaS/software directory | Free | unknown | yes (Google or email account) | yes / yes | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. Get-started page redirects to login. |
+| 327 | [Crozdesk](https://crozdesk.com) | SaaS/software directory | Free vendor listing | unknown | yes (vendor account) | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. Homepage links "Apply to list your software" to a vendor signup. |
+| 328 | [OMR Reviews](https://omr.com/en/reviews) | SaaS/software directory | Free | nofollow | no | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. Suggestion form for software or services. |
+| 329 | [FinancesOnline](https://financesonline.com) | SaaS/software directory | Free basic listing | unknown | vendor form | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. |
+| 330 | [Stactora](https://stactora.com) | AI/agent directory | Free standard listing | unknown | yes (sign-in required) | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. |
+| 331 | [Stackboo](https://stackboo.com) | Weekly launch board | Free; optional $6.99 fast track | unknown | yes (Google, GitHub or email) | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. Submit page redirects to sign-in. |
+| 332 | [Toolfio](https://toolfio.com) | Launch directory | Free (badge and DR 20+ required) or $18.99 Premium one-time | unknown | yes (Google or email) | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. Free tier needs badge. |
+| 333 | [ProductsFarm](https://productsfarm.com) | Weekly launch board | Free spots booked; Premium $4.99/$14.99 | unknown | yes (sign-in) | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. |
