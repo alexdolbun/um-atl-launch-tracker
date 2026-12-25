@@ -14,11 +14,11 @@ Regenerate this file with `python3 render_tracker.py`.
 | queued | 5 |
 | in review | 44 |
 | pending-user | 66 |
-| badge-required | 48 |
+| badge-required | 49 |
 | paid-only | 23 |
 | dead | 4 |
 | not started | 72 |
-| candidate | 39 |
+| candidate | 38 |
 | blocked-site | 9 |
 | skipped | 9 |
 | **Total** | **333** |
@@ -375,6 +375,6 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 328 | [OMR Reviews](https://omr.com/en/reviews) | SaaS/software directory | Free | nofollow | no | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. Suggestion form for software or services. |
 | 329 | [FinancesOnline](https://financesonline.com) | SaaS/software directory | Free basic listing | unknown | vendor form | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. |
 | 330 | [Stactora](https://stactora.com) | AI/agent directory | Free Listing $0 (Featured on Stactora badge required); Verified Audit $49; Featured + Audit $99 (badge optional) | yes (sampled listing website links use rel="noopener noreferrer", no nofollow) | sign-in page offers Google or email magic link; form itself shows no sign-in gate | yes / maybe | badge-required |  |  | Reviewed 2026-12-25 (paced, read-only). The verified-badge page says the Featured on Stactora badge is required for all Free Listing ($0) submissions before publication and must remain active while published; Verified Audit ($49) and Featured + Audit ($99) make the badge optional. The submit form has a required Badge Installation Page URL with a Verify Badge step, and submission stays locked until the badge is verified and the private contact email is valid. Required fields: website URL, product name, primary category, short description, private contact email, badge installation URL. Optional: tagline, additional category, detailed description, logo, screenshots, banner, pricing model, maker name, social links. No captcha or upvote requirement seen. Every submission enters editorial review. Neither project is listed. Nothing submitted or paid. Marked badge-required. |
-| 331 | [Stackboo](https://stackboo.com) | Weekly launch board | Free; optional $6.99 fast track | unknown | yes (Google, GitHub or email) | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. Submit page redirects to sign-in. |
+| 331 | [Stackboo](https://stackboo.com) | Weekly launch board | Free listing (Stackboo badge; waits in queue); Fast track $6.99 one-time (next Monday, no badge); Launch pack $19.99; Launch pack + directories $39; Spotlight banner $49/30 days; Relaunch $9; Directory submission service $99 | yes for approved free listings while the Stackboo badge is up (sampled listing website links use rel="noopener", no nofollow) | yes (email sign-in, Google or GitHub; verified email required) | yes / maybe | badge-required |  |  | Reviewed 2026-12-25 (paced, read-only). /submit redirects to sign-in, so the submission form is not visible before sign-in. The pricing page says "Launch free: add our badge, wait your turn" and that approved free launches get a dofollow link kept while the Stackboo badge is up; Fast track ($6.99 one-time) launches next Monday with no badge needed. Free launches wait in a queue because each weekly board holds a set number of free launches. Sign-in offers Google, GitHub or email; sign-up uses name, email and a chosen credential with a Cloudflare Turnstile check, and the terms require a verified email to submit or upvote. The board is ranked by votes; no upvote requirement for listing seen. Neither project is listed (site search finds nothing; not in sitemap). Nothing submitted or paid. Marked badge-required. |
 | 332 | [Toolfio](https://toolfio.com) | Launch directory | Free (badge and DR 20+ required) or $18.99 Premium one-time | unknown | yes (Google or email) | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. Free tier needs badge. |
 | 333 | [ProductsFarm](https://productsfarm.com) | Weekly launch board | Free spots booked; Premium $4.99/$14.99 | unknown | yes (sign-in) | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. |
