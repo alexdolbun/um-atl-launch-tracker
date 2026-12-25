@@ -2,6 +2,8 @@
 
 ## 2026-12-25
 
+- Reviewed Stactora (stactora.com) and marked it `badge-required`: the Free Listing ($0) requires installing and verifying the "Featured on Stactora" badge on the product site before submission, and the badge must stay active while the listing is published; Verified Audit ($49) and Featured + Audit ($99) make the badge optional. Required form fields are website URL, product name, primary category, short description, private contact email and the badge installation URL. No captcha or upvote requirement seen; sampled listing links are not marked nofollow. Neither project is listed. Nothing submitted or paid.
+
 - Reviewed Startup Benchmarks (startupbenchmarks.com) and marked it `pending-user`: /get-started and /submit lead to a login page that offers only Google sign-in, so the submission form is not visible before sign-in. FAQ says submitted products are reviewed before being added; no listing price, badge or backlink requirement, captcha or upvote requirement shown publicly; sampled product links are not marked nofollow. Neither project is listed. Nothing submitted.
 - VybeLabs (vybelabs.online): ArcticTradeLanes $ATL submitted 2026-12-25 for free editorial review; free, dofollow, no account or badge; UM and ATL both now in review.
 - VybeLabs (vybelabs.online): UnicornsMap $UM Radar submitted 2026-12-25 for free editorial review (AI agents and automation / AI Tool); free, dofollow, no account or badge; status set to "in review", ATL queued next.

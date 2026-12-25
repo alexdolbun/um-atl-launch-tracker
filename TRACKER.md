@@ -14,11 +14,11 @@ Regenerate this file with `python3 render_tracker.py`.
 | queued | 5 |
 | in review | 44 |
 | pending-user | 66 |
-| badge-required | 47 |
+| badge-required | 48 |
 | paid-only | 23 |
 | dead | 4 |
 | not started | 72 |
-| candidate | 40 |
+| candidate | 39 |
 | blocked-site | 9 |
 | skipped | 9 |
 | **Total** | **333** |
@@ -374,7 +374,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 327 | [Crozdesk](https://crozdesk.com) | SaaS/software directory | Free vendor listing | unknown | yes (vendor account) | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. Homepage links "Apply to list your software" to a vendor signup. |
 | 328 | [OMR Reviews](https://omr.com/en/reviews) | SaaS/software directory | Free | nofollow | no | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. Suggestion form for software or services. |
 | 329 | [FinancesOnline](https://financesonline.com) | SaaS/software directory | Free basic listing | unknown | vendor form | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. |
-| 330 | [Stactora](https://stactora.com) | AI/agent directory | Free standard listing | unknown | yes (sign-in required) | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. |
+| 330 | [Stactora](https://stactora.com) | AI/agent directory | Free Listing $0 (Featured on Stactora badge required); Verified Audit $49; Featured + Audit $99 (badge optional) | yes (sampled listing website links use rel="noopener noreferrer", no nofollow) | sign-in page offers Google or email magic link; form itself shows no sign-in gate | yes / maybe | badge-required |  |  | Reviewed 2026-12-25 (paced, read-only). The verified-badge page says the Featured on Stactora badge is required for all Free Listing ($0) submissions before publication and must remain active while published; Verified Audit ($49) and Featured + Audit ($99) make the badge optional. The submit form has a required Badge Installation Page URL with a Verify Badge step, and submission stays locked until the badge is verified and the private contact email is valid. Required fields: website URL, product name, primary category, short description, private contact email, badge installation URL. Optional: tagline, additional category, detailed description, logo, screenshots, banner, pricing model, maker name, social links. No captcha or upvote requirement seen. Every submission enters editorial review. Neither project is listed. Nothing submitted or paid. Marked badge-required. |
 | 331 | [Stackboo](https://stackboo.com) | Weekly launch board | Free; optional $6.99 fast track | unknown | yes (Google, GitHub or email) | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. Submit page redirects to sign-in. |
 | 332 | [Toolfio](https://toolfio.com) | Launch directory | Free (badge and DR 20+ required) or $18.99 Premium one-time | unknown | yes (Google or email) | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. Free tier needs badge. |
 | 333 | [ProductsFarm](https://productsfarm.com) | Weekly launch board | Free spots booked; Premium $4.99/$14.99 | unknown | yes (sign-in) | yes / maybe | candidate |  |  | Added 2026-12-25 from directory discovery. Nothing submitted. |
