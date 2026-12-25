@@ -3,6 +3,7 @@
 ## 2026-12-25
 
 - Reviewed Indie Page (indiepa.ge) and marked it `paid-only`: the page can be built for free, but going live needs a paid plan (1-Year Pass $25 USD or Lifetime Deal $45 USD, one-time); non-premium startup links are `nofollow`. Nothing submitted or paid.
+- Reviewed ToolPilot (toolpilot.ai) and marked it `badge-required`: the submit page says a link back to ToolPilot is now mandatory for all free listings (add one of its badges or logos); listing types are Free With Backlink $0 (form: up to 60 days; pricing chart: up to 90 days), Priority $99 one-time and Premium $199 first month then $39/month (both within seven days). Nothing submitted or paid.
 
 ## 2026-12-21
 
