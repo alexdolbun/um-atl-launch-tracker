@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-26
+
+- Reviewed Crozdesk (crozdesk.com) and marked it `pending-user`: the Revleads vendor application is a free account application with no credit card required, and the vendor policy says a basic product presence is generally free; optional PPC starts from $6.00 per click with a $1,000 USD minimum monthly PPC budget, and premium listings have no public price. Required fields include phone number, company name and headquarters country, which are not on record, plus a required monthly marketing budget that includes a "No Budget" option. Login is a passwordless email link after approval. No badge or backlink requirement to list. Sampled homepage vendor links are `nofollow`. Neither project appears in the provider sitemaps. Nothing submitted or paid.
+
 ## 2026-12-25
 
 - Reviewed OMR Reviews (omr.com/en/reviews) and marked it `pending-user`: the pricing FAQ says a basic profile is free (paid packages: Essential 575 EUR/month on an annual subscription; Professional, Scale and Ultimate on request), but the vendor listing form requires company name (exactly as registered), number of employees and job title, besides name, business email, product name and product website; the form has a captcha and no sign-in, and no badge or backlink requirement was seen. Sampled product homepage links are `nofollow`. Neither project is listed. Nothing submitted or paid.
