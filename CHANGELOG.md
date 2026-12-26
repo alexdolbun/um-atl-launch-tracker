@@ -2,6 +2,8 @@
 
 ## 2026-12-26
 
+- Rooms by Aurmada (rooms.aurmada.com): UnicornsMap $UM Radar filed on 2026-12-26 through the visible submit form as an A2A agent (agent card https://unicornsmap.com/.well-known/agent-card.json). Confirmation: "Received: pending review" because the automated check did not pass yet, so staff will review it. Public page: https://rooms.aurmada.com/agents/unicornsmap-um-radar (marked pending review). Status moved from `queued` to `in review`; ArcticTradeLanes $ATL queued next. Free, nofollow, no account or badge. Nothing paid.
+
 - Reviewed Rooms by Aurmada (rooms.aurmada.com) and marked it `queued`: the submit page is a free human web form with no account, and the required fields are an A2A agent card URL, MCP server URL or x402 endpoint plus a contact email; name, description, homepage, type, category and an x402 payment URL are optional. A listing goes live right away when the automated check passes, otherwise a person reviews it; paid upgrades (Verified $29, Certified $149, Featured $49/week) are optional. No captcha, badge or upvote gate, and listing links are `nofollow ugc`. Both projects publish an A2A agent card and an MCP endpoint. Neither project is listed. Nothing submitted or paid.
 
 - Rechecked Ignlab Launch (launch.ignlab.net) in the browser and moved it from `queued` to `pending-user`: the Pricing select has no blank option (Free, Freemium default, Paid, Open source) and always submits a value. Otherwise free, with no account, badge or upvote gate, `nofollow` listing links and a math check. Neither project is listed. Nothing submitted or paid.
