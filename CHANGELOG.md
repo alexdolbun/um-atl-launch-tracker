@@ -2,6 +2,8 @@
 
 ## 2026-12-26
 
+- Rechecked Ignlab Launch (launch.ignlab.net) in the browser and moved it from `queued` to `pending-user`: the Pricing select has no blank option (Free, Freemium default, Paid, Open source) and always submits a value. Otherwise free, with no account, badge or upvote gate, `nofollow` listing links and a math check. Neither project is listed. Nothing submitted or paid.
+
 - Reviewed Ignlab Launch (launch.ignlab.net) and marked it `queued`: submission is free with no account needed (email optional), and the terms say listings are not charged and there is no paid placement. Required fields are tool name, website URL, tagline, description, category and a math verification answer; the pricing select defaults to Freemium, and tags, email, launch date, features, platforms, screenshot or logo URL and maker details are optional. The embeddable badge is offered after listing and is not required, and there is no upvote gate to submit. Listing website links are `nofollow ugc`. Neither project is listed. Nothing submitted or paid.
 
 - Added 7 new `candidate` entries from discovery (nothing submitted): Hype Star (submit page says new free listings need a Hype Star badge), Rooms by Aurmada, Ignlab Launch, LaunchBuck (free listing needs badge verification) and BuiltByIndies (free launch needs their badge), plus two GitHub awesome lists, rawfilejson/awesome-osint-arsenal and jerr0328/awesome-geospatial-list. Already tracked: BAiSED Agent Directory, YourAITools, SarnAI Agent Discovery Board, IndieNeed and TheSaaSDir. Total is now 340.
