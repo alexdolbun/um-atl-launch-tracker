@@ -13,12 +13,12 @@ Regenerate this file with `python3 render_tracker.py`.
 | listed | 14 |
 | queued | 5 |
 | in review | 44 |
-| pending-user | 70 |
+| pending-user | 71 |
 | badge-required | 50 |
 | paid-only | 23 |
 | dead | 4 |
 | not started | 72 |
-| candidate | 33 |
+| candidate | 32 |
 | blocked-site | 9 |
 | skipped | 9 |
 | **Total** | **333** |
@@ -363,7 +363,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 316 | [ufind.best](https://ufind.best) | Product directory | Free requires a verified badge | unknown | unknown | yes / yes | badge-required |  |  | Added 2026-12-20 from daily directory discovery. Nothing submitted. Free listing requires a verified badge. Badge-gated; do not promise a badge until approved. |
 | 317 | [AZN8](https://azn8.com) | Launch directory | Free | yes (no rel attribute on outbound link) | yes | yes / yes | listed | 2026-12-21 | 2026-12-21 | UM live at https://azn8.com/listing/unicornsmap-um-radar and ATL live at https://azn8.com/listing/arctictradelanes-atl (2026-12-21); free, no badge, followed links (no rel on outbound links). |
 | 318 | [Wever Labs Agent Directory](https://weverlabs.com/directory/) | AI agent directory | Free | unknown | no | yes / no | queued |  |  | Reviewed 2026-12-21. Free visible form, no account, badge or payment. Fields: name, website, one-line description (300 chars), category, service access, contact email; MCP endpoint optional. UM fit only. |
-| 319 | [Listmaro](https://listmaro.com) | Launch directory | Free weekly; $9 featured | only with badge | yes | yes / yes | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. Free tier needs badge for dofollow. |
+| 319 | [Listmaro](https://listmaro.com) | Launch directory | Free launch ($0; requires upvoting 5 other products first); Featured launch $9 one-time; Advertise $15 per 30 days (after going live) | conditional (free launch link is nofollow until the optional Listmaro badge is on the site; Featured links are follow links without the badge) | yes (Google or email sign-in link) | yes / yes | pending-user |  |  | Reviewed 2026-12-26 (paced, read-only). /submit redirects to /start, a 5-step setup (Your product, Your page, Connect, Plan, Launch). The FAQ says a free launch costs nothing; a Featured launch is $9 once (pick the launch week, skip the free queue, five links to the site, four of them follow links), not a subscription. Advertising after going live is $15 per 30 days. The pricing page says the free queue is more than three months long. A free launch must upvote 5 other products before it can be sent; Featured skips this. The badge is optional: a free launch has one link to the site, dofollow while the Listmaro badge is on the site and nofollow until then; Featured links are follow links without it. Sampled product-page Visit links have rel="noopener noreferrer". An account is required ("Free account, no card"); sign-in is Google or an email sign-in link, no password. Each account can add one active product. The plan step says the next step is to confirm the domain is yours. Required basics in the site code: website URL, name, tagline and at least one category (up to 3). Description, logo, screenshots (up to 5), launch week and Twitter/X username are optional; the pricing model defaults to freemium. Step 3 (Connect Stripe or Dodo Payments to show revenue) is optional. The start page drafts the page from the homepage, or it can be filled in by hand. The last step has a required "I run this product and agree to the terms" box and an optional Monday edition newsletter box. No captcha seen in the site code. Neither project appears in the tools or pages sitemaps. Nothing submitted or paid. |
 | 320 | [Startup Planet](https://startupplanet.site) | Startup directory | Free | yes | no | yes / yes | pending-user |  |  | Reviewed 2026-12-21. Free listing form: website, name, description, sector, founder email, plus required country, state/region and city. No account, captcha or badge seen. Free listing links appear followed; sponsored spots are nofollow. Nothing submitted. |
 | 321 | [BAiSED Agent Directory](https://baised.dev/agents) | AI agent directory | Free | unknown | unknown | yes / no | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. API-only submission. UM fit only. |
 | 322 | [clawde.co](https://clawde.co) | AI agent registry | Gas only | unknown | wallet | yes / no | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. Wallet registration on Base. UM fit only. |
