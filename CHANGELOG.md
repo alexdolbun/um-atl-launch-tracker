@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-27
+
+- Reviewed BuiltByIndies (builtbyindies.com) and marked it `pending-user`: /submit redirects to sign-in (email account, or Google; Cloudflare Turnstile). The Standard Launch is free ($0) and joins the queue for the next open week; the badge is optional and only moves a free launch 4 weeks earlier, so the earlier discovery note that the free launch needs the badge is not what the live pricing page says. Premium $19, Featured $49 and All-in $99, one-time. Required form fields include Built with (tech stack), at least 3 cover images, and a pricing model (Free, Freemium, Free Trial, Paid, LTD) that is preselected as Freemium with no blank option. The pricing FAQ says that before scheduling, a free launch upvotes a few products from the current cohort, and a small amount of karma may be required. A sampled product page links to its site with `nofollow`, and the pricing page says a free launch gets a dofollow link only if it finishes top 3. Neither project is listed. Nothing submitted or paid.
+
 ## 2026-12-26
 
 - Reviewed LaunchBuck (launchbuck.com) and marked it `badge-required`: /submit redirects to sign-in (Google or an emailed login code). The Verified tier is free, but the pricing page says badge installation is required for free listings and a free listing goes live 30 days after badge verification, and the homepage FAQ says listings go live only after the LaunchBuck badge is installed and verified. Highlight is $19 for 7 days and Highlight Pro $29 for 15 days, both live within seconds of checkout. The handbook asks for a tagline, description, a required logo and screenshot, and 1-3 categories. The submit form is behind sign-in and was not viewed, so a required pricing-model select is unconfirmed. No captcha or upvote gate was seen. The outbound link is nofollow until the badge is verified, then dofollow. Neither project is listed. Nothing submitted or paid.
