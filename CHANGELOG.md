@@ -2,6 +2,8 @@
 
 ## 2026-12-26
 
+- Reviewed Rooms by Aurmada (rooms.aurmada.com) and marked it `queued`: the submit page is a free human web form with no account, and the required fields are an A2A agent card URL, MCP server URL or x402 endpoint plus a contact email; name, description, homepage, type, category and an x402 payment URL are optional. A listing goes live right away when the automated check passes, otherwise a person reviews it; paid upgrades (Verified $29, Certified $149, Featured $49/week) are optional. No captcha, badge or upvote gate, and listing links are `nofollow ugc`. Both projects publish an A2A agent card and an MCP endpoint. Neither project is listed. Nothing submitted or paid.
+
 - Rechecked Ignlab Launch (launch.ignlab.net) in the browser and moved it from `queued` to `pending-user`: the Pricing select has no blank option (Free, Freemium default, Paid, Open source) and always submits a value. Otherwise free, with no account, badge or upvote gate, `nofollow` listing links and a math check. Neither project is listed. Nothing submitted or paid.
 
 - Reviewed Ignlab Launch (launch.ignlab.net) and marked it `queued`: submission is free with no account needed (email optional), and the terms say listings are not charged and there is no paid placement. Required fields are tool name, website URL, tagline, description, category and a math verification answer; the pricing select defaults to Freemium, and tags, email, launch date, features, platforms, screenshot or logo URL and maker details are optional. The embeddable badge is offered after listing and is not required, and there is no upvote gate to submit. Listing website links are `nofollow ugc`. Neither project is listed. Nothing submitted or paid.
