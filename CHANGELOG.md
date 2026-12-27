@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-28
+
+- Rechecked OSINT Radar (https://osintradar.com/submit) read-only; it stays `blocked-site`. The page still says submissions are paused and shows no form, so form fields and account requirements could not be checked. The FAQ says submissions are reviewed by hand and payment for placement is not accepted. Two sampled tool pages link to tool websites with rel='noopener noreferrer'. Neither project was found in the sitemap or in the geolocation and transport categories. Nothing submitted or paid.
+
 ## 2026-12-27
 
 - Rechecked Share Your Startup (shareyourstartup.com) in the browser for UnicornsMap $UM Radar; it stays `blocked-site`. The free form still needs no account, badge or upvotes, and free listings go live at least 7 days after posting with a nofollow link. An optional details field of up to 1000 characters is available. The Cloudflare human check showed success, but the Post it button stayed disabled, including after a reload, as on 2026-12-17. Nothing submitted or paid.
