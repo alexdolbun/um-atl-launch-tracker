@@ -2,6 +2,8 @@
 
 ## 2026-12-27
 
+- Sato Hub (satohub.ai): ArcticTradeLanes $ATL filed on 2026-12-27 through the visible submit form in category Research Tool. Confirmation: "Got it: submission received — We check every entry against public sources before it goes live. If it's a fit, you'll see it in the directory, and maybe in the next Sato Briefing." No public listing URL shown. Both projects are now in review. Free, dofollow, no account or badge. Nothing paid.
+
 - Sato Hub (satohub.ai): UnicornsMap $UM Radar filed on 2026-12-27 through the visible submit form in category Research Tool, supported chain Base. Confirmation: "Got it: submission received — We check every entry against public sources before it goes live. If it's a fit, you'll see it in the directory, and maybe in the next Sato Briefing." No public listing URL shown. Status moved from queued to in review; ArcticTradeLanes $ATL queued next. Free, dofollow, no account or badge. Nothing paid.
 
 - Reviewed Sato Hub (satohub.ai) read-only and marked it `queued` for both UM and ATL: Free public submission form with editorial review; no account, badge, backlink or upvote gate. Required: resource name (120 characters), category, contact email, description (1000 characters) and website URL. The category select starts with a blank option. Optional: GitHub, docs and X URLs, supported chains, hiring and evidence checkboxes (unchecked) and notes. No pricing-model select or captcha seen. Featured placement is paused and not on sale. Main website links on 3 sampled resources use rel='noopener noreferrer'; some secondary links are nofollow. Neither project found in the directory or sitemap. Queued for both UM and ATL; both publish MCP and x402 on Base. Nothing submitted or paid.
