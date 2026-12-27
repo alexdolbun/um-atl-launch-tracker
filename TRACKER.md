@@ -14,11 +14,11 @@ Regenerate this file with `python3 render_tracker.py`.
 | queued | 5 |
 | in review | 45 |
 | pending-user | 73 |
-| badge-required | 52 |
+| badge-required | 53 |
 | paid-only | 23 |
 | dead | 4 |
 | not started | 72 |
-| candidate | 34 |
+| candidate | 33 |
 | blocked-site | 9 |
 | skipped | 9 |
 | **Total** | **340** |
@@ -367,7 +367,7 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 320 | [Startup Planet](https://startupplanet.site) | Startup directory | Free | yes | no | yes / yes | pending-user |  |  | Reviewed 2026-12-21. Free listing form: website, name, description, sector, founder email, plus required country, state/region and city. No account, captcha or badge seen. Free listing links appear followed; sponsored spots are nofollow. Nothing submitted. |
 | 321 | [BAiSED Agent Directory](https://baised.dev/agents) | AI agent directory | Free | unknown | unknown | yes / no | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. API-only submission. UM fit only. |
 | 322 | [clawde.co](https://clawde.co) | AI agent registry | Gas only | unknown | wallet | yes / no | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. Wallet registration on Base. UM fit only. |
-| 323 | [TheSaaSDir](https://thesaasdir.com) | SaaS directory | Free (badge required) or $19/year | unknown | no | yes / yes | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. Free tier needs badge. |
+| 323 | [TheSaaSDir](https://thesaasdir.com) | SaaS directory | Free with a dofollow badge; Featured $19/year or $49 once, no badge. Sister directories +$10/year or +$25 once each. Never pay without approval. | yes (pricing: free 1 dofollow link, Featured 3; sampled product website links use rel="noopener") | no (contact email) | yes / yes | badge-required |  |  | Reviewed 2026-12-27 (paced, read-only). Public web form, no account. Free listing goes live once the TheSaaSDir badge is on the site as a dofollow link; removed if the badge is not found within 21 days. If a live listing loses its badge, it is unpublished if not restored within 7 days. The form script also checks a minimum Domain Rating for free listings and switches sites below it to Featured; the threshold is not shown. Featured $19/year or $49 once, no badge; the form defaults to Featured yearly. Required fields: website URL, product name, tagline, description, categories (up to 3), contact email. Optional: screenshot, tags, newsletter (unchecked). No pricing-model select, captcha or upvote gate seen. Neither project is listed (site search and sitemap). Nothing submitted or paid. |
 | 324 | [Awesome Earth Observation Code](https://github.com/acgeospatial/awesome-earthobservation-code) | GitHub awesome list | Free | unknown | GitHub | yes / yes | candidate |  |  | Added 2026-12-21 from directory discovery. Nothing submitted. GitHub PR list. |
 | 325 | [VybeLabs](https://vybelabs.online) | AI/tools directory | Free; optional Featured listing $49/mo | yes (sample official outbound links use rel="noopener noreferrer" only) | no | yes / yes | in review | 2026-12-25 | 2026-12-25 | UM and ATL in free editorial review (2026-12-25); free, dofollow, no account or badge. |
 | 326 | [Startup Benchmarks](https://startupbenchmarks.com) | SaaS/software directory | No listing fee shown publicly; no pricing page (/pricing returns 404) | likely yes (sampled product Visit links use rel="noopener noreferrer" only) | yes (Google sign-in only) | yes / yes | pending-user |  |  | Reviewed 2026-12-25 (paced, read-only): /get-started redirects to the login page and /submit shows the login page; login and sign-up offer only "Log in with Google" / "Sign up with Google", with no email or magic-link option. The submission form is behind sign-in, so its fields are not visible. FAQ: submitted products are reviewed before being added. Homepage invites submitters to "earn a quality backlink". No listing price, badge or backlink requirement, captcha or upvote requirement shown publicly. Neither UnicornsMap nor ArcticTradeLanes is listed (site search returns 0 results; not in the 643-product sitemap). Nothing submitted. Marked pending-user. |
