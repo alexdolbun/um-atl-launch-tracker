@@ -2,6 +2,8 @@
 
 ## 2026-12-27
 
+- Rechecked Share Your Startup (shareyourstartup.com) in the browser for UnicornsMap $UM Radar; it stays `blocked-site`. The free form still needs no account, badge or upvotes, and free listings go live at least 7 days after posting with a nofollow link. An optional details field of up to 1000 characters is available. The Cloudflare human check showed success, but the Post it button stayed disabled, including after a reload, as on 2026-12-17. Nothing submitted or paid.
+
 - Reviewed GeckoTerminal (geckoterminal.com) read-only and marked it `listed` for UnicornsMap $UM: existing public token and Uniswap v4 UM/WETH pool pages were verified at https://www.geckoterminal.com/base/pools/0x09b91a207c385698d2756df97a580a729919d739be4a46ff44eb4e8baa98b978. They show the token image, a project description and a nofollow link to https://unicornsmap.com, with no separate social links. Basic listing is free and automatic. Direct token information updates require Fast Pass at $199 per request plus tax; CoinGecko information syncs automatically for tokens listed there. ArcticTradeLanes is not a fit. Nothing submitted or paid.
 
 - Reviewed DexScreener (dexscreener.com) read-only and marked it `listed` for UnicornsMap $UM: three public Base pair pages were verified, created automatically by DexScreener, for example https://dexscreener.com/base/0x09b91a207c385698d2756df97a580a729919d739be4a46ff44eb4e8baa98b978. All three showed no additional token information (no project website, description or social links). Free information updates come automatically from external token lists such as CoinGecko; direct Enhanced Token Info starts at $299. ArcticTradeLanes was not checked. Nothing submitted or paid.
