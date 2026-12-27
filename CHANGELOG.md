@@ -2,6 +2,8 @@
 
 ## 2026-12-27
 
+- Reviewed Sato Hub (satohub.ai) read-only and marked it `queued` for both UM and ATL: Free public submission form with editorial review; no account, badge, backlink or upvote gate. Required: resource name (120 characters), category, contact email, description (1000 characters) and website URL. The category select starts with a blank option. Optional: GitHub, docs and X URLs, supported chains, hiring and evidence checkboxes (unchecked) and notes. No pricing-model select or captcha seen. Featured placement is paused and not on sale. Main website links on 3 sampled resources use rel='noopener noreferrer'; some secondary links are nofollow. Neither project found in the directory or sitemap. Queued for both UM and ATL; both publish MCP and x402 on Base. Nothing submitted or paid.
+
 - Added 9 new `candidate` entries from discovery after live read-only checks (nothing submitted): Awesome AECO (GIS & Mapping), Sato Hub, osintshifu/awesome-osint-repos (open-source tools only; suggestions by issue), TraceLabs awesome-osint (missing-persons tools only), elasticlabs/awesome-gis, Launched.tools, SaaS Cubes, Launchtory and FirstLook.tools (the last four require a badge or link back for free listings). Already tracked: DeepLaunch. Total is now 349.
 
 - Rechecked Bootstrappers (bootstrappers.io) read-only; /submit still shows only 'Coming Soon (probably)' with no form, so it stays `not started`. The homepage returned only a loading interstitial. Current pricing, account method, form fields, captcha, badge or upvote requirements, and link type could not be verified, and web search found no listing for either project. Nothing submitted or paid.
