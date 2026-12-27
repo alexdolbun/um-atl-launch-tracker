@@ -2,6 +2,8 @@
 
 ## 2026-12-27
 
+- Rechecked Bootstrappers (bootstrappers.io) read-only; /submit still shows only 'Coming Soon (probably)' with no form, so it stays `not started`. The homepage returned only a loading interstitial. Current pricing, account method, form fields, captcha, badge or upvote requirements, and link type could not be verified, and web search found no listing for either project. Nothing submitted or paid.
+
 - Rechecked CtrlAlt.CC (ctrlalt.cc) read-only; new product launches remain paused due to upcoming website updates and high submission volume, so it stays `candidate`. The launch form is hidden on all screen sizes and the popup offers only a notify-me form. The free launch form requires a product URL and launch date; description, maker and story checkboxes, and a $19 option to skip the queue and feature on the homepage for a week are optional. Launching requires a signed-in account; email account registration is available. No pricing-model select, captcha, badge or upvote gate seen. A sampled product website link is dofollow. Neither project was found in site search. Nothing submitted or paid.
 
 - Reviewed Startup Stash (startupstash.com) and marked it `paid-only`: the initial HTML still shows a free application, but the page scripts replace it with a $19 editor review, which is not refunded if declined and requires an email on the product website domain. Other one-time plans are Growth $299, Pro $599 and Premium $999; edit requests cost $99. The public form needs no account and automatically drafts the listing from the website URL. No badge or upvote gate seen. Sampled tool pages link to product websites without nofollow. Neither project is listed. Nothing submitted or paid.
