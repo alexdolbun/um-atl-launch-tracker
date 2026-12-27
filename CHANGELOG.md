@@ -2,6 +2,8 @@
 
 ## 2026-12-27
 
+- Reviewed DexScreener (dexscreener.com) read-only and marked it `listed` for UnicornsMap $UM: three public Base pair pages were verified, created automatically by DexScreener, for example https://dexscreener.com/base/0x09b91a207c385698d2756df97a580a729919d739be4a46ff44eb4e8baa98b978. All three showed no additional token information (no project website, description or social links). Free information updates come automatically from external token lists such as CoinGecko; direct Enhanced Token Info starts at $299. ArcticTradeLanes was not checked. Nothing submitted or paid.
+
 - Reviewed Coinranking (coinranking.com) read-only for UnicornsMap $UM and marked it `pending-user`: official free listing form at https://coinranking.com/coin-listing/list-coin, no account, badge or upvote gate found. Requires an active trading pair on a tracked exchange, contract details, total and circulating supply, website, description and a square PNG or SVG logo. $UM has Uniswap and Aerodrome pairs on Base, and both exchanges are offered by the form. The required circulating supply is not on record. No existing $UM listing was found. Sampled free coin pages use nofollow website links. ArcticTradeLanes is not a fit. Nothing submitted or paid.
 
 - Sato Hub (satohub.ai): ArcticTradeLanes $ATL filed on 2026-12-27 through the visible submit form in category Research Tool. Confirmation: "Got it: submission received — We check every entry against public sources before it goes live. If it's a fit, you'll see it in the directory, and maybe in the next Sato Briefing." No public listing URL shown. Both projects are now in review. Free, dofollow, no account or badge. Nothing paid.

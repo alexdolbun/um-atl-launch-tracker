@@ -32,14 +32,14 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 
 | Status | Count |
 | --- | ---: |
-| listed | 14 |
+| listed | 15 |
 | queued | 5 |
 | in review | 46 |
 | pending-user | 74 |
 | badge-required | 53 |
 | paid-only | 24 |
 | dead | 4 |
-| not started | 71 |
+| not started | 70 |
 | candidate | 40 |
 | blocked-site | 9 |
 | skipped | 9 |
