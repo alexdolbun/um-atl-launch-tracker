@@ -2,6 +2,8 @@
 
 ## 2026-12-28
 
+- eBool (ebool.com): UnicornsMap $UM Radar filed on 2026-12-28 through the visible free form in category GIS Software, using the kit short description and logo. The review step showed the Free plan with nothing due and no newsletter checkbox or extra requirements. Confirmation: "Thank you — your listing is under review". No public listing URL shown. Status moved from queued to in review; ArcticTradeLanes $ATL queued next. About a 6-month review wait, nofollow link. Nothing paid.
+
 - Reviewed eBool (https://www.ebool.com/submit) read-only and marked it `queued` for both UM and ATL. Free listing: one category, about 6 months for review, nofollow link. Optional paid plans from $47. The free form creates an email and password account and asks for contact details, product name, website, a 100-500 character description, a logo up to 100KB and a primary category; company and country are optional. Both kit short descriptions and both 512x512 PNG logos fit, and GIS Software is available. No pricing-model field, badge, backlink or upvote gate seen on the first step; reCAPTCHA is used. The second review step was not viewed. Neither project found in site search. Nothing submitted or paid.
 
 - Rechecked OSINT Radar (https://osintradar.com/submit) read-only; it stays `blocked-site`. The page still says submissions are paused and shows no form, so form fields and account requirements could not be checked. The FAQ says submissions are reviewed by hand and payment for placement is not accepted. Two sampled tool pages link to tool websites with rel='noopener noreferrer'. Neither project was found in the sitemap or in the geolocation and transport categories. Nothing submitted or paid.
