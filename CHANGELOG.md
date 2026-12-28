@@ -2,6 +2,8 @@
 
 ## 2026-12-28
 
+- Added 9 new `candidate` entries from discovery after live read-only checks (nothing submitted): AgentNDX, TomLaunches, OSINT Resource Center, NovusLaunch, The SaaS DNA, LaunchandLoop, SumoDir, LaunchLeague and Minylist. TheSaaSDir was already tracked. TomLaunches has no paid plan; AgentNDX requires a GitHub URL but accepts open source or a documented API; SumoDir does not accept cryptocurrency-related listings; Minylist Fast-track costs $29. Total is now 358.
+
 - Rechecked SideProjects (sideprojects.net) in the browser while signed in; it stays `blocked-site`. The Launch date dropdown still has no free dates, as on 2026-12-04, 2026-12-06 and 2026-12-09. Nothing submitted or paid.
 
 - eBool (ebool.com): ArcticTradeLanes $ATL filed on 2026-12-28 through the visible free form in category GIS Software, using the kit short description and logo. The review step showed the Free plan with nothing due and no extra requirements. Confirmation: "Thank you — your listing is under review". No public listing URL shown. Both projects are now in review. About a 6-month review wait, nofollow link. Nothing paid.
