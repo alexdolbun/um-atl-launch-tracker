@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-29
+
+- AgentNDX (agentndx.ai): UnicornsMap $UM Radar filed on 2026-12-29 through the visible free form with the UM-Radar GitHub repo, homepage, protocols MCP, A2A and x402, and the kit short description. It qualifies through its documented API (MCP endpoint and A2A agent card), not as open source. Confirmation: "Submission received. We'll review within 48 hours." No public listing URL yet. Status moved from queued to in review; ArcticTradeLanes $ATL next. Nothing paid.
+
 ## 2026-12-28
 
 - Reviewed AgentNDX (https://agentndx.ai/submit/) read-only and marked it `queued` for both UM and ATL. Free curated listing with no account; optional Featured ($149/month) and Owner/API Pro ($29/month) are not needed. Curated review within 48 hours. The form criteria say open source or documented API, stable endpoint, genuine utility for agents. Required: server name and GitHub URL. Optional: homepage URL, protocols (MCP, A2A, x402, NLWeb), one-line description and contact email; no character limits stated. Both GitHub repos are public. UM-Radar has no LICENSE file, but UM qualifies through its documented API, with a live public MCP endpoint and A2A agent card; ATL has a LICENSE file and live MCP, OpenAPI and A2A agent card. No pricing-model field, badge, backlink or upvote requirement, newsletter checkbox or captcha seen. Sampled server-page links are dofollow. Neither project found in the sitemap or live index search. Nothing submitted or paid.
