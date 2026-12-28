@@ -2,6 +2,8 @@
 
 ## 2026-12-28
 
+- TomLaunches (tomlaunches.com): ArcticTradeLanes $ATL filed on 2026-12-28 through the visible free form in category Analytics & Data, using the kit tagline and long description, the ATL logo and the maker X link. Confirmation: "Got it. Your launch is in review." The status page https://tomlaunches.com/tools/arctictradelanes-atl becomes the launch page once approved. The optional badge was not added. Both projects are now in review. Nothing paid.
+
 - TomLaunches (tomlaunches.com): UnicornsMap $UM Radar filed on 2026-12-28 through the visible free form in category Analytics & Data, using the kit tagline and long description, the UM screenshot and the maker X link. Confirmation: "Got it. Your launch is in review." The status page https://tomlaunches.com/tools/unicornsmap-um-radar becomes the launch page once approved. The optional badge was not added. Status moved from queued to in review; ArcticTradeLanes $ATL next. Nothing paid.
 
 - Reviewed TomLaunches (https://tomlaunches.com/submit) read-only and marked it `queued` for both UM and ATL. Free with no paid plan and no account; product website links are dofollow. Tom reviews every submission by hand with no stated review duration; approved products go live at midnight UTC on the next day with an open slot. Required: product URL, name (2-60 characters), tagline (5-100), description (20-2000), category and maker name (2-60); image, maker link and email are optional. Both projects' kit text fits, and Analytics & Data is available. No pricing-model field, badge, backlink or upvote requirement, newsletter checkbox, captcha or hidden form field seen. Neither project found in site search or the sitemap. Nothing submitted or paid.
