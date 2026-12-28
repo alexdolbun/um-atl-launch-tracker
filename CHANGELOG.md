@@ -2,6 +2,8 @@
 
 ## 2026-12-28
 
+- Rechecked SideProjects (sideprojects.net) in the browser while signed in; it stays `blocked-site`. The Launch date dropdown still has no free dates, as on 2026-12-04, 2026-12-06 and 2026-12-09. Nothing submitted or paid.
+
 - eBool (ebool.com): ArcticTradeLanes $ATL filed on 2026-12-28 through the visible free form in category GIS Software, using the kit short description and logo. The review step showed the Free plan with nothing due and no extra requirements. Confirmation: "Thank you — your listing is under review". No public listing URL shown. Both projects are now in review. About a 6-month review wait, nofollow link. Nothing paid.
 
 - eBool (ebool.com): UnicornsMap $UM Radar filed on 2026-12-28 through the visible free form in category GIS Software, using the kit short description and logo. The review step showed the Free plan with nothing due and no newsletter checkbox or extra requirements. Confirmation: "Thank you — your listing is under review". No public listing URL shown. Status moved from queued to in review; ArcticTradeLanes $ATL queued next. About a 6-month review wait, nofollow link. Nothing paid.
