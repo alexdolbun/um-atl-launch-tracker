@@ -2,6 +2,8 @@
 
 ## 2026-12-28
 
+- Reviewed TomLaunches (https://tomlaunches.com/submit) read-only and marked it `queued` for both UM and ATL. Free with no paid plan and no account; product website links are dofollow. Tom reviews every submission by hand with no stated review duration; approved products go live at midnight UTC on the next day with an open slot. Required: product URL, name (2-60 characters), tagline (5-100), description (20-2000), category and maker name (2-60); image, maker link and email are optional. Both projects' kit text fits, and Analytics & Data is available. No pricing-model field, badge, backlink or upvote requirement, newsletter checkbox, captcha or hidden form field seen. Neither project found in site search or the sitemap. Nothing submitted or paid.
+
 - Added 9 new `candidate` entries from discovery after live read-only checks (nothing submitted): AgentNDX, TomLaunches, OSINT Resource Center, NovusLaunch, The SaaS DNA, LaunchandLoop, SumoDir, LaunchLeague and Minylist. TheSaaSDir was already tracked. TomLaunches has no paid plan; AgentNDX requires a GitHub URL but accepts open source or a documented API; SumoDir does not accept cryptocurrency-related listings; Minylist Fast-track costs $29. Total is now 358.
 
 - Rechecked SideProjects (sideprojects.net) in the browser while signed in; it stays `blocked-site`. The Launch date dropdown still has no free dates, as on 2026-12-04, 2026-12-06 and 2026-12-09. Nothing submitted or paid.
