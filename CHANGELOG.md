@@ -2,6 +2,8 @@
 
 ## 2026-12-29
 
+- AgentNDX (agentndx.ai): ArcticTradeLanes $ATL filed on 2026-12-29 through the visible free form with the Arctic-Trade-Lanes GitHub repo, homepage, protocols MCP, A2A and x402, and the kit short description. Confirmation: "Submission received. We'll review within 48 hours." No public listing URL yet. Both projects are now in review. Nothing paid.
+
 - AgentNDX (agentndx.ai): UnicornsMap $UM Radar filed on 2026-12-29 through the visible free form with the UM-Radar GitHub repo, homepage, protocols MCP, A2A and x402, and the kit short description. It qualifies through its documented API (MCP endpoint and A2A agent card), not as open source. Confirmation: "Submission received. We'll review within 48 hours." No public listing URL yet. Status moved from queued to in review; ArcticTradeLanes $ATL next. Nothing paid.
 
 ## 2026-12-28
