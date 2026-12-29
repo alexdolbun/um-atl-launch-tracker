@@ -33,7 +33,7 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 | Status | Count |
 | --- | ---: |
 | listed | 16 |
-| queued | 6 |
+| queued | 5 |
 | in review | 50 |
 | pending-user | 75 |
 | badge-required | 53 |
@@ -41,7 +41,7 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 | dead | 4 |
 | not started | 67 |
 | candidate | 45 |
-| blocked-site | 9 |
+| blocked-site | 10 |
 | skipped | 9 |
 | **Total** | **358** |
 <!-- STATUS_COUNTS:END -->

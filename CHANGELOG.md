@@ -2,6 +2,8 @@
 
 ## 2026-12-29
 
+- LaunchandLoop (launchandloop.com): email sign-up failed with "Error sending confirmation email", and signing in afterwards returned "Invalid login credentials", so the submission form could not be opened. Moved from queued to blocked-site; recheck later. Google sign-in was not used. Nothing submitted or paid.
+
 - Reviewed LaunchandLoop (https://launchandloop.com) read-only for both projects and changed it from candidate to queued. Free listings accept web products and include one dofollow backlink; no badge requirement is stated publicly. An account is required, with email and password or Google sign-in. The submission form itself is only visible after sign-in. Neither project was found in the public directory. Updated the account and link columns. Nothing submitted or paid.
 - Reviewed CoinGecko (https://partner.coingecko.com/request-form/coins/new) read-only for UnicornsMap $UM and marked it pending-user. CoinGecko returned no listing for the $UM Base contract. Uniswap V4 (Base), Uniswap V3 (Base) and Aerodrome (Base), where $UM has pools, are all selectable in the listing form. Regular Pass is free and takes up to 5 days; optional Fast Pass for coin listing is $1,500 per request for a response within 24 hours. The form requires an account, hCaptcha, supply and allocation details, a category explanation, a token image, a banner and a public verification post. Maximum supply, circulating supply, token generation date and initial allocation for $UM were not found on the public project pages. Updated the cost, account and link columns. Nothing submitted or paid.
 
