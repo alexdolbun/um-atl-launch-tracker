@@ -1,5 +1,11 @@
 # Changelog
 
+## 2027-01-01
+
+- Added 9 new `candidate` entries from the 2026-12-29 directory discovery after live read-only checks (nothing submitted): OSINT Daily, The Rundown AI (Supertools), LaunchStag, DebutYard, Yo.directory, ShowMySites, HOL Registry (plugins), punkpeye/awesome-mcp-servers and Tobee1406/Awesome-OSINT. AB-Labs Maritime & Supply Chain OSINT Tools (library.ab-labs.io/osint-tools) was a duplicate of the existing Maritime & Supply Chain OSINT Tools entry (atlas-bear/osint-tools) and was not added. OSINT Daily is free with a public form and no account. The Rundown AI takes recommendations by email. LaunchStag and DebutYard free listings depend on a badge, Yo.directory free listings need a link back, and ShowMySites free listings stay nofollow until a reciprocal link or badge is verified. HOL plugin submission connects GitHub and opens a pull request; both awesome lists take pull requests. Total is now 367.
+
+- Rechecked CtrlAlt.CC (https://ctrlalt.cc); it stays `candidate`. The launch form still says: "Due to upcoming website updates & high submissions volume, new product launches have been paused", with only a notify-me email field. Nothing submitted.
+
 ## 2026-12-29
 
 - LaunchandLoop (launchandloop.com): email sign-up failed with "Error sending confirmation email", and signing in afterwards returned "Invalid login credentials", so the submission form could not be opened. Moved from queued to blocked-site; recheck later. Google sign-in was not used. Nothing submitted or paid.
