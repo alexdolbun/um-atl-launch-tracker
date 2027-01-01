@@ -6,14 +6,14 @@ Full ranked list of startup launch and backlink directories for
 Source of truth for the table is [`data/directories.csv`](data/directories.csv).
 Regenerate this file with `python3 render_tracker.py`.
 
-**367 directories** in the current ranked list.
+**368 directories** in the current ranked list.
 
 | Status | Count |
 | --- | ---: |
 | listed | 16 |
 | queued | 5 |
 | in review | 50 |
-| pending-user | 76 |
+| pending-user | 77 |
 | badge-required | 53 |
 | paid-only | 24 |
 | dead | 4 |
@@ -21,7 +21,7 @@ Regenerate this file with `python3 render_tracker.py`.
 | candidate | 53 |
 | blocked-site | 11 |
 | skipped | 9 |
-| **Total** | **367** |
+| **Total** | **368** |
 
 ## Legend
 
@@ -412,3 +412,4 @@ A confirmation or thanks URL is recorded when that is the only public proof of a
 | 365 | [HOL Registry (plugins)](https://hol.org/plugins) | MCP/agent directory | Free; featured and sponsored placements optional | conditional (followed link to the repository once ownership is verified, per submit page) | yes (connect GitHub) | maybe / maybe | candidate |  |  | Added 2027-01-01 from the 2026-12-29 directory discovery. Nothing submitted. Directory of skills, MCP servers and apps for AI coding agents. The submit page says: list your plugin from GitHub, free; paste the repository link, then connect GitHub, and HOL writes the listing and opens a pull request on the public awesome-ai-plugins list from the submitter GitHub account, which maintainers review. GitHub connection and pull requests need consent. The page loaded without a Cloudflare challenge in this check. HOL also runs an AI agent registry covering MCP, A2A and ERC-8004. Neither project found on the checked pages. |
 | 366 | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | GitHub awesome list | Free (GitHub pull request); PR must include a backlink to the Glama MCP server listing | nofollow (GitHub) | GitHub account | maybe / maybe | candidate |  |  | Added 2027-01-01 from the 2026-12-29 directory discovery. Nothing submitted. Curated list of MCP servers. CONTRIBUTING.md: the list is for servers with a public GitHub repository that you install and run yourself; remote-only hosted servers belong in awesome-remote-mcp-servers. PRs must include a backlink to the Glama MCP server listing, from the website or a README badge, and backlinks are checked before merging. Entries are alphabetical within a category; Location Services is the closest section. Both projects publish public GitHub repos and hosted MCP endpoints. Neither project found in the README. |
 | 367 | [Tobee1406/Awesome-OSINT](https://github.com/Tobee1406/Awesome-OSINT) | GitHub awesome list | Free (GitHub pull request) | nofollow (GitHub) | GitHub account | yes / yes | candidate |  |  | Added 2027-01-01 from the 2026-12-29 directory discovery. Nothing submitted. Collection of OSINT software and techniques, inspired by Bellingcat toolkit, with Geolocation and Traffic sections that include commercial tools such as MarineTraffic and Maltego; no open-source-only rule. No CONTRIBUTING file. Last push 2024-09-21, but pull requests opened in 2026 are still open. Neither project found in the README. |
+| 368 | [a2a.directory](https://a2a.directory) | A2A agent directory | No listing fee shown; no paid plan shown | yes (sampled website, publisher and agent-card links use rel="noopener") | no (public form with contact email) | yes / yes | pending-user |  |  | Added 2027-01-01 from niche A2A directory research. Reviewed 2027-01-01; nothing submitted. Directory for Agent-to-Agent (A2A) protocol agents, operated by GopherTools, with 16,822 agents listed. Both projects publish live public A2A agent cards at /.well-known/agent-card.json and /.well-known/agent.json, and qualify through those documented interfaces; no open-source licence requirement was found. No listing fee or paid plan is shown. The public form requires agent name, agent card URL, publisher name and contact email; description, website URL, emoji icon and publisher URL are optional. Only the icon has a stated limit (4 characters). No hidden fields or honeypot seen. The directory classifies agents automatically into 12 categories, including data, finance, security and other; there is no category or pricing-model field. Sampled listings, including a pay-per-use one, are all labelled free. No account, captcha, badge, backlink, upvote requirement or newsletter checkbox seen. The intro says all submissions are reviewed before appearing publicly, while the form says a live agent that passes quality checks is listed immediately; otherwise it goes to manual review with an email notification. No manual review duration is stated. Website, publisher and agent-card links on four sampled listings are dofollow. Neither project found in the sitemap or in the directory's live search. The form says the contact email is only used to notify the submitter, but the directory's public listing data includes contact emails for existing entries. |
