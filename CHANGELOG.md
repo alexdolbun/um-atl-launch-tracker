@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027-01-02
+
+- A2A Registry: ArcticTradeLanes registered through the public form and is live as an unclaimed listing at https://www.a2a-registry.org/agent/com.arctictradelanes.arctictradelanes_atlas_agent (Data, Business; name and description from its public agent card). Both projects are now listed there. No ownership claim or DNS verification. Nothing paid.
+
 ## 2027-01-01
 
 - A2A Registry: UnicornsMap registered through the public form and is live as an unclaimed listing at https://www.a2a-registry.org/agent/com.unicornsmap.unicornsmap_um_radar (Finance and Business; name and description from its public agent card). No ownership claim or DNS verification. ArcticTradeLanes stays queued. Nothing paid.

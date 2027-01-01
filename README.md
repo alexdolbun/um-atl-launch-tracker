@@ -32,8 +32,8 @@ Longer descriptions, tags, pricing notes, and asset checklists are in the submis
 
 | Status | Count |
 | --- | ---: |
-| listed | 16 |
-| queued | 7 |
+| listed | 17 |
+| queued | 6 |
 | in review | 51 |
 | pending-user | 77 |
 | badge-required | 53 |
