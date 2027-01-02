@@ -2,6 +2,7 @@
 
 ## 2027-01-02
 
+- mcp.tc: ArcticTradeLanes remote MCP endpoint sent through the public form; both servers are now in review and go live after a person approves them. Nothing paid.
 - mcp.tc: UnicornsMap remote MCP endpoint sent through the public form; the directory checked the server and is writing the listing. No public listing yet. ArcticTradeLanes stays queued. Nothing paid.
 - Reviewed the newly found mcp.tc (https://mcp.tc/submit) read-only and added it as queued for both projects, UnicornsMap first. Free public form with no account, badge, backlink, upvotes or captcha; requires a public MCP server URL, with an optional note (max 500 characters) and optional private notification email. The Website field is a honeypot and stays empty. The directory writes listings from public server metadata, usually within minutes or after human review. No open-source licence requirement stated. Sampled links are nofollow, and neither project was already listed. Nothing submitted or paid. Total is now 386.
 - OSINTCompass: ArcticTradeLanes sent as a free editorial submission (Geolocation & mapping); the site confirmed it received the submission and will review it. Both projects now await editorial review; no public listings yet. Nothing paid.
