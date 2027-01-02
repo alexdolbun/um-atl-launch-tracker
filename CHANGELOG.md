@@ -2,6 +2,7 @@
 
 ## 2027-01-02
 
+- Reviewed AiAgents.Directory (https://aiagents.directory/submit/) read-only and added it as queued for both projects, UnicornsMap first. Free public form with no account, badge, backlink or upvote requirement; optional fast review is paid. Sampled links are nofollow, and neither project was already listed. Nothing submitted or paid. Total is now 387.
 - mcp.tc: ArcticTradeLanes is live at https://mcp.tc/i/arctictradelanes-atlas in Travel & Maps. UnicornsMap is still waiting for approval by a person.
 - mcp.tc: ArcticTradeLanes remote MCP endpoint sent through the public form; both servers are now in review and go live after a person approves them. Nothing paid.
 - mcp.tc: UnicornsMap remote MCP endpoint sent through the public form; the directory checked the server and is writing the listing. No public listing yet. ArcticTradeLanes stays queued. Nothing paid.
