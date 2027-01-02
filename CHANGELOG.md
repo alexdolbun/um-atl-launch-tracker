@@ -2,6 +2,7 @@
 
 ## 2027-01-02
 
+- MCP Pub: UnicornsMap sent through the public form (GitHub repository plus notes with the live remote MCP address); the site confirmed the repository was queued for editorial review. Both projects now await review; no public listings yet. Nothing paid.
 - MCP Pub: ArcticTradeLanes sent through the public form (GitHub repository plus notes with the live remote MCP address); the site confirmed the repository was queued for editorial review. No public listing yet. UnicornsMap stays queued. Nothing paid.
 - Reviewed the newly found MCP Pub (https://mcp.pub/submit/) read-only and added it as queued for both projects, ArcticTradeLanes first. Public form with no listing fee, account, badge, backlink, upvotes or captcha; requires a GitHub repository URL and contact email, with optional notes. An AI-assisted intake prepares each listing for manual editorial review; no review timeframe stated. Sampled links are dofollow, and neither project was already listed. Nothing submitted or paid. Total is now 377.
 - A2A Registry: ArcticTradeLanes registered through the public form and is live as an unclaimed listing at https://www.a2a-registry.org/agent/com.arctictradelanes.arctictradelanes_atlas_agent (Data, Business; name and description from its public agent card). Both projects are now listed there. No ownership claim or DNS verification. Nothing paid.
